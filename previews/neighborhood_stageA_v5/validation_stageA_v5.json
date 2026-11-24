@@ -1,0 +1,241 @@
+{
+ "failures": [],
+ "warnings": [],
+ "info": {
+  "extent_m": {
+   "x": [
+    0.0,
+    60.0
+   ],
+   "y": [
+    0.0,
+    60.0
+   ],
+   "z": [
+    -2.6,
+    6.59
+   ]
+  },
+  "buildings_total": 81,
+  "buildings_new": 76,
+  "buildings_existing_block": 4,
+  "storeys": {
+   "1": 29,
+   "2": 37,
+   "3": 8,
+   "4": 2
+  },
+  "roof_types": {
+   "mono_N": 5,
+   "slab_rebar": 4,
+   "flat": 69,
+   "flat_open": 9,
+   "frame": 7,
+   "mono_S": 17,
+   "mono_E": 5,
+   "mono_W": 6,
+   "gable_x": 2
+  },
+  "wall_colours": {
+   "brick": 20,
+   "coral": 4,
+   "blue": 2,
+   "white": 14,
+   "grey": 16,
+   "sage": 4,
+   "turq": 3,
+   "mustard": 4,
+   "pink": 4,
+   "ochre": 5
+  },
+  "kinds": {
+   "row": 48,
+   "back": 20,
+   "ext": 8
+  },
+  "volumes_total": 124,
+  "with_partial_upper_floor": 44,
+  "with_unfinished_top": 7,
+  "with_balcony": 9,
+  "raised_entrances_2plus_risers": 44,
+  "height_range_m": [
+   3.1,
+   11.2
+  ],
+  "property_groups": 65,
+  "building_coverage_pct_of_60x60": 33.3,
+  "street_pct_of_60x60": 21.2,
+  "shared_wall_pairs": 50,
+  "narrow_alley_pairs_0.75_to_1.6m": 20,
+  "narrowest_alleys_m": [
+   [
+    1.03,
+    "B027-H3"
+   ],
+   [
+    1.04,
+    "B015-B039"
+   ],
+   [
+    1.04,
+    "B052-B073"
+   ],
+   [
+    1.04,
+    "B041-B042"
+   ],
+   [
+    1.08,
+    "B057-B063"
+   ],
+   [
+    1.08,
+    "B016-B076"
+   ],
+   [
+    1.11,
+    "B024-B026"
+   ],
+   [
+    1.12,
+    "B020-B059"
+   ]
+  ],
+  "upper_volumes_inside_footprint": true,
+  "market_rect": [
+   39.5,
+   12.4,
+   49.0,
+   20.0
+  ],
+  "upper_volumes_supported": true,
+  "v5_ground_footprints_identical_to_v4": true,
+  "v5_entrances_identical_to_v4": true,
+  "v5_modified_buildings": 46,
+  "v5_awnings": 15,
+  "stairs": {
+   "count": 4,
+   "max_riser_m": 0.1756,
+   "min_tread_m": 0.275,
+   "min_width_m": 1.37
+  },
+  "entrance_stairs_risers_max": 3,
+  "home_preservation": {
+   "objects_compared": 124,
+   "identical": 124,
+   "differences": []
+  },
+  "nav_collision": {
+   "objects": 226,
+   "triangles": 398090
+  },
+  "nav_nodes_total": 95818,
+  "nav_nodes_reachable_from_home_door": 37191,
+  "reachable_area_m2": 2324.4,
+  "nav_targets_total": 102,
+  "nav_targets_reachable": 102,
+  "nav_targets_failed": {},
+  "doors_reachable": 79,
+  "doors_total": 79,
+  "market_interior_reachable": true,
+  "market_roof_reachable": true,
+  "stairs_both_ends_reachable": true,
+  "street_centreline_samples": 232,
+  "street_centreline_unreachable": {},
+  "islands_not_connected": 106,
+  "islands_ground_level_outside_buildings": 0,
+  "redundancy_ring_closure": {
+   "ring closed at 14.4,24.5 (S1 18%)": "OK",
+   "ring closed at 23.6,36.1 (S1 40%)": "OK",
+   "ring closed at 40.8,35.1 (S1 62%)": "OK",
+   "ring closed at 54.5,23.0 (S1 85%)": "OK"
+  },
+  "lane_clear_width_m": {
+   "Rua da Volta": {
+    "min": 3.22,
+    "median": 6.81,
+    "max": 12.0,
+    "samples": 106
+   },
+   "Beco da Casa": {
+    "min": 3.15,
+    "median": 7.47,
+    "max": 12.0,
+    "samples": 6
+   },
+   "Beco do Mercado": {
+    "min": 2.5,
+    "median": 3.73,
+    "max": 9.23,
+    "samples": 30
+   },
+   "Escada Sul 1": {
+    "min": 2.33,
+    "median": 3.89,
+    "max": 9.64,
+    "samples": 9
+   },
+   "Escada Sul 2": {
+    "min": 2.93,
+    "median": 3.9,
+    "max": 10.47,
+    "samples": 9
+   },
+   "Ladeira Oeste": {
+    "min": 2.89,
+    "median": 7.26,
+    "max": 12.0,
+    "samples": 23
+   },
+   "Beco da Caixa": {
+    "min": 3.11,
+    "median": 3.88,
+    "max": 12.0,
+    "samples": 31
+   },
+   "Ladeira Leste": {
+    "min": 2.75,
+    "median": 5.12,
+    "max": 8.86,
+    "samples": 34
+   },
+   "Rua do Alto": {
+    "min": 3.14,
+    "median": 4.35,
+    "max": 12.0,
+    "samples": 21
+   },
+   "Beco do Leste": {
+    "min": 4.5,
+    "median": 7.26,
+    "max": 7.96,
+    "samples": 6
+   },
+   "Viela Norte": {
+    "min": 2.39,
+    "median": 5.77,
+    "max": 12.0,
+    "samples": 28
+   },
+   "Viela do Alto": {
+    "min": 2.67,
+    "median": 8.02,
+    "max": 12.0,
+    "samples": 22
+   },
+   "Beco do Muro": {
+    "min": 2.03,
+    "median": 7.23,
+    "max": 10.85,
+    "samples": 17
+   },
+   "Beco da Lavanderia": {
+    "min": 2.46,
+    "median": 3.89,
+    "max": 11.27,
+    "samples": 17
+   }
+  }
+ },
+ "status": "PASS"
+}

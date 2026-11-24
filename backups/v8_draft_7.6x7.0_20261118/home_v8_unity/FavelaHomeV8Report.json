@@ -1,0 +1,131 @@
+{
+    "timestamp": "2026-11-18T00:51:39",
+    "unityVersion": "6000.3.12f1",
+    "urpVersion": "17.3.0",
+    "fbx": "Favela_PlayerHome_v8.fbx",
+    "sourceBlend": "favela_stage1_v8_home.blend",
+    "axisMapping": "Blender +X -> Unity (-1, 0, 0), +Y -> (0, 0, -1), +Z -> (0, 1, 0), origin -> (0, 0, 0)",
+    "scenePath": "Assets/Favela/Scenes/FavelaHomeV8Playable.unity",
+    "materialsCreated": 0,
+    "materialsReused": 17,
+    "staticColliders": 17,
+    "doorLeaves": 2,
+    "visualOnly": 11,
+    "checks": [
+        {
+            "name": "urp_assigned",
+            "expected": "UniversalRenderPipelineAsset (from the earlier import test)",
+            "actual": "FavelaURP",
+            "note": "",
+            "pass": true
+        },
+        {
+            "name": "color_space_linear",
+            "expected": "Linear",
+            "actual": "Linear",
+            "note": "",
+            "pass": true
+        },
+        {
+            "name": "texture_import_settings",
+            "expected": "29 textures with correct types",
+            "actual": "0 missing, 0 corrected",
+            "note": "",
+            "pass": true
+        },
+        {
+            "name": "materials",
+            "expected": "17 URP/Lit materials (existing reused)",
+            "actual": "17 reused, 0 created, 0 without base map",
+            "note": "",
+            "pass": true
+        },
+        {
+            "name": "fbx_import_settings",
+            "expected": "useFileScale=true, globalScale=1, bakeAxisConversion=false",
+            "actual": "useFileScale=True, globalScale=1, fileScale=1, bakeAxisConversion=False",
+            "note": "",
+            "pass": true
+        },
+        {
+            "name": "axis_mapping",
+            "expected": "1 m per axis, orthogonal, Blender +Z -> Unity +Y, origin at (0,0,0)",
+            "actual": "Blender +X -> Unity (-1, 0, 0), +Y -> (0, 0, -1), +Z -> (0, 1, 0), origin -> (0, 0, 0)",
+            "note": "",
+            "pass": true
+        },
+        {
+            "name": "renderers_use_expected_materials",
+            "expected": "30 renderers, same material names as Blender",
+            "actual": "30 renderers, 0 problems",
+            "note": "",
+            "pass": true
+        },
+        {
+            "name": "object_sizes_and_positions_match_blender",
+            "expected": "30 objects within 0.01 m",
+            "actual": "30 ok, worst error 0.00001 m",
+            "note": "",
+            "pass": true
+        },
+        {
+            "name": "door_BLD_Residential_001_Door_East",
+            "expected": "pivot at hinge (<1 cm), swings inward, separate convex collider + kinematic rigidbody",
+            "actual": "BLD_Residential_001_Door_East: pivot error 0.0000 m, openAngle -90",
+            "note": "",
+            "pass": true
+        },
+        {
+            "name": "door_BLD_Residential_001_Door_Front",
+            "expected": "pivot at hinge (<1 cm), swings inward, separate convex collider + kinematic rigidbody",
+            "actual": "BLD_Residential_001_Door_Front: pivot error 0.0000 m, openAngle -90",
+            "note": "",
+            "pass": true
+        },
+        {
+            "name": "static_colliders",
+            "expected": "17 static MeshColliders (walls, floors, stair, terrain); 11 visual-only objects without collider",
+            "actual": "17 static, 2 moving door leaves",
+            "note": "",
+            "pass": true
+        },
+        {
+            "name": "balcony_gate_is_a_door",
+            "expected": "pivot at the hinge (<2 cm), convex collider + kinematic rigidbody, swings into the house",
+            "actual": "pivot error 0.0000 m, openAngle -70",
+            "note": "",
+            "pass": true
+        },
+        {
+            "name": "scene_saved",
+            "expected": "Assets/Favela/Scenes/FavelaHomeV8Playable.unity",
+            "actual": "exists",
+            "note": "",
+            "pass": true
+        },
+        {
+            "name": "playable_components",
+            "expected": "1 PlayableController, 1 HybridCamera, 1 ControlsHud, 3 DoorLeaf, 1 CharacterController, no old test drivers",
+            "actual": "1, 1, 1, 3, 1, old drivers 0",
+            "note": "",
+            "pass": true
+        },
+        {
+            "name": "references_wired",
+            "expected": "camera <-> controller <-> HUD <-> doors",
+            "actual": "wired",
+            "note": "",
+            "pass": true
+        },
+        {
+            "name": "colliders",
+            "expected": "17 static MeshColliders (the balcony gate swaps its static collider for a convex one) + 2 door leaves",
+            "actual": "19 MeshColliders",
+            "note": "",
+            "pass": true
+        }
+    ],
+    "errors": [],
+    "warnings": [],
+    "passed": true
+}

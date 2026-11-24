@@ -1,0 +1,306 @@
+{
+ "file": "C:\\Users\\erlik\\Desktop\\favela\\favela_stage1_v10_home.blend",
+ "passed": true,
+ "checks": [
+  {
+   "name": "room_G_SALA_JANTAR_COZINHA",
+   "pass": true,
+   "detail": "main rectangle 5.58 x 6.96 m: x span matched=True (required True), y span matched=True (required True)"
+  },
+  {
+   "name": "room_G_BANHO",
+   "pass": true,
+   "detail": "main rectangle 1.26 x 2.94 m: x span matched=True (required True), y span matched=True (required True)"
+  },
+  {
+   "name": "room_G_DESPENSA",
+   "pass": true,
+   "detail": "main rectangle 1.26 x 2.88 m: x span matched=True (required True), y span matched=True (required True)"
+  },
+  {
+   "name": "room_F_HALL",
+   "pass": true,
+   "detail": "main rectangle 2.42 x 2.30 m: x span matched=True (required True), y span matched=False (required False)"
+  },
+  {
+   "name": "room_F_CORREDOR",
+   "pass": true,
+   "detail": "main rectangle 5.94 x 1.14 m: x span matched=True (required False), y span matched=True (required True)"
+  },
+  {
+   "name": "room_F_JOGADOR",
+   "pass": true,
+   "detail": "main rectangle 4.42 x 2.30 m: x span matched=True (required True), y span matched=True (required True)"
+  },
+  {
+   "name": "room_F_MULTIUSO",
+   "pass": true,
+   "detail": "main rectangle 2.42 x 3.28 m: x span matched=True (required True), y span matched=True (required True)"
+  },
+  {
+   "name": "room_F_IRMAOS",
+   "pass": true,
+   "detail": "main rectangle 3.40 x 3.28 m: x span matched=True (required True), y span matched=True (required True)"
+  },
+  {
+   "name": "door_G_x6.46_5.6",
+   "pass": true,
+   "detail": "clear width 0.8 m (design 0.80), height 2.1 m (design 2.1)"
+  },
+  {
+   "name": "door_G_x6.46_7.3",
+   "pass": true,
+   "detail": "clear width 0.64 m (design 0.64), height 2.1 m (design 2.1)"
+  },
+  {
+   "name": "door_F_y6.18_4.7",
+   "pass": true,
+   "detail": "clear width 0.8 m (design 0.80), height 2.1 m (design 2.1)"
+  },
+  {
+   "name": "door_F_y7.44_2.2",
+   "pass": true,
+   "detail": "clear width 0.8 m (design 0.80), height 2.1 m (design 2.1)"
+  },
+  {
+   "name": "door_F_y7.44_5.2",
+   "pass": true,
+   "detail": "clear width 0.8 m (design 0.80), height 2.1 m (design 2.1)"
+  },
+  {
+   "name": "stair_tread_heights",
+   "pass": true,
+   "detail": "16 treads match their design heights (max error 0.0000 m)"
+  },
+  {
+   "name": "stair_risers",
+   "pass": true,
+   "detail": "17 risers, min 0.182 max 0.182 m (landing is two risers high steps incl.)"
+  },
+  {
+   "name": "stair_tread_depth",
+   "pass": true,
+   "detail": "2R+T = 0.615..0.615 (comfort 0.60-0.64)"
+  },
+  {
+   "name": "stair_arrives_on_first_floor",
+   "pass": true,
+   "detail": "first-floor slab top z 3.1"
+  },
+  {
+   "name": "stair_headroom",
+   "pass": true,
+   "detail": "minimum headroom 2.353 m over 16 treads (>= 2.00 required)"
+  },
+  {
+   "name": "stair_clear_width_upper",
+   "pass": true,
+   "detail": "upper flight clear width 0.904 m (design 0.9)"
+  },
+  {
+   "name": "stair_lower_flight_depth",
+   "pass": true,
+   "detail": "lower flight: back wall 0.908 m from the first-riser line (design 0.90)"
+  },
+  {
+   "name": "ground_ceiling",
+   "pass": true,
+   "detail": "ground-floor clear height 2.9 m"
+  },
+  {
+   "name": "first_ceiling",
+   "pass": true,
+   "detail": "first-floor clear height 2.8 m"
+  },
+  {
+   "name": "footprint_west_back",
+   "pass": true,
+   "detail": "outer west face x 0.6 (design 0.60), outer back face y 11.0 (design 11.00)"
+  },
+  {
+   "name": "back_passage_to_house3",
+   "pass": true,
+   "detail": "clear gap hero back wall -> house 3 (x 2.2..7.8, z 0.5..2.0): min 0.946 m (plan 1.0 m)"
+  },
+  {
+   "name": "eaves_of_house3_clear_of_hero",
+   "pass": true,
+   "detail": "eave distance at z 2.6: [None, 0.98, 1.03, 1.03, 0.98]"
+  },
+  {
+   "name": "west_extension_free",
+   "pass": true,
+   "detail": "other objects overlapping the new west bay region: []"
+  },
+  {
+   "name": "no_intersection_with_other_objects",
+   "pass": true,
+   "detail": "objects whose surface crosses the new west/back volumes: []"
+  },
+  {
+   "name": "entrance_open_living_room",
+   "pass": true,
+   "detail": "front door -> 125 points of the 5.58 x 6.96 m open room: 0 blocked by partitions []"
+  },
+  {
+   "name": "no_partition_inside_open_room",
+   "pass": true,
+   "detail": "partition faces inside the open room rectangle: 0 []"
+  },
+  {
+   "name": "area_G_open_living_dining_kitchen",
+   "pass": true,
+   "detail": "38.84 m2 continuous living + dining + kitchen (v9 35.99, v7 27.8); other open strips 0.00 m2"
+  },
+  {
+   "name": "bathroom_modest",
+   "pass": true,
+   "detail": "bathroom 3.70 m2 (small but real)"
+  },
+  {
+   "name": "area_G_BANHO",
+   "pass": true,
+   "detail": "3.70 m2 (target >= 2.5; v9 3.43 m2)"
+  },
+  {
+   "name": "area_F_IRMAOS",
+   "pass": true,
+   "detail": "11.15 m2 (target >= 11.0; v9 13.1 m2)"
+  },
+  {
+   "name": "area_F_JOGADOR",
+   "pass": true,
+   "detail": "10.17 m2 (target >= 8.0; v9 12.45 m2)"
+  },
+  {
+   "name": "area_F_MULTIUSO",
+   "pass": true,
+   "detail": "7.94 m2 (target >= 7.8; v9 10.26 m2)"
+  },
+  {
+   "name": "corridor_width",
+   "pass": true,
+   "detail": "upstairs corridor clear width 1.14 m (v8 0.84, v9 1.20 m)"
+  },
+  {
+   "name": "first_floor_circulation",
+   "pass": true,
+   "detail": "hall + corridor 12.99 m2 (27 % of the floor; one straight corridor + east hall, no alcoves)"
+  },
+  {
+   "name": "reach_G_BANHO",
+   "pass": true,
+   "detail": "reached 270 of ~253 grid cells of BANHO from the front door without entering ['DESPENSA']"
+  },
+  {
+   "name": "reach_G_DESPENSA",
+   "pass": true,
+   "detail": "reached 246 of ~236 grid cells of DESPENSA from the front door without entering ['BANHO']"
+  },
+  {
+   "name": "reach_F_IRMAOS",
+   "pass": true,
+   "detail": "reached 930 of ~923 grid cells of IRMAOS from the stair top without entering ['MULTIUSO', 'JOGADOR']"
+  },
+  {
+   "name": "reach_F_MULTIUSO",
+   "pass": true,
+   "detail": "reached 660 of ~631 grid cells of MULTIUSO from the stair top without entering ['IRMAOS', 'JOGADOR']"
+  },
+  {
+   "name": "reach_F_JOGADOR",
+   "pass": true,
+   "detail": "reached 882 of ~824 grid cells of JOGADOR from the stair top without entering ['IRMAOS', 'MULTIUSO']"
+  },
+  {
+   "name": "reach_G_stair_foot",
+   "pass": true,
+   "detail": "stair foot (5.95, 10.329999999999998) reachable from the front door"
+  },
+  {
+   "name": "pantry_open_inside",
+   "pass": true,
+   "detail": "inside the pantry at knee height the first obstacle north is y 9.88 (the landing, design 9.88)"
+  },
+  {
+   "name": "pantry_size_modest",
+   "pass": true,
+   "detail": "under-stair pantry floor 3.74 m2 (1.26 m wide, same width as the bathroom, between the bathroom and the landing)"
+  },
+  {
+   "name": "pantry_under_stair",
+   "pass": true,
+   "detail": "pantry covers the whole underside of the upper flight; soffit above every point: [(7.03, 2.59), (7.28, 2.4), (7.53, 2.22), (7.78, 2.04), (8.03, 1.86), (8.28, 1.67), (8.53, 1.49), (8.78, 1.31), (9.03, 1.13), (9.28, 0.94), (9.53, 0.76)]"
+  },
+  {
+   "name": "pantry_usable_volume",
+   "pass": true,
+   "detail": "standing headroom >= 1.80 m for 5 probes ([7.03]..[8.03]), storage under the lower part"
+  },
+  {
+   "name": "bathroom_not_under_stair",
+   "pass": true,
+   "detail": "bathroom y 3.82..6.76, stair starts at y 6.88; ceiling >= 2.60 m (beam) everywhere: []"
+  },
+  {
+   "name": "stair_direction_as_v9",
+   "pass": true,
+   "detail": "first tread x 6.25 (v9 6.26), lower flight +x, landing (7.33, 10.33), upper flight -y to y 7.00 (right/east side)"
+  },
+  {
+   "name": "no_door_between_rooms_F_IRMAOS",
+   "pass": true,
+   "detail": "rooms reachable from IRMAOS without using the hall/corridor: []"
+  },
+  {
+   "name": "no_door_between_rooms_F_MULTIUSO",
+   "pass": true,
+   "detail": "rooms reachable from MULTIUSO without using the hall/corridor: []"
+  },
+  {
+   "name": "no_door_between_rooms_F_JOGADOR",
+   "pass": true,
+   "detail": "rooms reachable from JOGADOR without using the hall/corridor: []"
+  },
+  {
+   "name": "reach_F_balcony_door",
+   "pass": true,
+   "detail": "balcony_door inner side (5.95, 3.95) reachable from the stair top"
+  },
+  {
+   "name": "reach_F_east_door",
+   "pass": true,
+   "detail": "east_door inner side (7.7, 5.5) reachable from the stair top"
+  },
+  {
+   "name": "service_wall_flush",
+   "pass": true,
+   "detail": "living-room face of the bathroom + pantry wall at y 4.2..9.7: x [6.4, 6.4, 6.4, 6.4, 6.4, 6.4, 6.4, 6.4] (one line at 6.40, no recess)"
+  },
+  {
+   "name": "openings_are_real_holes",
+   "pass": true,
+   "detail": "20 exterior openings; blocked by wall geometry: []"
+  },
+  {
+   "name": "wall_ceiling_junction_closed",
+   "pass": true,
+   "detail": "ring beam / slab directly above every inner wall face of both storeys: 0 open spots []"
+  },
+  {
+   "name": "partitions_run_into_slab",
+   "pass": true,
+   "detail": "every partition top reaches 0.10 m into the slab above; short: []"
+  },
+  {
+   "name": "furniture_fit_G",
+   "pass": true,
+   "detail": "15 placeholder footprints (beds, wardrobes, desks, table, kitchen run): []"
+  },
+  {
+   "name": "furniture_fit_F",
+   "pass": true,
+   "detail": "11 placeholder footprints (beds, wardrobes, desks, table, kitchen run): []"
+  }
+ ]
+}

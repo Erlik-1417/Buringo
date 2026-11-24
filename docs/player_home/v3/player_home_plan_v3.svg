@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1042" height="1177" font-family="Arial" font-size="11"><rect width="100%" height="100%" fill="#fff"/>
+<text x="10" y="20" font-size="15" font-weight="bold">Casa do jogador — estudo v3 (PROPOSTA): atual (esq.) × proposta (dir.). Térreo em cima, 1º andar embaixo. Mobiliário = só planejamento.</text>
+<text x="10" y="47" font-size="13" font-weight="bold">ATUAL — térreo (v5)</text>
+<rect x="84.4" y="117.0" width="372.0" height="396.8" fill="#9a9a9a" stroke="#333"/>
+<rect x="98.0" y="329.0" width="238.1" height="171.1" fill="#E8D9B8" stroke="none"/>
+<rect x="336.1" y="329.0" width="46.5" height="40.3" fill="#E8D9B8" stroke="none"/>
+<rect x="254.3" y="183.3" width="128.3" height="145.7" fill="#E8D9B8" stroke="none"/>
+<rect x="254.3" y="130.6" width="89.3" height="52.7" fill="#E8D9B8" stroke="none"/>
+<rect x="98.0" y="130.6" width="148.8" height="191.0" fill="#C9D9E8" stroke="none"/>
+<rect x="343.6" y="376.8" width="99.2" height="123.4" fill="#BFE0DC" stroke="none"/>
+<rect x="343.6" y="130.6" width="99.2" height="52.7" fill="#D9C7E4" stroke="none"/>
+<rect x="390.1" y="183.3" width="52.7" height="186.0" fill="#D9C7E4" stroke="none"/>
+<rect x="192.9" y="321.6" width="43.4" height="7.4" fill="#fff" stroke="#c33" stroke-width="1.5"/>
+<rect x="336.1" y="407.2" width="7.4" height="43.4" fill="#fff" stroke="#c33" stroke-width="1.5"/>
+<text x="217.1" y="404.6" text-anchor="middle" font-weight="bold" font-size="10">sala+cozinha</text>
+<text x="217.1" y="416.6" text-anchor="middle" font-size="9" fill="#444">17.2 m²</text>
+<text x="172.4" y="216.1" text-anchor="middle" font-weight="bold" font-size="10">PAIS</text>
+<text x="172.4" y="228.1" text-anchor="middle" font-size="9" fill="#444">7.4 m²</text>
+<text x="393.2" y="428.5" text-anchor="middle" font-weight="bold" font-size="10">BANHO</text>
+<text x="393.2" y="440.5" text-anchor="middle" font-size="9" fill="#444">3.2 m²</text>
+<text x="84.4" y="529.8" font-size="10" fill="#333">fachada sul (entrada) ↓   externo 6.00 × 6.40 m</text>
+<text x="511.20000000000005" y="47" font-size="13" font-weight="bold">PROPOSTA — térreo</text>
+<rect x="536.0" y="79.8" width="421.6" height="434.0" fill="#9a9a9a" stroke="#333"/>
+<rect x="549.6" y="286.9" width="291.4" height="213.3" fill="#E8D9B8" stroke="none"/>
+<rect x="844.8" y="286.9" width="99.2" height="80.6" fill="#E8D9B8" stroke="none"/>
+<rect x="725.7" y="93.4" width="158.7" height="189.7" fill="#EBC9A0" stroke="none"/>
+<rect x="549.6" y="93.4" width="168.6" height="186.0" fill="#C9D9E8" stroke="none"/>
+<rect x="844.8" y="371.2" width="99.2" height="129.0" fill="#BFE0DC" stroke="none"/>
+<rect x="841.7" y="93.4" width="102.3" height="55.8" fill="#D9C7E4" stroke="none"/>
+<rect x="888.2" y="149.2" width="55.8" height="186.0" fill="#D9C7E4" stroke="none"/>
+<rect x="725.7" y="283.2" width="158.7" height="3.7" fill="#f4ead0" stroke="none" stroke-width="1.5"/>
+<rect x="841.0" y="286.9" width="3.7" height="80.6" fill="#f4ead0" stroke="none" stroke-width="1.5"/>
+<rect x="666.2" y="279.4" width="49.6" height="7.4" fill="#fff" stroke="#c33" stroke-width="1.5"/>
+<rect x="841.0" y="405.3" width="3.7" height="49.6" fill="#fff" stroke="#c33" stroke-width="1.5"/>
+<rect x="884.4" y="222.4" width="3.7" height="49.6" fill="#fff" stroke="#c33" stroke-width="1.5"/>
+<rect x="554.6" y="474.1" width="68.2" height="24.8" fill="#fff" fill-opacity="0.7" stroke="#555" stroke-dasharray="3 2"/>
+<text x="588.7" y="489.5" text-anchor="middle" font-size="9" fill="#333">TV</text>
+<rect x="554.6" y="288.1" width="108.5" height="53.3" fill="#fff" fill-opacity="0.7" stroke="#555" stroke-dasharray="3 2"/>
+<text x="608.9" y="317.8" text-anchor="middle" font-size="9" fill="#333">sofa</text>
+<rect x="582.5" y="386.7" width="49.6" height="27.9" fill="#fff" fill-opacity="0.7" stroke="#555" stroke-dasharray="3 2"/>
+<text x="607.3" y="403.6" text-anchor="middle" font-size="9" fill="#333">mesinha</text>
+<rect x="760.4" y="337.1" width="52.7" height="86.8" fill="#fff" fill-opacity="0.7" stroke="#555" stroke-dasharray="3 2"/>
+<text x="786.8" y="383.5" text-anchor="middle" font-size="9" fill="#333">mesa</text>
+<rect x="732.5" y="386.7" width="26.7" height="27.9" fill="#fff" fill-opacity="0.7" stroke="#555" stroke-dasharray="3 2"/>
+<rect x="732.5" y="346.4" width="26.7" height="27.9" fill="#fff" fill-opacity="0.7" stroke="#555" stroke-dasharray="3 2"/>
+<rect x="814.4" y="386.7" width="25.4" height="27.9" fill="#fff" fill-opacity="0.7" stroke="#555" stroke-dasharray="3 2"/>
+<rect x="814.4" y="346.4" width="25.4" height="27.9" fill="#fff" fill-opacity="0.7" stroke="#555" stroke-dasharray="3 2"/>
+<rect x="771.6" y="427.0" width="31.0" height="27.9" fill="#fff" fill-opacity="0.7" stroke="#555" stroke-dasharray="3 2"/>
+<rect x="725.7" y="237.9" width="40.3" height="40.3" fill="#fff" fill-opacity="0.7" stroke="#555" stroke-dasharray="3 2"/>
+<text x="745.9" y="261.0" text-anchor="middle" font-size="9" fill="#333">geladeira</text>
+<rect x="725.7" y="130.6" width="37.2" height="107.3" fill="#fff" fill-opacity="0.7" stroke="#555" stroke-dasharray="3 2"/>
+<text x="744.3" y="187.3" text-anchor="middle" font-size="9" fill="#333">fogao/pia</text>
+<rect x="725.7" y="93.4" width="107.9" height="37.2" fill="#fff" fill-opacity="0.7" stroke="#555" stroke-dasharray="3 2"/>
+<text x="779.7" y="115.0" text-anchor="middle" font-size="9" fill="#333">bancada</text>
+<rect x="549.6" y="132.5" width="117.8" height="86.8" fill="#fff" fill-opacity="0.7" stroke="#555" stroke-dasharray="3 2"/>
+<text x="608.5" y="178.9" text-anchor="middle" font-size="9" fill="#333">cama casal</text>
+<rect x="684.2" y="151.1" width="34.1" height="74.4" fill="#fff" fill-opacity="0.7" stroke="#555" stroke-dasharray="3 2"/>
+<text x="701.2" y="191.3" text-anchor="middle" font-size="9" fill="#333">guarda-roupa</text>
+<rect x="846.0" y="389.8" width="37.2" height="31.0" fill="#fff" fill-opacity="0.7" stroke="#555" stroke-dasharray="3 2"/>
+<rect x="852.2" y="470.4" width="34.1" height="28.5" fill="#fff" fill-opacity="0.7" stroke="#555" stroke-dasharray="3 2"/>
+<rect x="894.4" y="371.2" width="49.6" height="49.6" fill="#fff" fill-opacity="0.7" stroke="#555" stroke-dasharray="3 2"/>
+<text x="919.2" y="399.0" text-anchor="middle" font-size="9" fill="#333">chuveiro</text>
+<text x="695.3" y="383.5" text-anchor="middle" font-weight="bold" font-size="10">SALA + JANTAR</text>
+<text x="695.3" y="395.5" text-anchor="middle" font-size="9" fill="#444">18.2 m²</text>
+<text x="805.1" y="178.3" text-anchor="middle" font-weight="bold" font-size="10">COZINHA</text>
+<text x="805.1" y="190.3" text-anchor="middle" font-size="9" fill="#444">7.8 m²</text>
+<text x="634.0" y="176.4" text-anchor="middle" font-weight="bold" font-size="10">PAIS</text>
+<text x="634.0" y="188.4" text-anchor="middle" font-size="9" fill="#444">8.2 m²</text>
+<text x="894.4" y="425.7" text-anchor="middle" font-weight="bold" font-size="10">BANHO</text>
+<text x="894.4" y="437.7" text-anchor="middle" font-size="9" fill="#444">3.3 m²</text>
+<text x="536.0" y="529.8" font-size="10" fill="#333">fachada sul (entrada) ↓   externo 6.80 × 7.00 m</text>
+<text x="10" y="600.5999999999999" font-size="13" font-weight="bold">ATUAL — 1º andar (v5)</text>
+<rect x="84.4" y="670.6" width="372.0" height="396.8" fill="#9a9a9a" stroke="#333"/>
+<rect x="290.2" y="922.9" width="152.5" height="130.8" fill="#F0E7D0" stroke="none"/>
+<rect x="290.2" y="865.3" width="92.4" height="57.7" fill="#F0E7D0" stroke="none"/>
+<rect x="98.0" y="865.3" width="184.8" height="188.5" fill="#D6E4C6" stroke="none"/>
+<rect x="98.0" y="788.4" width="147.6" height="76.9" fill="#D6E4C6" stroke="none"/>
+<rect x="253.0" y="684.2" width="129.6" height="173.6" fill="#F2D4D4" stroke="none"/>
+<rect x="98.0" y="684.2" width="147.6" height="96.7" fill="#D9D9D9" stroke="none"/>
+<rect x="390.1" y="684.2" width="52.7" height="238.7" fill="#D9C7E4" stroke="none"/>
+<rect x="282.8" y="968.2" width="7.4" height="49.6" fill="#fff" stroke="#c33" stroke-width="1.5"/>
+<rect x="307.6" y="857.8" width="49.6" height="7.4" fill="#fff" stroke="#c33" stroke-width="1.5"/>
+<rect x="146.4" y="781.0" width="43.4" height="7.4" fill="#fff" stroke="#c33" stroke-width="1.5"/>
+<text x="366.5" y="978.3" text-anchor="middle" font-weight="bold" font-size="10">HALL / CORREDOR</text>
+<text x="366.5" y="990.3" text-anchor="middle" font-size="9" fill="#444">6.6 m²</text>
+<text x="190.4" y="949.5" text-anchor="middle" font-weight="bold" font-size="10">IRMÃOS</text>
+<text x="190.4" y="961.5" text-anchor="middle" font-size="9" fill="#444">12.0 m²</text>
+<text x="317.8" y="761.0" text-anchor="middle" font-weight="bold" font-size="10">PROTAGONISTA</text>
+<text x="317.8" y="773.0" text-anchor="middle" font-size="9" fill="#444">5.9 m²</text>
+<text x="171.8" y="722.6" text-anchor="middle" font-weight="bold" font-size="10">DEPÓSITO</text>
+<text x="171.8" y="734.6" text-anchor="middle" font-size="9" fill="#444">3.7 m²</text>
+<text x="84.4" y="1083.4" font-size="10" fill="#333">fachada sul (entrada) ↓   externo 6.00 × 6.40 m</text>
+<text x="511.20000000000005" y="600.5999999999999" font-size="13" font-weight="bold">PROPOSTA — 1º andar</text>
+<rect x="536.0" y="633.4" width="421.6" height="434.0" fill="#9a9a9a" stroke="#333"/>
+<rect x="791.4" y="888.8" width="152.5" height="164.9" fill="#F0E7D0" stroke="none"/>
+<rect x="791.4" y="647.0" width="93.0" height="241.8" fill="#F0E7D0" stroke="none"/>
+<rect x="549.6" y="840.5" width="234.4" height="213.3" fill="#D6E4C6" stroke="none"/>
+<rect x="549.6" y="647.0" width="89.3" height="186.0" fill="#D9D9D9" stroke="none"/>
+<rect x="642.6" y="647.0" width="141.4" height="186.0" fill="#F2D4D4" stroke="none"/>
+<rect x="888.2" y="647.0" width="55.8" height="241.8" fill="#D9C7E4" stroke="none"/>
+<rect x="784.0" y="968.2" width="7.4" height="49.6" fill="#fff" stroke="#c33" stroke-width="1.5"/>
+<rect x="784.0" y="769.8" width="7.4" height="49.6" fill="#fff" stroke="#c33" stroke-width="1.5"/>
+<rect x="582.5" y="833.0" width="49.6" height="7.4" fill="#fff" stroke="#c33" stroke-width="1.5"/>
+<rect x="549.6" y="989.9" width="117.8" height="55.8" fill="#fff" fill-opacity="0.7" stroke="#555" stroke-dasharray="3 2"/>
+<text x="608.5" y="1020.8" text-anchor="middle" font-size="9" fill="#333">cama</text>
+<rect x="549.6" y="893.8" width="117.8" height="55.8" fill="#fff" fill-opacity="0.7" stroke="#555" stroke-dasharray="3 2"/>
+<text x="608.5" y="924.7" text-anchor="middle" font-size="9" fill="#333">cama</text>
+<rect x="549.6" y="955.8" width="24.8" height="27.9" fill="#fff" fill-opacity="0.7" stroke="#555" stroke-dasharray="3 2"/>
+<rect x="712.7" y="840.5" width="71.3" height="34.7" fill="#fff" fill-opacity="0.7" stroke="#555" stroke-dasharray="3 2"/>
+<text x="748.4" y="860.8" text-anchor="middle" font-size="9" fill="#333">guarda-roupa</text>
+<rect x="746.8" y="1024.0" width="37.2" height="28.5" fill="#fff" fill-opacity="0.7" stroke="#555" stroke-dasharray="3 2"/>
+<rect x="642.6" y="720.2" width="117.8" height="55.8" fill="#fff" fill-opacity="0.7" stroke="#555" stroke-dasharray="3 2"/>
+<text x="701.5" y="751.1" text-anchor="middle" font-size="9" fill="#333">cama</text>
+<rect x="749.9" y="647.0" width="34.1" height="54.6" fill="#fff" fill-opacity="0.7" stroke="#555" stroke-dasharray="3 2"/>
+<text x="767.0" y="677.3" text-anchor="middle" font-size="9" fill="#333">guarda-roupa</text>
+<rect x="549.6" y="647.0" width="24.8" height="184.8" fill="#fff" fill-opacity="0.7" stroke="#555" stroke-dasharray="3 2"/>
+<text x="562.0" y="742.4" text-anchor="middle" font-size="9" fill="#333">prateleiras</text>
+<text x="867.7" y="961.3" text-anchor="middle" font-weight="bold" font-size="10">HALL / CORREDOR</text>
+<text x="867.7" y="973.3" text-anchor="middle" font-size="9" fill="#444">12.4 m²</text>
+<text x="666.8" y="937.1" text-anchor="middle" font-weight="bold" font-size="10">IRMÃOS</text>
+<text x="666.8" y="949.1" text-anchor="middle" font-size="9" fill="#444">13.0 m²</text>
+<text x="594.3" y="730.0" text-anchor="middle" font-weight="bold" font-size="10">DEPÓSITO</text>
+<text x="594.3" y="742.0" text-anchor="middle" font-size="9" fill="#444">4.3 m²</text>
+<text x="713.3" y="730.0" text-anchor="middle" font-weight="bold" font-size="10">PROTAGONISTA</text>
+<text x="713.3" y="742.0" text-anchor="middle" font-size="9" fill="#444">6.8 m²</text>
+<text x="536.0" y="1083.4" font-size="10" fill="#333">fachada sul (entrada) ↓   externo 6.80 × 7.00 m</text>
+</svg>

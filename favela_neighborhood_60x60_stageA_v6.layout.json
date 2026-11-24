@@ -1,0 +1,1159 @@
+{
+ "version": "stageA_v3",
+ "seed": 20261120,
+ "size_m": [
+  60,
+  60
+ ],
+ "base": "C:\\Users\\erlik\\Desktop\\favela\\favela_stage1_v10_home.blend",
+ "buildings": {
+  "B005": {
+   "name": "row B005",
+   "kind": "attached",
+   "prop": 5,
+   "rect": [
+    0.4493977279282212,
+    0.42078207667350576,
+    14.165026633925747,
+    7.382164239822458
+   ],
+   "volumes": 3,
+   "storeys": 2,
+   "storeys_with_unfinished": 2,
+   "colour": "blue",
+   "roofs": [
+    "flat",
+    "flat",
+    "flat"
+   ],
+   "roof": "flat",
+   "base_z": 0.826,
+   "height_m": 6.15,
+   "tier": "-",
+   "features": [
+    "shop",
+    "partial_upper"
+   ],
+   "rot": 0.0,
+   "facing": "-",
+   "door_access": [
+    9.94,
+    7.69
+   ],
+   "door_access_z": 0.672,
+   "entrance_risers": 1,
+   "setback": false,
+   "overhang": false
+  },
+  "B006": {
+   "name": "row B006",
+   "kind": "house",
+   "prop": 6,
+   "rect": [
+    12.936751708441752,
+    1.5958207122924053,
+    18.371477868692057,
+    6.6325434547822955
+   ],
+   "volumes": 1,
+   "storeys": 1,
+   "storeys_with_unfinished": 1,
+   "colour": "brick",
+   "roofs": [
+    "flat"
+   ],
+   "roof": "flat",
+   "base_z": 0.932,
+   "height_m": 4.4,
+   "tier": "-",
+   "features": [
+    "shop",
+    "tank"
+   ],
+   "rot": 0.0,
+   "facing": "-",
+   "door_access": [
+    13.77,
+    7.24
+   ],
+   "door_access_z": 0.602,
+   "entrance_risers": 2,
+   "setback": false,
+   "overhang": false
+  },
+  "B007": {
+   "name": "row B007",
+   "kind": "attached",
+   "prop": 7,
+   "rect": [
+    17.84523763197291,
+    1.684167260859617,
+    26.110382149767958,
+    7.480808889102544
+   ],
+   "volumes": 2,
+   "storeys": 2,
+   "storeys_with_unfinished": 2,
+   "colour": "white",
+   "roofs": [
+    "flat",
+    "flat"
+   ],
+   "roof": "flat",
+   "base_z": 0.857,
+   "height_m": 7.1,
+   "tier": "-",
+   "features": [
+    "shop",
+    "tank",
+    "partial_upper"
+   ],
+   "rot": 0.0,
+   "facing": "-",
+   "door_access": [
+    21.72,
+    8.29
+   ],
+   "door_access_z": 0.539,
+   "entrance_risers": 2,
+   "setback": false,
+   "overhang": false
+  },
+  "B008": {
+   "name": "row B008",
+   "kind": "row",
+   "prop": 8,
+   "rect": [
+    28.13647871357238,
+    1.1509365627251418,
+    33.27128085727842,
+    8.014393651479114
+   ],
+   "volumes": 2,
+   "storeys": 1,
+   "storeys_with_unfinished": 2,
+   "colour": "grey",
+   "roofs": [
+    "flat",
+    "frame"
+   ],
+   "roof": "flat+frame",
+   "base_z": 0.962,
+   "height_m": 6.4,
+   "tier": "-",
+   "features": [
+    "setback",
+    "partial_upper"
+   ],
+   "rot": 0.0,
+   "facing": "-",
+   "door_access": [
+    29.2,
+    8.73
+   ],
+   "door_access_z": 0.476,
+   "entrance_risers": 3,
+   "setback": true,
+   "overhang": false
+  },
+  "B009": {
+   "name": "row B009",
+   "kind": "attached",
+   "prop": 9,
+   "rect": [
+    33.1153194071697,
+    0.4964732405958796,
+    41.1260798283672,
+    8.335784507376573
+   ],
+   "volumes": 2,
+   "storeys": 1,
+   "storeys_with_unfinished": 1,
+   "colour": "brick",
+   "roofs": [
+    "flat",
+    "flat_open"
+   ],
+   "roof": "flat+flat_open",
+   "base_z": 0.787,
+   "height_m": 4.7,
+   "tier": "-",
+   "features": [
+    "shop",
+    "tank",
+    "partial_upper"
+   ],
+   "rot": 0.0,
+   "facing": "-",
+   "door_access": [
+    38.31,
+    8.6
+   ],
+   "door_access_z": 0.479,
+   "entrance_risers": 2,
+   "setback": false,
+   "overhang": false
+  },
+  "B010": {
+   "name": "row B010",
+   "kind": "house",
+   "prop": 10,
+   "rect": [
+    41.973522166101056,
+    1.5948195205170501,
+    46.827293741705944,
+    6.273502617069328
+   ],
+   "volumes": 1,
+   "storeys": 1,
+   "storeys_with_unfinished": 1,
+   "colour": "grey",
+   "roofs": [
+    "slab_rebar"
+   ],
+   "roof": "slab_rebar",
+   "base_z": 0.938,
+   "height_m": 4.15,
+   "tier": "-",
+   "features": [
+    "shop"
+   ],
+   "rot": 0.0,
+   "facing": "-",
+   "door_access": [
+    44.11,
+    7.17
+   ],
+   "door_access_z": 0.44,
+   "entrance_risers": 3,
+   "setback": false,
+   "overhang": false
+  },
+  "B011": {
+   "name": "row B011",
+   "kind": "attached",
+   "prop": 11,
+   "rect": [
+    49.5153191348586,
+    0.8561669111762518,
+    59.59817391190737,
+    8.418411188383278
+   ],
+   "volumes": 3,
+   "storeys": 2,
+   "storeys_with_unfinished": 2,
+   "colour": "grey",
+   "roofs": [
+    "slab_rebar",
+    "flat",
+    "flat"
+   ],
+   "roof": "flat+slab_rebar",
+   "base_z": 0.665,
+   "height_m": 6.85,
+   "tier": "-",
+   "features": [
+    "balcony",
+    "partial_upper"
+   ],
+   "rot": 0.0,
+   "facing": "-",
+   "door_access": [
+    49.56,
+    3.29
+   ],
+   "door_access_z": 0.254,
+   "entrance_risers": 2,
+   "setback": false,
+   "overhang": false
+  },
+  "B013": {
+   "name": "row B013",
+   "kind": "attached",
+   "prop": 13,
+   "rect": [
+    1.062108508570228,
+    16.081778087315698,
+    12.5466526922041,
+    25.161797330249666
+   ],
+   "volumes": 4,
+   "storeys": 1,
+   "storeys_with_unfinished": 1,
+   "colour": "sage",
+   "roofs": [
+    "flat",
+    "flat",
+    "flat",
+    "flat_open"
+   ],
+   "roof": "flat+flat_open",
+   "base_z": 1.889,
+   "height_m": 4.4,
+   "tier": "-",
+   "features": [
+    "tank",
+    "partial_upper"
+   ],
+   "rot": 0.0,
+   "facing": "-",
+   "door_access": [
+    12.82,
+    18.29
+   ],
+   "door_access_z": 1.325,
+   "entrance_risers": 3,
+   "setback": false,
+   "overhang": false
+  },
+  "B014": {
+   "name": "row B014",
+   "kind": "house",
+   "prop": 14,
+   "rect": [
+    19.55022858775769,
+    38.03002520252089,
+    23.121809897089403,
+    44.096744222575424
+   ],
+   "volumes": 1,
+   "storeys": 1,
+   "storeys_with_unfinished": 1,
+   "colour": "grey",
+   "roofs": [
+    "flat"
+   ],
+   "roof": "flat",
+   "base_z": 3.48,
+   "height_m": 4.1,
+   "tier": "-",
+   "features": [],
+   "rot": 0.0,
+   "facing": "-",
+   "door_access": [
+    23.98,
+    40.0
+   ],
+   "door_access_z": 3.29,
+   "entrance_risers": 1,
+   "setback": false,
+   "overhang": false
+  },
+  "B015": {
+   "name": "row B015",
+   "kind": "attached",
+   "prop": 15,
+   "rect": [
+    26.058206702806967,
+    36.92042268473651,
+    30.339692161085182,
+    45.47521383132448
+   ],
+   "volumes": 2,
+   "storeys": 2,
+   "storeys_with_unfinished": 2,
+   "colour": "grey",
+   "roofs": [
+    "slab_rebar",
+    "flat"
+   ],
+   "roof": "flat+slab_rebar",
+   "base_z": 4.103,
+   "height_m": 6.75,
+   "tier": "-",
+   "features": [
+    "partial_upper"
+   ],
+   "rot": 0.0,
+   "facing": "-",
+   "door_access": [
+    25.1,
+    43.54
+   ],
+   "door_access_z": 3.544,
+   "entrance_risers": 3,
+   "setback": false,
+   "overhang": false
+  },
+  "B016": {
+   "name": "row B016",
+   "kind": "house",
+   "prop": 16,
+   "rect": [
+    30.14683631112159,
+    37.90739313982511,
+    35.447466524283676,
+    47.26689421003831
+   ],
+   "volumes": 1,
+   "storeys": 2,
+   "storeys_with_unfinished": 2,
+   "colour": "coral",
+   "roofs": [
+    "slab_rebar"
+   ],
+   "roof": "slab_rebar",
+   "base_z": 3.401,
+   "height_m": 6.85,
+   "tier": "-",
+   "features": [],
+   "rot": 0.0,
+   "facing": "-",
+   "door_access": [
+    32.03,
+    37.22
+   ],
+   "door_access_z": 3.159,
+   "entrance_risers": 1,
+   "setback": false,
+   "overhang": false
+  },
+  "B017": {
+   "name": "row B017",
+   "kind": "house",
+   "prop": 17,
+   "rect": [
+    34.43777867064247,
+    37.21881660996421,
+    40.80915463079491,
+    44.04575794538244
+   ],
+   "volumes": 2,
+   "storeys": 2,
+   "storeys_with_unfinished": 3,
+   "colour": "brick",
+   "roofs": [
+    "flat",
+    "flat_open"
+   ],
+   "roof": "flat+flat_open",
+   "base_z": 3.778,
+   "height_m": 8.6,
+   "tier": "-",
+   "features": [
+    "balcony",
+    "partial_upper"
+   ],
+   "rot": 0.0,
+   "facing": "-",
+   "door_access": [
+    40.81,
+    38.63
+   ],
+   "door_access_z": 3.2,
+   "entrance_risers": 3,
+   "setback": false,
+   "overhang": false
+  },
+  "B018": {
+   "name": "row B018",
+   "kind": "row",
+   "prop": 18,
+   "rect": [
+    41.95872025471054,
+    34.137997698661074,
+    48.56200411481143,
+    41.374936743585565
+   ],
+   "volumes": 2,
+   "storeys": 2,
+   "storeys_with_unfinished": 2,
+   "colour": "turq",
+   "roofs": [
+    "flat",
+    "flat"
+   ],
+   "roof": "flat",
+   "base_z": 3.224,
+   "height_m": 7.4,
+   "tier": "-",
+   "features": [
+    "tank",
+    "partial_upper"
+   ],
+   "rot": 0.0,
+   "facing": "-",
+   "door_access": [
+    47.26,
+    35.07
+   ],
+   "door_access_z": 2.8,
+   "entrance_risers": 2,
+   "setback": false,
+   "overhang": false
+  },
+  "B022": {
+   "name": "row B022",
+   "kind": "attached",
+   "prop": 22,
+   "rect": [
+    15.647904440266142,
+    18.972610465197743,
+    26.12004545142794,
+    33.782637001313454
+   ],
+   "volumes": 6,
+   "storeys": 2,
+   "storeys_with_unfinished": 2,
+   "colour": "pink",
+   "roofs": [
+    "gable_y",
+    "flat",
+    "flat_open",
+    "flat",
+    "flat",
+    "flat_open"
+   ],
+   "roof": "flat+flat_open+gable_y",
+   "base_z": 1.792,
+   "height_m": 7.1,
+   "tier": "-",
+   "features": [
+    "tank",
+    "partial_upper"
+   ],
+   "rot": 0.0,
+   "facing": "-",
+   "door_access": [
+    15.92,
+    21.27
+   ],
+   "door_access_z": 1.575,
+   "entrance_risers": 1,
+   "setback": false,
+   "overhang": false
+  },
+  "B028": {
+   "name": "row B028",
+   "kind": "row",
+   "prop": 28,
+   "rect": [
+    35.07661872380931,
+    28.570176317111713,
+    42.416152787101446,
+    35.099747137841
+   ],
+   "volumes": 1,
+   "storeys": 1,
+   "storeys_with_unfinished": 1,
+   "colour": "grey",
+   "roofs": [
+    "mono_S"
+   ],
+   "roof": "mono_S",
+   "base_z": 2.744,
+   "height_m": 3.8,
+   "tier": "-",
+   "features": [],
+   "rot": 0.0,
+   "facing": "-",
+   "door_access": [
+    42.32,
+    29.97
+   ],
+   "door_access_z": 2.502,
+   "entrance_risers": 1,
+   "setback": false,
+   "overhang": false
+  },
+  "B030": {
+   "name": "row B030",
+   "kind": "attached",
+   "prop": 30,
+   "rect": [
+    41.69986422545094,
+    21.367142499512347,
+    52.16659601114061,
+    29.914958633913194
+   ],
+   "volumes": 3,
+   "storeys": 1,
+   "storeys_with_unfinished": 2,
+   "colour": "mustard",
+   "roofs": [
+    "flat",
+    "flat",
+    "frame"
+   ],
+   "roof": "flat+frame",
+   "base_z": 2.501,
+   "height_m": 6.2,
+   "tier": "-",
+   "features": [
+    "setback",
+    "partial_upper"
+   ],
+   "rot": 0.0,
+   "facing": "-",
+   "door_access": [
+    47.48,
+    29.83
+   ],
+   "door_access_z": 2.334,
+   "entrance_risers": 1,
+   "setback": true,
+   "overhang": false
+  },
+  "B032": {
+   "name": "row B032",
+   "kind": "attached",
+   "prop": 32,
+   "rect": [
+    0.6560881946984449,
+    33.100302519587004,
+    10.827113659002325,
+    41.80999811317304
+   ],
+   "volumes": 3,
+   "storeys": 1,
+   "storeys_with_unfinished": 1,
+   "colour": "grey",
+   "roofs": [
+    "flat",
+    "flat",
+    "flat_open"
+   ],
+   "roof": "flat+flat_open",
+   "base_z": 4.784,
+   "height_m": 4.5,
+   "tier": "-",
+   "features": [
+    "tank",
+    "partial_upper"
+   ],
+   "rot": 0.0,
+   "facing": "-",
+   "door_access": [
+    7.27,
+    39.55
+   ],
+   "door_access_z": 4.644,
+   "entrance_risers": 1,
+   "setback": false,
+   "overhang": false
+  },
+  "B036": {
+   "name": "row B036",
+   "kind": "attached",
+   "prop": 36,
+   "rect": [
+    0.7634038021556202,
+    41.759701238189564,
+    9.584297717811964,
+    53.4192110400625
+   ],
+   "volumes": 3,
+   "storeys": 1,
+   "storeys_with_unfinished": 1,
+   "colour": "ochre",
+   "roofs": [
+    "flat",
+    "flat_open",
+    "flat_open"
+   ],
+   "roof": "flat+flat_open",
+   "base_z": 5.801,
+   "height_m": 3.65,
+   "tier": "-",
+   "features": [
+    "partial_upper"
+   ],
+   "rot": 0.0,
+   "facing": "-",
+   "door_access": [
+    1.68,
+    44.43
+   ],
+   "door_access_z": 5.177,
+   "entrance_risers": 3,
+   "setback": false,
+   "overhang": false
+  },
+  "B067": {
+   "name": "back B067",
+   "kind": "attached",
+   "prop": 67,
+   "rect": [
+    9.587798875690424,
+    49.073921322308806,
+    23.123794788890383,
+    59.35478641979665
+   ],
+   "volumes": 5,
+   "storeys": 1,
+   "storeys_with_unfinished": 1,
+   "colour": "turq",
+   "roofs": [
+    "slab_rebar",
+    "flat",
+    "flat",
+    "flat",
+    "flat"
+   ],
+   "roof": "flat+slab_rebar",
+   "base_z": 5.187,
+   "height_m": 4.25,
+   "tier": "-",
+   "features": [
+    "partial_upper"
+   ],
+   "rot": 0.0,
+   "facing": "-",
+   "door_access": [
+    18.16,
+    57.97
+   ],
+   "door_access_z": 4.853,
+   "entrance_risers": 2,
+   "setback": false,
+   "overhang": false
+  },
+  "B040": {
+   "name": "row B040",
+   "kind": "attached",
+   "prop": 40,
+   "rect": [
+    26.23625725184887,
+    48.78143065008378,
+    43.562026761265116,
+    59.25599750215718
+   ],
+   "volumes": 4,
+   "storeys": 2,
+   "storeys_with_unfinished": 2,
+   "colour": "brick",
+   "roofs": [
+    "flat",
+    "flat",
+    "flat_open",
+    "flat"
+   ],
+   "roof": "flat+flat_open",
+   "base_z": 4.385,
+   "height_m": 5.95,
+   "tier": "-",
+   "features": [
+    "balcony",
+    "partial_upper"
+   ],
+   "rot": 0.0,
+   "facing": "-",
+   "door_access": [
+    25.32,
+    52.61
+   ],
+   "door_access_z": 4.2,
+   "entrance_risers": 1,
+   "setback": false,
+   "overhang": false
+  },
+  "B041": {
+   "name": "row B041",
+   "kind": "attached",
+   "prop": 41,
+   "rect": [
+    33.374966961166834,
+    44.78376605137954,
+    40.96277475767935,
+    52.14268420585134
+   ],
+   "volumes": 2,
+   "storeys": 1,
+   "storeys_with_unfinished": 1,
+   "colour": "white",
+   "roofs": [
+    "mono_E",
+    "flat"
+   ],
+   "roof": "flat+mono_E",
+   "base_z": 4.151,
+   "height_m": 3.9,
+   "tier": "-",
+   "features": [
+    "partial_upper"
+   ],
+   "rot": 0.0,
+   "facing": "-",
+   "door_access": [
+    41.4,
+    49.06
+   ],
+   "door_access_z": 3.948,
+   "entrance_risers": 1,
+   "setback": false,
+   "overhang": false
+  },
+  "B042": {
+   "name": "row B042",
+   "kind": "house",
+   "prop": 42,
+   "rect": [
+    35.10974489170547,
+    51.80478056303506,
+    43.17264101951903,
+    57.33829993944619
+   ],
+   "volumes": 1,
+   "storeys": 1,
+   "storeys_with_unfinished": 1,
+   "colour": "white",
+   "roofs": [
+    "slab_rebar"
+   ],
+   "roof": "slab_rebar",
+   "base_z": 4.826,
+   "height_m": 4.4,
+   "tier": "-",
+   "features": [
+    "tank"
+   ],
+   "rot": 0.0,
+   "facing": "-",
+   "door_access": [
+    43.4,
+    52.48
+   ],
+   "door_access_z": 4.263,
+   "entrance_risers": 3,
+   "setback": false,
+   "overhang": false
+  },
+  "B046": {
+   "name": "row B046",
+   "kind": "attached",
+   "prop": 46,
+   "rect": [
+    10.570313957006876,
+    44.18880176219561,
+    15.420560515748221,
+    52.3121005660041
+   ],
+   "volumes": 2,
+   "storeys": 2,
+   "storeys_with_unfinished": 2,
+   "colour": "brick",
+   "roofs": [
+    "flat",
+    "flat"
+   ],
+   "roof": "flat",
+   "base_z": 5.633,
+   "height_m": 6.05,
+   "tier": "-",
+   "features": [
+    "partial_upper"
+   ],
+   "rot": 0.0,
+   "facing": "-",
+   "door_access": [
+    10.57,
+    44.88
+   ],
+   "door_access_z": 5.238,
+   "entrance_risers": 2,
+   "setback": false,
+   "overhang": false
+  },
+  "B047": {
+   "name": "row B047",
+   "kind": "attached",
+   "prop": 47,
+   "rect": [
+    50.724978992788934,
+    51.596530753256275,
+    59.561174536619674,
+    59.43399573957708
+   ],
+   "volumes": 2,
+   "storeys": 1,
+   "storeys_with_unfinished": 1,
+   "colour": "brick",
+   "roofs": [
+    "slab_rebar",
+    "flat_open"
+   ],
+   "roof": "flat_open+slab_rebar",
+   "base_z": 6.512,
+   "height_m": 4.4,
+   "tier": "-",
+   "features": [
+    "tank",
+    "partial_upper"
+   ],
+   "rot": 0.0,
+   "facing": "-",
+   "door_access": [
+    54.15,
+    52.21
+   ],
+   "door_access_z": 5.894,
+   "entrance_risers": 3,
+   "setback": false,
+   "overhang": false
+  },
+  "B049": {
+   "name": "row B049",
+   "kind": "attached",
+   "prop": 49,
+   "rect": [
+    50.4616408483964,
+    43.83258178209189,
+    59.17237051881874,
+    52.367228827508306
+   ],
+   "volumes": 3,
+   "storeys": 1,
+   "storeys_with_unfinished": 1,
+   "colour": "blue",
+   "roofs": [
+    "mono_E",
+    "flat",
+    "flat"
+   ],
+   "roof": "flat+mono_E",
+   "base_z": 6.16,
+   "height_m": 4.4,
+   "tier": "-",
+   "features": [
+    "tank",
+    "partial_upper"
+   ],
+   "rot": 0.0,
+   "facing": "-",
+   "door_access": [
+    53.39,
+    51.77
+   ],
+   "door_access_z": 5.84,
+   "entrance_risers": 2,
+   "setback": false,
+   "overhang": false
+  },
+  "B019": {
+   "name": "row B019",
+   "kind": "attached",
+   "prop": 19,
+   "rect": [
+    48.518401967893574,
+    28.654923992012524,
+    59.29873740807613,
+    39.3307392070508
+   ],
+   "volumes": 4,
+   "storeys": 1,
+   "storeys_with_unfinished": 1,
+   "colour": "mustard",
+   "roofs": [
+    "flat",
+    "flat_open",
+    "flat",
+    "flat"
+   ],
+   "roof": "flat+flat_open",
+   "base_z": 3.01,
+   "height_m": 3.45,
+   "tier": "-",
+   "features": [
+    "partial_upper"
+   ],
+   "rot": 0.0,
+   "facing": "-",
+   "door_access": [
+    49.12,
+    31.26
+   ],
+   "door_access_z": 2.413,
+   "entrance_risers": 3,
+   "setback": false,
+   "overhang": false
+  }
+ },
+ "stairs": {
+  "S2_PLT_A": {
+   "street": "S2",
+   "platform": "PLT_A",
+   "risers": 10,
+   "riser_m": 0.1645,
+   "tread_m": 0.31,
+   "width_m": 1.99,
+   "z_lo": 2.617,
+   "z_hi": 4.262,
+   "bottom": [
+    14.8,
+    33.95
+   ],
+   "top": [
+    12.31,
+    35.8
+   ]
+  },
+  "S8_PLT_A": {
+   "street": "S8",
+   "platform": "PLT_A",
+   "risers": 7,
+   "riser_m": 0.1756,
+   "tread_m": 0.443,
+   "width_m": 1.37,
+   "z_lo": 4.964,
+   "z_hi": 6.194,
+   "bottom": [
+    6.69,
+    57.14
+   ],
+   "top": [
+    6.49,
+    54.07
+   ]
+  },
+  "S10_PLT_B": {
+   "street": "S10",
+   "platform": "PLT_B",
+   "risers": 10,
+   "riser_m": 0.1628,
+   "tread_m": 0.35,
+   "width_m": 1.63,
+   "z_lo": 4.319,
+   "z_hi": 5.947,
+   "bottom": [
+    46.12,
+    52.25
+   ],
+   "top": [
+    49.21,
+    53.87
+   ]
+  },
+  "MKT_roof": {
+   "street": null,
+   "platform": null,
+   "risers": 14,
+   "riser_m": 0.1736,
+   "tread_m": 0.275,
+   "width_m": 1.6,
+   "z_lo": 1.32,
+   "z_hi": 3.75,
+   "bottom": [
+    52.9,
+    18.2
+   ],
+   "top": [
+    49.05,
+    18.2
+   ]
+  }
+ },
+ "market": {
+  "rect": [
+   39.5,
+   12.4,
+   49.0,
+   20.0
+  ],
+  "floor_z": 1.05,
+  "roof_z": 3.75,
+  "opening_x": [
+   40.3,
+   45.5
+  ],
+  "interior_clear_m": 2.5,
+  "interior": [
+   39.8,
+   12.700000000000001,
+   48.7,
+   19.7
+  ]
+ },
+ "streets": {
+  "P": {
+   "name": "Rua Principal",
+   "kind": 1,
+   "width_m": 3.8,
+   "length_m": 61.0
+  },
+  "S1": {
+   "name": "Rua da Volta",
+   "kind": 2,
+   "width_m": 2.4,
+   "length_m": 80.9
+  },
+  "A1": {
+   "name": "Beco da Casa",
+   "kind": 3,
+   "width_m": 1.7,
+   "length_m": 7.3
+  },
+  "A2": {
+   "name": "Beco do Mercado",
+   "kind": 3,
+   "width_m": 1.6,
+   "length_m": 23.2
+  },
+  "A3": {
+   "name": "Escada Sul 1",
+   "kind": 3,
+   "width_m": 1.5,
+   "length_m": 8.6
+  },
+  "A4": {
+   "name": "Escada Sul 2",
+   "kind": 3,
+   "width_m": 1.5,
+   "length_m": 8.2
+  },
+  "S2": {
+   "name": "Ladeira Oeste",
+   "kind": 2,
+   "width_m": 1.9,
+   "length_m": 19.7
+  },
+  "S3": {
+   "name": "Beco da Caixa",
+   "kind": 2,
+   "width_m": 1.9,
+   "length_m": 25.6
+  },
+  "S4": {
+   "name": "Ladeira Leste",
+   "kind": 2,
+   "width_m": 1.9,
+   "length_m": 27.1
+  },
+  "S5": {
+   "name": "Rua do Alto",
+   "kind": 2,
+   "width_m": 1.9,
+   "length_m": 17.2
+  },
+  "S6": {
+   "name": "Beco do Leste",
+   "kind": 3,
+   "width_m": 1.6,
+   "length_m": 7.3
+  },
+  "S8": {
+   "name": "Viela Norte",
+   "kind": 3,
+   "width_m": 1.6,
+   "length_m": 23.1
+  },
+  "S10": {
+   "name": "Viela do Alto",
+   "kind": 3,
+   "width_m": 1.6,
+   "length_m": 20.1
+  },
+  "S11": {
+   "name": "Beco do Muro",
+   "kind": 3,
+   "width_m": 1.4,
+   "length_m": 15.1
+  },
+  "S12": {
+   "name": "Beco da Lavanderia",
+   "kind": 3,
+   "width_m": 1.4,
+   "length_m": 14.4
+  }
+ },
+ "poles": 7
+}

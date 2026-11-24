@@ -1,0 +1,3154 @@
+{
+ "version": "stageA_plot_plan_r1",
+ "generator": "src/favela_res/parcels.py + tools/plot_plan_stageA.py",
+ "date": "2026-11-19",
+ "rules": {
+  "widths": [
+   5.6,
+   6.2,
+   5.0,
+   6.8,
+   5.4,
+   7.2,
+   5.8,
+   4.8,
+   6.4
+  ],
+  "cluster_sizes": [
+   3,
+   4,
+   2,
+   5,
+   3,
+   4
+  ],
+  "passage_m": 1.1,
+  "lot_max_m": 16.0,
+  "building_depth_max_m": 9.0,
+  "home_guideline": "4.3 m / 24.0 m2 (R1)",
+  "aprons": {
+   "1": 0.35,
+   "2": 0.6,
+   "3": 0.5
+  },
+  "sightlines": [
+   [
+    "Plaza -> landmark",
+    [
+     30.5,
+     32.3
+    ],
+    [
+     58.0,
+     58.0
+    ]
+   ],
+   [
+    "Ladeira Leste -> C7",
+    [
+     40.5,
+     35.5
+    ],
+    [
+     44.0,
+     60.0
+    ]
+   ],
+   [
+    "Rua do Alto -> C11",
+    [
+     47.0,
+     33.0
+    ],
+    [
+     60.0,
+     52.0
+    ]
+   ]
+  ],
+  "sight_buffer_m": 2.5
+ },
+ "v2_units_kept": {
+  "W1": {
+   "family": "D_row",
+   "storeys": 2
+  },
+  "W2": {
+   "family": "Old_plastered",
+   "storeys": 2
+  },
+  "S1": {
+   "family": "D_row",
+   "storeys": 2
+  },
+  "S2": {
+   "family": "D_low",
+   "storeys": 1
+  },
+  "S3": {
+   "family": "C_expand",
+   "storeys": 3
+  },
+  "S4": {
+   "family": "D_sheet",
+   "storeys": 2
+  },
+  "E1": {
+   "family": "D_row",
+   "storeys": 2
+  },
+  "E2": {
+   "family": "C_expand",
+   "storeys": 2
+  }
+ },
+ "plots": [
+  {
+   "street": "P",
+   "side": 0,
+   "cluster": "CL06",
+   "use": "shop",
+   "W": 3.0,
+   "lot_D": 3.4,
+   "free_D": 3.4,
+   "bld_W": 3.0,
+   "bld_D": 3.4,
+   "rear": null,
+   "corridor": 0.0,
+   "beco": null,
+   "beco_len": 0.0,
+   "infill": false,
+   "origin": [
+    16.9,
+    12.7
+   ],
+   "x_axis": [
+    0.9987,
+    -0.05103
+   ],
+   "y_axis": [
+    0.05103,
+    0.9987
+   ],
+   "angle_deg": -2.9,
+   "lot": [
+    [
+     16.900000000000002,
+     12.700000000000001
+    ],
+    [
+     19.89609065070522,
+     12.54689607203994
+    ],
+    [
+     20.06960843572662,
+     15.942465476172519
+    ],
+    [
+     17.073517785021405,
+     16.09556940413258
+    ]
+   ],
+   "bld": [
+    [
+     16.900000000000002,
+     12.700000000000001
+    ],
+    [
+     19.89609065070522,
+     12.54689607203994
+    ],
+    [
+     20.06960843572662,
+     15.942465476172519
+    ],
+    [
+     17.073517785021405,
+     16.09556940413258
+    ]
+   ],
+   "s": 17.73,
+   "centre": [
+    18.48,
+    14.32
+   ],
+   "area": "A",
+   "id": "A01",
+   "party": [],
+   "sightline": null,
+   "family": "D_low",
+   "storeys": 1,
+   "units": 0,
+   "ground_front_m": 0.92,
+   "ffl_m": 1.61,
+   "slope_under_building_m": 1.03,
+   "entrance_risers": 3,
+   "flags": [
+    "small: shop/utility only (R1)",
+    "steep: 1.03 m fall under the building (stepped foundation)",
+    "isolated (single-plot cluster)"
+   ],
+   "door_access": [
+    18.38,
+    12.32
+   ],
+   "door_to_street_m": 0.4
+  },
+  {
+   "street": "P",
+   "side": 0,
+   "cluster": "CL13",
+   "use": "shop",
+   "W": 3.6,
+   "lot_D": 3.4,
+   "free_D": 3.4,
+   "bld_W": 3.6,
+   "bld_D": 3.4,
+   "rear": null,
+   "corridor": 0.0,
+   "beco": null,
+   "beco_len": 0.0,
+   "infill": false,
+   "origin": [
+    46.884,
+    6.359
+   ],
+   "x_axis": [
+    -0.99551,
+    0.09462
+   ],
+   "y_axis": [
+    -0.09462,
+    -0.99551
+   ],
+   "angle_deg": 174.6,
+   "lot": [
+    [
+     46.883850035478986,
+     6.359384493604113
+    ],
+    [
+     43.300000000000004,
+     6.7
+    ],
+    [
+     42.978307577292775,
+     3.3152527442698543
+    ],
+    [
+     46.562157612771756,
+     2.9746372378739667
+    ]
+   ],
+   "bld": [
+    [
+     46.883850035478986,
+     6.359384493604113
+    ],
+    [
+     43.300000000000004,
+     6.7
+    ],
+    [
+     42.978307577292775,
+     3.3152527442698543
+    ],
+    [
+     46.562157612771756,
+     2.9746372378739667
+    ]
+   ],
+   "s": -44.272,
+   "centre": [
+    44.93,
+    4.84
+   ],
+   "area": "A",
+   "id": "A02",
+   "party": [],
+   "sightline": null,
+   "family": "D_low",
+   "storeys": 1,
+   "units": 0,
+   "ground_front_m": 0.42,
+   "ffl_m": 0.59,
+   "slope_under_building_m": 0.36,
+   "entrance_risers": 1,
+   "flags": [
+    "small: shop/utility only (R1)",
+    "isolated (single-plot cluster)"
+   ],
+   "door_access": [
+    45.12,
+    6.83
+   ],
+   "door_to_street_m": 0.2
+  },
+  {
+   "street": "S1",
+   "side": 0,
+   "cluster": "CL09",
+   "use": "shop",
+   "W": 3.6,
+   "lot_D": 3.4,
+   "free_D": 3.4,
+   "bld_W": 3.6,
+   "bld_D": 3.4,
+   "rear": null,
+   "corridor": 0.0,
+   "beco": null,
+   "beco_len": 0.0,
+   "infill": false,
+   "origin": [
+    26.419,
+    33.542
+   ],
+   "x_axis": [
+    -0.97759,
+    0.21052
+   ],
+   "y_axis": [
+    -0.21052,
+    -0.97759
+   ],
+   "angle_deg": 167.8,
+   "lot": [
+    [
+     26.41931912236705,
+     33.54211286134305
+    ],
+    [
+     22.9,
+     34.300000000000004
+    ],
+    [
+     22.184217702379545,
+     30.976198606653348
+    ],
+    [
+     25.703536824746596,
+     30.218311467996394
+    ]
+   ],
+   "bld": [
+    [
+     26.41931912236705,
+     33.54211286134305
+    ],
+    [
+     22.9,
+     34.300000000000004
+    ],
+    [
+     22.184217702379545,
+     30.976198606653348
+    ],
+    [
+     25.703536824746596,
+     30.218311467996394
+    ]
+   ],
+   "s": -16.966,
+   "centre": [
+    24.3,
+    32.26
+   ],
+   "area": "A",
+   "id": "A03",
+   "party": [],
+   "sightline": null,
+   "family": "D_low",
+   "storeys": 1,
+   "units": 0,
+   "ground_front_m": 2.87,
+   "ffl_m": 3.01,
+   "slope_under_building_m": 0.48,
+   "entrance_risers": 1,
+   "flags": [
+    "small: shop/utility only (R1)",
+    "isolated (single-plot cluster)"
+   ],
+   "door_access": [
+    24.72,
+    34.21
+   ],
+   "door_to_street_m": 0.4
+  },
+  {
+   "street": "S1",
+   "side": 0,
+   "cluster": "CL11",
+   "use": "shop",
+   "W": 4.2,
+   "lot_D": 4.2,
+   "free_D": 4.2,
+   "bld_W": 4.2,
+   "bld_D": 4.2,
+   "rear": null,
+   "corridor": 0.0,
+   "beco": null,
+   "beco_len": 0.0,
+   "infill": false,
+   "origin": [
+    39.69,
+    33.946
+   ],
+   "x_axis": [
+    -0.99933,
+    0.0366
+   ],
+   "y_axis": [
+    -0.0366,
+    -0.99933
+   ],
+   "angle_deg": 177.9,
+   "lot": [
+    [
+     39.68986528337703,
+     33.94640573088366
+    ],
+    [
+     35.49267960550211,
+     34.10013401533929
+    ],
+    [
+     35.33895132104648,
+     29.902948337464377
+    ],
+    [
+     39.5361369989214,
+     29.749220053008745
+    ]
+   ],
+   "bld": [
+    [
+     39.68986528337703,
+     33.94640573088366
+    ],
+    [
+     35.49267960550211,
+     34.10013401533929
+    ],
+    [
+     35.33895132104648,
+     29.902948337464377
+    ],
+    [
+     39.5361369989214,
+     29.749220053008745
+    ]
+   ],
+   "s": -36.321,
+   "centre": [
+    37.51,
+    31.92
+   ],
+   "area": "A",
+   "id": "A04",
+   "party": [],
+   "sightline": "Plaza -> landmark",
+   "family": "D_low",
+   "storeys": 1,
+   "units": 0,
+   "ground_front_m": 2.91,
+   "ffl_m": 3.09,
+   "slope_under_building_m": 0.59,
+   "entrance_risers": 1,
+   "flags": [
+    "small: shop/utility only (R1)",
+    "height cap 2 storeys (sightline: Plaza -> landmark)",
+    "isolated (single-plot cluster)"
+   ],
+   "door_access": [
+    37.6,
+    34.32
+   ],
+   "door_to_street_m": 0.7
+  },
+  {
+   "street": "S1",
+   "side": 0,
+   "cluster": "CL17",
+   "use": "shop",
+   "W": 3.0,
+   "lot_D": 3.8,
+   "free_D": 3.8,
+   "bld_W": 3.0,
+   "bld_D": 3.8,
+   "rear": null,
+   "corridor": 0.0,
+   "beco": null,
+   "beco_len": 0.0,
+   "infill": false,
+   "origin": [
+    53.577,
+    12.701
+   ],
+   "x_axis": [
+    -0.0258,
+    0.99967
+   ],
+   "y_axis": [
+    -0.99967,
+    -0.0258
+   ],
+   "angle_deg": 91.5,
+   "lot": [
+    [
+     53.577400515991286,
+     12.700998639526105
+    ],
+    [
+     53.5,
+     15.700000000000003
+    ],
+    [
+     49.70126494339973,
+     15.601959346411038
+    ],
+    [
+     49.778665459391014,
+     12.60295798593714
+    ]
+   ],
+   "bld": [
+    [
+     53.577400515991286,
+     12.700998639526105
+    ],
+    [
+     53.5,
+     15.700000000000003
+    ],
+    [
+     49.70126494339973,
+     15.601959346411038
+    ],
+    [
+     49.778665459391014,
+     12.60295798593714
+    ]
+   ],
+   "s": 12.815,
+   "centre": [
+    51.64,
+    14.15
+   ],
+   "area": "A",
+   "id": "A05",
+   "party": [],
+   "sightline": null,
+   "family": "D_low",
+   "storeys": 1,
+   "units": 0,
+   "ground_front_m": 0.97,
+   "ffl_m": 1.28,
+   "slope_under_building_m": 0.19,
+   "entrance_risers": 2,
+   "flags": [
+    "small: shop/utility only (R1)",
+    "isolated (single-plot cluster)"
+   ],
+   "door_access": [
+    53.84,
+    14.21
+   ],
+   "door_to_street_m": 0.2
+  },
+  {
+   "street": "P",
+   "side": 0,
+   "cluster": "CL03",
+   "use": "home",
+   "W": 5.8,
+   "lot_D": 5.6,
+   "free_D": 5.6,
+   "bld_W": 5.8,
+   "bld_D": 5.6,
+   "rear": null,
+   "corridor": 0.0,
+   "beco": null,
+   "beco_len": 0.0,
+   "infill": false,
+   "origin": [
+    12.496,
+    5.893
+   ],
+   "x_axis": [
+    -0.99936,
+    0.03577
+   ],
+   "y_axis": [
+    -0.03577,
+    -0.99936
+   ],
+   "angle_deg": 178.0,
+   "lot": [
+    [
+     12.496288710683327,
+     5.892545951099979
+    ],
+    [
+     6.7,
+     6.1000000000000005
+    ],
+    [
+     6.499699538993084,
+     0.503583313822995
+    ],
+    [
+     12.29598824967641,
+     0.29612926492297387
+    ]
+   ],
+   "bld": [
+    [
+     12.496288710683327,
+     5.892545951099979
+    ],
+    [
+     6.7,
+     6.1000000000000005
+    ],
+    [
+     6.499699538993084,
+     0.503583313822995
+    ],
+    [
+     12.29598824967641,
+     0.29612926492297387
+    ]
+   ],
+   "s": -9.378,
+   "centre": [
+    9.5,
+    3.2
+   ],
+   "area": "B",
+   "id": "B01",
+   "party": [
+    "right"
+   ],
+   "sightline": null,
+   "family": "D_row",
+   "storeys": 2,
+   "units": 1,
+   "ground_front_m": 0.55,
+   "ffl_m": 0.72,
+   "slope_under_building_m": 0.48,
+   "entrance_risers": 1,
+   "flags": [],
+   "door_access": [
+    9.61,
+    6.3
+   ],
+   "door_to_street_m": 0.6
+  },
+  {
+   "street": "P",
+   "side": 0,
+   "cluster": "CL03",
+   "use": "home",
+   "W": 5.8,
+   "lot_D": 5.8,
+   "free_D": 5.8,
+   "bld_W": 5.8,
+   "bld_D": 5.8,
+   "rear": null,
+   "corridor": 0.0,
+   "beco": null,
+   "beco_len": 0.0,
+   "infill": false,
+   "origin": [
+    6.7,
+    6.1
+   ],
+   "x_axis": [
+    -0.99936,
+    0.03577
+   ],
+   "y_axis": [
+    -0.03577,
+    -0.99936
+   ],
+   "angle_deg": 178.0,
+   "lot": [
+    [
+     6.7,
+     6.1000000000000005
+    ],
+    [
+     0.9037112893166732,
+     6.307454048900022
+    ],
+    [
+     0.696257240416652,
+     0.5111653382166947
+    ],
+    [
+     6.492545951099979,
+     0.30371128931667357
+    ]
+   ],
+   "bld": [
+    [
+     6.7,
+     6.1000000000000005
+    ],
+    [
+     0.9037112893166732,
+     6.307454048900022
+    ],
+    [
+     0.696257240416652,
+     0.5111653382166947
+    ],
+    [
+     6.492545951099979,
+     0.30371128931667357
+    ]
+   ],
+   "s": -3.578,
+   "centre": [
+    3.7,
+    3.31
+   ],
+   "area": "B",
+   "id": "B02",
+   "party": [
+    "left"
+   ],
+   "sightline": null,
+   "family": "D_row",
+   "storeys": 2,
+   "units": 1,
+   "ground_front_m": 0.55,
+   "ffl_m": 0.72,
+   "slope_under_building_m": 0.51,
+   "entrance_risers": 1,
+   "flags": [],
+   "door_access": [
+    3.81,
+    6.5
+   ],
+   "door_to_street_m": 0.3
+  },
+  {
+   "street": "S11",
+   "side": 0,
+   "cluster": "CL02",
+   "use": "home",
+   "W": 5.8,
+   "lot_D": 5.0,
+   "free_D": 5.0,
+   "bld_W": 5.8,
+   "bld_D": 5.0,
+   "rear": null,
+   "corridor": 0.0,
+   "beco": null,
+   "beco_len": 0.0,
+   "infill": false,
+   "origin": [
+    13.826,
+    22.404
+   ],
+   "x_axis": [
+    -0.91833,
+    0.39583
+   ],
+   "y_axis": [
+    -0.39583,
+    -0.91833
+   ],
+   "angle_deg": 156.7,
+   "lot": [
+    [
+     13.826288098045048,
+     22.40420926549834
+    ],
+    [
+     8.5,
+     24.700000000000003
+    ],
+    [
+     6.5208700564640845,
+     20.108372329271514
+    ],
+    [
+     11.847158154509131,
+     17.812581594769853
+    ]
+   ],
+   "bld": [
+    [
+     13.826288098045048,
+     22.40420926549834
+    ],
+    [
+     8.5,
+     24.700000000000003
+    ],
+    [
+     6.5208700564640845,
+     20.108372329271514
+    ],
+    [
+     11.847158154509131,
+     17.812581594769853
+    ]
+   ],
+   "s": 14.999,
+   "centre": [
+    10.17,
+    21.26
+   ],
+   "area": "B",
+   "id": "B03",
+   "party": [
+    "left"
+   ],
+   "sightline": null,
+   "family": "D_sheet",
+   "storeys": 2,
+   "units": 1,
+   "ground_front_m": 1.65,
+   "ffl_m": 1.88,
+   "slope_under_building_m": 0.44,
+   "entrance_risers": 2,
+   "flags": [
+    "shallow building depth < 5.2 m"
+   ],
+   "door_access": [
+    11.28,
+    23.83
+   ],
+   "door_to_street_m": 0.5
+  },
+  {
+   "street": "S12",
+   "side": 0,
+   "cluster": "CL02",
+   "use": "home",
+   "W": 5.8,
+   "lot_D": 5.0,
+   "free_D": 5.0,
+   "bld_W": 5.8,
+   "bld_D": 5.0,
+   "rear": null,
+   "corridor": 0.0,
+   "beco": null,
+   "beco_len": 0.0,
+   "infill": false,
+   "origin": [
+    1.3,
+    16.3
+   ],
+   "x_axis": [
+    0.98549,
+    0.16973
+   ],
+   "y_axis": [
+    -0.16973,
+    0.98549
+   ],
+   "angle_deg": 9.8,
+   "lot": [
+    [
+     1.3,
+     16.3
+    ],
+    [
+     7.015850382822476,
+     17.284405608064148
+    ],
+    [
+     6.167224858629247,
+     22.211862834635248
+    ],
+    [
+     0.45137447580677104,
+     21.2274572265711
+    ]
+   ],
+   "bld": [
+    [
+     1.3,
+     16.3
+    ],
+    [
+     7.015850382822476,
+     17.284405608064148
+    ],
+    [
+     6.167224858629247,
+     22.211862834635248
+    ],
+    [
+     0.45137447580677104,
+     21.2274572265711
+    ]
+   ],
+   "s": 6.948,
+   "centre": [
+    3.73,
+    19.26
+   ],
+   "area": "B",
+   "id": "B04",
+   "party": [
+    "right"
+   ],
+   "sightline": null,
+   "family": "D_row",
+   "storeys": 2,
+   "units": 1,
+   "ground_front_m": 1.18,
+   "ffl_m": 1.34,
+   "slope_under_building_m": 0.35,
+   "entrance_risers": 1,
+   "flags": [
+    "shallow building depth < 5.2 m"
+   ],
+   "door_access": [
+    4.21,
+    16.5
+   ],
+   "door_to_street_m": 0.5
+  },
+  {
+   "street": "S2",
+   "side": 0,
+   "cluster": "CL01",
+   "use": "home",
+   "W": 5.8,
+   "lot_D": 5.0,
+   "free_D": 5.0,
+   "bld_W": 5.8,
+   "bld_D": 5.0,
+   "rear": null,
+   "corridor": 0.0,
+   "beco": null,
+   "beco_len": 0.0,
+   "infill": false,
+   "origin": [
+    0.167,
+    46.834
+   ],
+   "x_axis": [
+    0.84163,
+    -0.54006
+   ],
+   "y_axis": [
+    0.54006,
+    0.84163
+   ],
+   "angle_deg": -32.7,
+   "lot": [
+    [
+     0.16728923956364938,
+     46.8344914263681
+    ],
+    [
+     5.048733623602279,
+     43.70215991046214
+    ],
+    [
+     7.749019413176381,
+     47.91030162084027
+    ],
+    [
+     2.8675750291377513,
+     51.04263313674623
+    ]
+   ],
+   "bld": [
+    [
+     0.16728923956364938,
+     46.8344914263681
+    ],
+    [
+     5.048733623602279,
+     43.70215991046214
+    ],
+    [
+     7.749019413176381,
+     47.91030162084027
+    ],
+    [
+     2.8675750291377513,
+     51.04263313674623
+    ]
+   ],
+   "s": -22.253,
+   "centre": [
+    3.96,
+    47.37
+   ],
+   "area": "C",
+   "id": "C01",
+   "party": [],
+   "sightline": null,
+   "family": "D_row",
+   "storeys": 2,
+   "units": 1,
+   "ground_front_m": 5.07,
+   "ffl_m": 5.49,
+   "slope_under_building_m": 0.76,
+   "entrance_risers": 2,
+   "flags": [
+    "shallow building depth < 5.2 m",
+    "isolated (single-plot cluster)"
+   ],
+   "door_access": [
+    2.45,
+    45.02
+   ],
+   "door_to_street_m": 0.3
+  },
+  {
+   "street": "S2",
+   "side": 0,
+   "cluster": "CL04",
+   "use": "home",
+   "W": 5.8,
+   "lot_D": 5.4,
+   "free_D": 5.4,
+   "bld_W": 5.8,
+   "bld_D": 5.4,
+   "rear": null,
+   "corridor": 0.0,
+   "beco": null,
+   "beco_len": 0.0,
+   "infill": false,
+   "origin": [
+    7.969,
+    37.748
+   ],
+   "x_axis": [
+    -0.8394,
+    0.54352
+   ],
+   "y_axis": [
+    -0.54352,
+    -0.8394
+   ],
+   "angle_deg": 147.1,
+   "lot": [
+    [
+     7.968512353291663,
+     37.74760607381526
+    ],
+    [
+     3.0999999999999996,
+     40.900000000000006
+    ],
+    [
+     0.16501255148316885,
+     36.367247119349145
+    ],
+    [
+     5.033524904774833,
+     33.2148531931644
+    ]
+   ],
+   "bld": [
+    [
+     7.968512353291663,
+     37.74760607381526
+    ],
+    [
+     3.0999999999999996,
+     40.900000000000006
+    ],
+    [
+     0.16501255148316885,
+     36.367247119349145
+    ],
+    [
+     5.033524904774833,
+     33.2148531931644
+    ]
+   ],
+   "s": 16.728,
+   "centre": [
+    4.07,
+    37.06
+   ],
+   "area": "C",
+   "id": "C02",
+   "party": [],
+   "sightline": null,
+   "family": "Old_plastered",
+   "storeys": 2,
+   "units": 1,
+   "ground_front_m": 4.48,
+   "ffl_m": 4.96,
+   "slope_under_building_m": 0.82,
+   "entrance_risers": 2,
+   "flags": [
+    "isolated (single-plot cluster)"
+   ],
+   "door_access": [
+    5.7,
+    39.58
+   ],
+   "door_to_street_m": 0.4
+  },
+  {
+   "street": "S3",
+   "side": 0,
+   "cluster": "CL07",
+   "use": "home",
+   "W": 5.8,
+   "lot_D": 6.0,
+   "free_D": 6.0,
+   "bld_W": 5.8,
+   "bld_D": 6.0,
+   "rear": null,
+   "corridor": 0.0,
+   "beco": null,
+   "beco_len": 0.0,
+   "infill": false,
+   "origin": [
+    22.668,
+    53.781
+   ],
+   "x_axis": [
+    -0.16693,
+    0.98597
+   ],
+   "y_axis": [
+    -0.98597,
+    -0.16693
+   ],
+   "angle_deg": 99.6,
+   "lot": [
+    [
+     22.66821507996859,
+     53.78138482157425
+    ],
+    [
+     21.700000000000003,
+     59.5
+    ],
+    [
+     15.784191194731982,
+     58.49839819313594
+    ],
+    [
+     16.75240627470057,
+     52.77978301471019
+    ]
+   ],
+   "bld": [
+    [
+     22.66821507996859,
+     53.78138482157425
+    ],
+    [
+     21.700000000000003,
+     59.5
+    ],
+    [
+     15.784191194731982,
+     58.49839819313594
+    ],
+    [
+     16.75240627470057,
+     52.77978301471019
+    ]
+   ],
+   "s": 52.143,
+   "centre": [
+    19.23,
+    56.14
+   ],
+   "area": "C",
+   "id": "C03",
+   "party": [],
+   "stair_side": "left",
+   "sightline": null,
+   "family": "C_expand",
+   "storeys": 3,
+   "units": 2,
+   "ground_front_m": 4.36,
+   "ffl_m": 4.99,
+   "slope_under_building_m": 0.6,
+   "entrance_risers": 3,
+   "flags": [
+    "isolated (single-plot cluster)"
+   ],
+   "door_access": [
+    22.48,
+    56.69
+   ],
+   "door_to_street_m": 0.8
+  },
+  {
+   "street": "S8",
+   "side": 0,
+   "cluster": "CL05",
+   "use": "home",
+   "W": 5.8,
+   "lot_D": 4.8,
+   "free_D": 4.8,
+   "bld_W": 5.8,
+   "bld_D": 4.8,
+   "rear": null,
+   "corridor": 0.0,
+   "beco": null,
+   "beco_len": 0.0,
+   "infill": false,
+   "origin": [
+    11.794,
+    47.293
+   ],
+   "x_axis": [
+    -0.05068,
+    -0.99872
+   ],
+   "y_axis": [
+    0.99872,
+    -0.05068
+   ],
+   "angle_deg": -92.9,
+   "lot": [
+    [
+     11.793922470397998,
+     47.29254776254759
+    ],
+    [
+     11.5,
+     41.5
+    ],
+    [
+     16.29383263107387,
+     41.256753817601655
+    ],
+    [
+     16.58775510147187,
+     47.04930158014925
+    ]
+   ],
+   "bld": [
+    [
+     11.793922470397998,
+     47.29254776254759
+    ],
+    [
+     11.5,
+     41.5
+    ],
+    [
+     16.29383263107387,
+     41.256753817601655
+    ],
+    [
+     16.58775510147187,
+     47.04930158014925
+    ]
+   ],
+   "s": -44.93,
+   "centre": [
+    14.04,
+    44.27
+   ],
+   "area": "C",
+   "id": "C04",
+   "party": [],
+   "sightline": null,
+   "family": "D_row",
+   "storeys": 2,
+   "units": 1,
+   "ground_front_m": 4.87,
+   "ffl_m": 5.62,
+   "slope_under_building_m": 0.64,
+   "entrance_risers": 3,
+   "flags": [
+    "shallow building depth < 5.2 m",
+    "isolated (single-plot cluster)"
+   ],
+   "door_access": [
+    11.35,
+    44.41
+   ],
+   "door_to_street_m": 0.4
+  },
+  {
+   "street": "S1",
+   "side": 0,
+   "cluster": "CL10",
+   "use": "home",
+   "W": 5.8,
+   "lot_D": 5.0,
+   "free_D": 5.0,
+   "bld_W": 5.8,
+   "bld_D": 5.0,
+   "rear": null,
+   "corridor": 0.0,
+   "beco": null,
+   "beco_len": 0.0,
+   "infill": false,
+   "origin": [
+    30.1,
+    37.9
+   ],
+   "x_axis": [
+    0.87154,
+    0.49032
+   ],
+   "y_axis": [
+    -0.49032,
+    0.87154
+   ],
+   "angle_deg": 29.4,
+   "lot": [
+    [
+     30.1,
+     37.9
+    ],
+    [
+     35.154953874876874,
+     40.7438427036085
+    ],
+    [
+     32.70336533728334,
+     45.10156156126097
+    ],
+    [
+     27.648411462406465,
+     42.25771885765247
+    ]
+   ],
+   "bld": [
+    [
+     30.1,
+     37.9
+    ],
+    [
+     35.154953874876874,
+     40.7438427036085
+    ],
+    [
+     32.70336533728334,
+     45.10156156126097
+    ],
+    [
+     27.648411462406465,
+     42.25771885765247
+    ]
+   ],
+   "s": 46.88,
+   "centre": [
+    31.4,
+    41.5
+   ],
+   "area": "D",
+   "id": "D01",
+   "party": [
+    "right"
+   ],
+   "sightline": null,
+   "family": "D_row",
+   "storeys": 2,
+   "units": 1,
+   "ground_front_m": 3.17,
+   "ffl_m": 3.47,
+   "slope_under_building_m": 0.43,
+   "entrance_risers": 2,
+   "flags": [
+    "shallow building depth < 5.2 m"
+   ],
+   "door_access": [
+    32.77,
+    39.06
+   ],
+   "door_to_street_m": 1.4
+  },
+  {
+   "street": "S3",
+   "side": 0,
+   "cluster": "CL08",
+   "use": "home",
+   "W": 4.6,
+   "lot_D": 7.2,
+   "free_D": 7.2,
+   "bld_W": 4.6,
+   "bld_D": 7.0,
+   "rear": null,
+   "corridor": 0.0,
+   "beco": null,
+   "beco_len": 0.0,
+   "infill": false,
+   "origin": [
+    26.247,
+    58.195
+   ],
+   "x_axis": [
+    0.19538,
+    -0.98073
+   ],
+   "y_axis": [
+    0.98073,
+    0.19538
+   ],
+   "angle_deg": -78.7,
+   "lot": [
+    [
+     26.246760887531238,
+     58.19474834173947
+    ],
+    [
+     27.145529796409246,
+     53.68340547642384
+    ],
+    [
+     34.20676210733806,
+     55.09017420336333
+    ],
+    [
+     33.307993198460046,
+     59.60151706867896
+    ]
+   ],
+   "bld": [
+    [
+     26.246760887531238,
+     58.19474834173947
+    ],
+    [
+     27.145529796409246,
+     53.68340547642384
+    ],
+    [
+     34.010616765367814,
+     55.05109729428168
+    ],
+    [
+     33.1118478564898,
+     59.56244015959731
+    ]
+   ],
+   "s": -61.437,
+   "centre": [
+    30.23,
+    56.64
+   ],
+   "area": "D",
+   "id": "D02",
+   "party": [
+    "right"
+   ],
+   "sightline": null,
+   "family": "D_row",
+   "storeys": 2,
+   "units": 1,
+   "ground_front_m": 4.25,
+   "ffl_m": 4.76,
+   "slope_under_building_m": 0.45,
+   "entrance_risers": 2,
+   "flags": [
+    "narrow frontage < 4.8 m"
+   ],
+   "door_access": [
+    26.4,
+    55.88
+   ],
+   "door_to_street_m": 0.9
+  },
+  {
+   "street": "S3",
+   "side": 0,
+   "cluster": "CL08",
+   "use": "home",
+   "W": 5.8,
+   "lot_D": 7.4,
+   "free_D": 7.4,
+   "bld_W": 5.8,
+   "bld_D": 7.0,
+   "rear": null,
+   "corridor": 0.0,
+   "beco": null,
+   "beco_len": 0.0,
+   "infill": false,
+   "origin": [
+    26.14,
+    53.942
+   ],
+   "x_axis": [
+    -0.30744,
+    -0.95157
+   ],
+   "y_axis": [
+    0.95157,
+    -0.30744
+   ],
+   "angle_deg": -107.9,
+   "lot": [
+    [
+     26.139539382310424,
+     53.94240706634198
+    ],
+    [
+     24.35641195314881,
+     48.4233078127163
+    ],
+    [
+     31.398021345705708,
+     46.148283161717
+    ],
+    [
+     33.181148774867324,
+     51.66738241534268
+    ]
+   ],
+   "bld": [
+    [
+     26.139539382310424,
+     53.94240706634198
+    ],
+    [
+     24.35641195314881,
+     48.4233078127163
+    ],
+    [
+     31.017393810972905,
+     46.271257467176426
+    ],
+    [
+     32.800521240134515,
+     51.7903567208021
+    ]
+   ],
+   "s": -56.466,
+   "centre": [
+    28.77,
+    50.05
+   ],
+   "area": "D",
+   "id": "D03",
+   "party": [
+    "left"
+   ],
+   "stair_side": "right",
+   "sightline": null,
+   "family": "C_expand",
+   "storeys": 3,
+   "units": 2,
+   "ground_front_m": 3.92,
+   "ffl_m": 4.42,
+   "slope_under_building_m": 0.59,
+   "entrance_risers": 2,
+   "flags": [],
+   "door_access": [
+    24.96,
+    51.27
+   ],
+   "door_to_street_m": 0.3
+  },
+  {
+   "street": "S4",
+   "side": 0,
+   "cluster": "CL10",
+   "use": "home",
+   "W": 5.8,
+   "lot_D": 5.0,
+   "free_D": 5.0,
+   "bld_W": 5.8,
+   "bld_D": 5.0,
+   "rear": null,
+   "corridor": 0.0,
+   "beco": null,
+   "beco_len": 0.0,
+   "infill": false,
+   "origin": [
+    41.296,
+    40.511
+   ],
+   "x_axis": [
+    -0.52029,
+    0.85399
+   ],
+   "y_axis": [
+    -0.85399,
+    -0.52029
+   ],
+   "angle_deg": 121.4,
+   "lot": [
+    [
+     41.29645115858023,
+     40.511257435946426
+    ],
+    [
+     38.27876214943248,
+     45.46439311388509
+    ],
+    [
+     34.00881759948536,
+     42.862937071516335
+    ],
+    [
+     37.02650660863311,
+     37.90980139357767
+    ]
+   ],
+   "bld": [
+    [
+     41.29645115858023,
+     40.511257435946426
+    ],
+    [
+     38.27876214943248,
+     45.46439311388509
+    ],
+    [
+     34.00881759948536,
+     42.862937071516335
+    ],
+    [
+     37.02650660863311,
+     37.90980139357767
+    ]
+   ],
+   "s": 52.403,
+   "centre": [
+    37.65,
+    41.69
+   ],
+   "area": "D",
+   "id": "D04",
+   "party": [
+    "left",
+    "right"
+   ],
+   "sightline": "Plaza -> landmark",
+   "family": "D_row",
+   "storeys": 2,
+   "units": 1,
+   "ground_front_m": 3.34,
+   "ffl_m": 3.8,
+   "slope_under_building_m": 0.47,
+   "entrance_risers": 2,
+   "flags": [
+    "shallow building depth < 5.2 m",
+    "height cap 2 storeys (sightline: Plaza -> landmark)"
+   ],
+   "door_access": [
+    40.04,
+    43.14
+   ],
+   "door_to_street_m": 1.4
+  },
+  {
+   "street": "S4",
+   "side": 0,
+   "cluster": "CL10",
+   "use": "home",
+   "W": 5.8,
+   "lot_D": 7.0,
+   "free_D": 7.0,
+   "bld_W": 5.8,
+   "bld_D": 7.0,
+   "rear": null,
+   "corridor": 0.0,
+   "beco": null,
+   "beco_len": 0.0,
+   "infill": false,
+   "origin": [
+    38.889,
+    45.316
+   ],
+   "x_axis": [
+    0.27979,
+    0.96006
+   ],
+   "y_axis": [
+    -0.96006,
+    0.27979
+   ],
+   "angle_deg": 73.8,
+   "lot": [
+    [
+     38.88859884890736,
+     45.3158254056174
+    ],
+    [
+     40.511401151092656,
+     50.88417459438261
+    ],
+    [
+     33.79097971637603,
+     52.84272909702003
+    ],
+    [
+     32.16817741419073,
+     47.27437990825483
+    ]
+   ],
+   "bld": [
+    [
+     38.88859884890736,
+     45.3158254056174
+    ],
+    [
+     40.511401151092656,
+     50.88417459438261
+    ],
+    [
+     33.79097971637603,
+     52.84272909702003
+    ],
+    [
+     32.16817741419073,
+     47.27437990825483
+    ]
+   ],
+   "s": 57.287,
+   "centre": [
+    36.34,
+    49.08
+   ],
+   "area": "D",
+   "id": "D05",
+   "party": [
+    "left",
+    "right"
+   ],
+   "sightline": "Ladeira Leste -> C7",
+   "family": "D_row",
+   "storeys": 2,
+   "units": 1,
+   "ground_front_m": 3.65,
+   "ffl_m": 4.19,
+   "slope_under_building_m": 0.47,
+   "entrance_risers": 2,
+   "flags": [
+    "height cap 2 storeys (sightline: Ladeira Leste -> C7)"
+   ],
+   "door_access": [
+    39.99,
+    48.02
+   ],
+   "door_to_street_m": 0.4
+  },
+  {
+   "street": "S4",
+   "side": 0,
+   "cluster": "CL10",
+   "use": "home",
+   "W": 5.8,
+   "lot_D": 7.8,
+   "free_D": 7.8,
+   "bld_W": 5.8,
+   "bld_D": 7.0,
+   "rear": null,
+   "corridor": 0.0,
+   "beco": null,
+   "beco_len": 0.0,
+   "infill": false,
+   "origin": [
+    41.326,
+    50.593
+   ],
+   "x_axis": [
+    0.39566,
+    0.9184
+   ],
+   "y_axis": [
+    -0.9184,
+    0.39566
+   ],
+   "angle_deg": 66.7,
+   "lot": [
+    [
+     41.32601928219317,
+     50.5927505280688
+    ],
+    [
+     43.620868894994686,
+     55.919444179352375
+    ],
+    [
+     36.457384329475396,
+     59.005621244844065
+    ],
+    [
+     34.16253471667388,
+     53.67892759356049
+    ]
+   ],
+   "bld": [
+    [
+     41.32601928219317,
+     50.5927505280688
+    ],
+    [
+     43.620868894994686,
+     55.919444179352375
+    ],
+    [
+     37.19210069516968,
+     58.689090263767994
+    ],
+    [
+     34.897251082368165,
+     53.36239661248442
+    ]
+   ],
+   "s": 63.013,
+   "centre": [
+    38.89,
+    54.8
+   ],
+   "area": "D",
+   "id": "D06",
+   "party": [
+    "left"
+   ],
+   "sightline": "Ladeira Leste -> C7",
+   "family": "D_row",
+   "storeys": 2,
+   "units": 1,
+   "ground_front_m": 4.06,
+   "ffl_m": 4.67,
+   "slope_under_building_m": 0.58,
+   "entrance_risers": 3,
+   "flags": [
+    "height cap 2 storeys (sightline: Ladeira Leste -> C7)"
+   ],
+   "door_access": [
+    42.75,
+    53.14
+   ],
+   "door_to_street_m": 1.1
+  },
+  {
+   "street": "S10",
+   "side": 0,
+   "cluster": "CL16",
+   "use": "home",
+   "W": 5.8,
+   "lot_D": 5.6,
+   "free_D": 5.6,
+   "bld_W": 5.8,
+   "bld_D": 5.6,
+   "rear": null,
+   "corridor": 0.0,
+   "beco": null,
+   "beco_len": 0.0,
+   "infill": false,
+   "origin": [
+    51.7,
+    54.7
+   ],
+   "x_axis": [
+    0.88118,
+    -0.47278
+   ],
+   "y_axis": [
+    0.47278,
+    0.88118
+   ],
+   "angle_deg": -28.2,
+   "lot": [
+    [
+     51.7,
+     54.7
+    ],
+    [
+     56.81085649283281,
+     51.9578938916102
+    ],
+    [
+     59.45840721817469,
+     56.89251395365567
+    ],
+    [
+     54.34755072534188,
+     59.63462006204548
+    ]
+   ],
+   "bld": [
+    [
+     51.7,
+     54.7
+    ],
+    [
+     56.81085649283281,
+     51.9578938916102
+    ],
+    [
+     59.45840721817469,
+     56.89251395365567
+    ],
+    [
+     54.34755072534188,
+     59.63462006204548
+    ]
+   ],
+   "s": 22.596,
+   "centre": [
+    55.58,
+    55.8
+   ],
+   "area": "E",
+   "id": "E01",
+   "party": [],
+   "stair_side": "left",
+   "sightline": "Plaza -> landmark",
+   "family": "C_expand",
+   "storeys": 2,
+   "units": 1,
+   "ground_front_m": 5.86,
+   "ffl_m": 6.17,
+   "slope_under_building_m": 0.65,
+   "entrance_risers": 2,
+   "flags": [
+    "height cap 2 storeys (sightline: Plaza -> landmark)",
+    "isolated (single-plot cluster)"
+   ],
+   "door_access": [
+    54.11,
+    53.06
+   ],
+   "door_to_street_m": 0.6
+  },
+  {
+   "street": "S10",
+   "side": 0,
+   "cluster": "CL18",
+   "use": "home",
+   "W": 5.8,
+   "lot_D": 5.0,
+   "free_D": 5.0,
+   "bld_W": 5.8,
+   "bld_D": 5.0,
+   "rear": null,
+   "corridor": 0.0,
+   "beco": null,
+   "beco_len": 0.0,
+   "infill": false,
+   "origin": [
+    55.945,
+    47.148
+   ],
+   "x_axis": [
+    -0.73187,
+    0.68144
+   ],
+   "y_axis": [
+    -0.68144,
+    -0.73187
+   ],
+   "angle_deg": 137.0,
+   "lot": [
+    [
+     55.94484462801935,
+     47.14762171800633
+    ],
+    [
+     51.7,
+     51.1
+    ],
+    [
+     48.2927773431089,
+     47.440651182741945
+    ],
+    [
+     52.537621971128246,
+     43.48827290074827
+    ]
+   ],
+   "bld": [
+    [
+     55.94484462801935,
+     47.14762171800633
+    ],
+    [
+     51.7,
+     51.1
+    ],
+    [
+     48.2927773431089,
+     47.440651182741945
+    ],
+    [
+     52.537621971128246,
+     43.48827290074827
+    ]
+   ],
+   "s": -5.916,
+   "centre": [
+    52.12,
+    47.29
+   ],
+   "area": "E",
+   "id": "E02",
+   "party": [],
+   "sightline": "Plaza -> landmark",
+   "family": "D_row",
+   "storeys": 2,
+   "units": 1,
+   "ground_front_m": 5.42,
+   "ffl_m": 5.9,
+   "slope_under_building_m": 0.77,
+   "entrance_risers": 2,
+   "flags": [
+    "shallow building depth < 5.2 m",
+    "height cap 2 storeys (sightline: Plaza -> landmark)",
+    "isolated (single-plot cluster)"
+   ],
+   "door_access": [
+    54.03,
+    49.34
+   ],
+   "door_to_street_m": 0.6
+  },
+  {
+   "street": "S5",
+   "side": 0,
+   "cluster": "CL12",
+   "use": "home",
+   "W": 5.8,
+   "lot_D": 4.6,
+   "free_D": 4.6,
+   "bld_W": 5.8,
+   "bld_D": 4.6,
+   "rear": null,
+   "corridor": 0.0,
+   "beco": null,
+   "beco_len": 0.0,
+   "infill": false,
+   "origin": [
+    46.3,
+    34.3
+   ],
+   "x_axis": [
+    0.53236,
+    0.84652
+   ],
+   "y_axis": [
+    -0.84652,
+    0.53236
+   ],
+   "angle_deg": 57.8,
+   "lot": [
+    [
+     46.300000000000004,
+     34.300000000000004
+    ],
+    [
+     49.38770933503956,
+     39.20979134610725
+    ],
+    [
+     45.49373688812692,
+     41.65866426700069
+    ],
+    [
+     42.40602755308736,
+     36.74887292089344
+    ]
+   ],
+   "bld": [
+    [
+     46.300000000000004,
+     34.300000000000004
+    ],
+    [
+     49.38770933503956,
+     39.20979134610725
+    ],
+    [
+     45.49373688812692,
+     41.65866426700069
+    ],
+    [
+     42.40602755308736,
+     36.74887292089344
+    ]
+   ],
+   "s": 56.584,
+   "centre": [
+    45.9,
+    37.98
+   ],
+   "area": "E",
+   "id": "E03",
+   "party": [],
+   "sightline": "Ladeira Leste -> C7",
+   "family": "Old_plastered",
+   "storeys": 2,
+   "units": 1,
+   "ground_front_m": 2.73,
+   "ffl_m": 3.25,
+   "slope_under_building_m": 0.65,
+   "entrance_risers": 2,
+   "flags": [
+    "shallow building depth < 5.2 m",
+    "height cap 2 storeys (sightline: Ladeira Leste -> C7)",
+    "isolated (single-plot cluster)"
+   ],
+   "door_access": [
+    48.1,
+    36.6
+   ],
+   "door_to_street_m": 0.3
+  },
+  {
+   "street": "A4",
+   "side": 0,
+   "cluster": "CL15",
+   "use": "home",
+   "W": 5.8,
+   "lot_D": 5.0,
+   "free_D": 5.0,
+   "bld_W": 5.8,
+   "bld_D": 5.0,
+   "rear": null,
+   "corridor": 0.0,
+   "beco": null,
+   "beco_len": 0.0,
+   "infill": false,
+   "origin": [
+    51.292,
+    7.53
+   ],
+   "x_axis": [
+    -0.24008,
+    -0.97075
+   ],
+   "y_axis": [
+    0.97075,
+    -0.24008
+   ],
+   "angle_deg": -103.9,
+   "lot": [
+    [
+     51.29248371916812,
+     7.530363140318016
+    ],
+    [
+     49.900000000000006,
+     1.9000000000000004
+    ],
+    [
+     54.75376132786037,
+     0.6995830007171466
+    ],
+    [
+     56.14624504702848,
+     6.329946141035163
+    ]
+   ],
+   "bld": [
+    [
+     51.29248371916812,
+     7.530363140318016
+    ],
+    [
+     49.900000000000006,
+     1.9000000000000004
+    ],
+    [
+     54.75376132786037,
+     0.6995830007171466
+    ],
+    [
+     56.14624504702848,
+     6.329946141035163
+    ]
+   ],
+   "s": -16.724,
+   "centre": [
+    53.02,
+    4.11
+   ],
+   "area": "F",
+   "id": "F01",
+   "party": [
+    "left"
+   ],
+   "sightline": null,
+   "family": "D_row",
+   "storeys": 2,
+   "units": 1,
+   "ground_front_m": 0.15,
+   "ffl_m": 0.73,
+   "slope_under_building_m": 0.46,
+   "entrance_risers": 2,
+   "flags": [
+    "shallow building depth < 5.2 m"
+   ],
+   "door_access": [
+    50.3,
+    4.79
+   ],
+   "door_to_street_m": 0.8
+  },
+  {
+   "street": "P",
+   "side": 0,
+   "cluster": "CL15",
+   "use": "shop",
+   "W": 3.0,
+   "lot_D": 5.0,
+   "free_D": 5.0,
+   "bld_W": 3.0,
+   "bld_D": 5.0,
+   "rear": null,
+   "corridor": 0.0,
+   "beco": null,
+   "beco_len": 0.0,
+   "infill": false,
+   "origin": [
+    59.445,
+    7.329
+   ],
+   "x_axis": [
+    -0.98172,
+    0.19032
+   ],
+   "y_axis": [
+    -0.19032,
+    -0.98172
+   ],
+   "angle_deg": 169.0,
+   "lot": [
+    [
+     59.44516708058709,
+     7.329043900613958
+    ],
+    [
+     56.5,
+     7.9
+    ],
+    [
+     55.548406501023265,
+     2.991388199021519
+    ],
+    [
+     58.493573581610356,
+     2.4204320996354767
+    ]
+   ],
+   "bld": [
+    [
+     59.44516708058709,
+     7.329043900613958
+    ],
+    [
+     56.5,
+     7.9
+    ],
+    [
+     55.548406501023265,
+     2.991388199021519
+    ],
+    [
+     58.493573581610356,
+     2.4204320996354767
+    ]
+   ],
+   "s": -21.31,
+   "centre": [
+    57.5,
+    5.16
+   ],
+   "area": "F",
+   "id": "F02",
+   "party": [
+    "right"
+   ],
+   "sightline": null,
+   "family": "D_low",
+   "storeys": 1,
+   "units": 0,
+   "ground_front_m": 0.68,
+   "ffl_m": 0.83,
+   "slope_under_building_m": 0.38,
+   "entrance_risers": 1,
+   "flags": [
+    "small: shop/utility only (R1)"
+   ],
+   "door_access": [
+    58.03,
+    7.91
+   ],
+   "door_to_street_m": 0.6
+  },
+  {
+   "street": "S1",
+   "side": 0,
+   "cluster": "CL14",
+   "use": "home",
+   "W": 5.8,
+   "lot_D": 5.0,
+   "free_D": 5.0,
+   "bld_W": 5.8,
+   "bld_D": 5.0,
+   "rear": null,
+   "corridor": 0.0,
+   "beco": null,
+   "beco_len": 0.0,
+   "infill": false,
+   "origin": [
+    49.3,
+    31.9
+   ],
+   "x_axis": [
+    0.80174,
+    -0.59768
+   ],
+   "y_axis": [
+    0.59768,
+    0.80174
+   ],
+   "angle_deg": -36.7,
+   "lot": [
+    [
+     49.300000000000004,
+     31.900000000000002
+    ],
+    [
+     53.95007187131144,
+     28.433469805174315
+    ],
+    [
+     56.9384599702991,
+     32.44215245285658
+    ],
+    [
+     52.28838809898767,
+     35.90868264768227
+    ]
+   ],
+   "bld": [
+    [
+     49.300000000000004,
+     31.900000000000002
+    ],
+    [
+     53.95007187131144,
+     28.433469805174315
+    ],
+    [
+     56.9384599702991,
+     32.44215245285658
+    ],
+    [
+     52.28838809898767,
+     35.90868264768227
+    ]
+   ],
+   "s": 23.36,
+   "centre": [
+    53.12,
+    32.17
+   ],
+   "area": "F",
+   "id": "F03",
+   "party": [],
+   "sightline": null,
+   "family": "D_row",
+   "storeys": 2,
+   "units": 1,
+   "ground_front_m": 2.04,
+   "ffl_m": 2.56,
+   "slope_under_building_m": 0.73,
+   "entrance_risers": 2,
+   "flags": [
+    "shallow building depth < 5.2 m",
+    "isolated (single-plot cluster)"
+   ],
+   "door_access": [
+    51.45,
+    29.93
+   ],
+   "door_to_street_m": 0.3
+  }
+ ],
+ "becos": [],
+ "open_spaces": [
+  {
+   "area": "D",
+   "centre": [
+    32.6,
+    47.9
+   ],
+   "m2": 151.6,
+   "extent": [
+    23.3,
+    36.7,
+    43.7,
+    59.5
+   ],
+   "id": "OS01",
+   "touching_plots": [
+    "D01",
+    "D02",
+    "D03",
+    "D04",
+    "D05",
+    "D06"
+   ],
+   "use": "large leftover - REVIEW (narrow / irregular land between lanes; garden, terraces or future annexes)"
+  },
+  {
+   "area": "D",
+   "centre": [
+    20.5,
+    45.0
+   ],
+   "m2": 68.4,
+   "extent": [
+    15.3,
+    34.9,
+    23.7,
+    59.1
+   ],
+   "id": "OS02",
+   "touching_plots": [
+    "C03"
+   ],
+   "use": "large leftover - REVIEW (narrow / irregular land between lanes; garden, terraces or future annexes)"
+  },
+  {
+   "area": "F",
+   "centre": [
+    55.7,
+    34.3
+   ],
+   "m2": 64.8,
+   "extent": [
+    48.3,
+    27.1,
+    59.5,
+    39.9
+   ],
+   "id": "OS03",
+   "touching_plots": [
+    "F03"
+   ],
+   "use": "large leftover - REVIEW (narrow / irregular land between lanes; garden, terraces or future annexes)"
+  },
+  {
+   "area": "C",
+   "centre": [
+    12.7,
+    46.4
+   ],
+   "m2": 56.2,
+   "extent": [
+    7.7,
+    36.7,
+    16.9,
+    54.1
+   ],
+   "id": "OS04",
+   "touching_plots": [
+    "C04"
+   ],
+   "use": "quiet space: small garden, laundry court or play corner on the street"
+  },
+  {
+   "area": "C",
+   "centre": [
+    4.9,
+    48.6
+   ],
+   "m2": 55.0,
+   "extent": [
+    0.3,
+    40.3,
+    9.3,
+    54.5
+   ],
+   "id": "OS05",
+   "touching_plots": [
+    "C01"
+   ],
+   "use": "quiet space: small garden, laundry court or play corner on the street"
+  },
+  {
+   "area": "E",
+   "centre": [
+    53.9,
+    47.1
+   ],
+   "m2": 52.5,
+   "extent": [
+    47.5,
+    43.3,
+    59.5,
+    52.9
+   ],
+   "id": "OS06",
+   "touching_plots": [
+    "E02"
+   ],
+   "use": "quiet space: small garden, laundry court or play corner on the street"
+  },
+  {
+   "area": "F",
+   "centre": [
+    58.0,
+    20.6
+   ],
+   "m2": 45.6,
+   "extent": [
+    55.1,
+    12.7,
+    59.5,
+    27.5
+   ],
+   "id": "OS07",
+   "touching_plots": [],
+   "use": "quiet space: small garden, laundry court or play corner on the street"
+  },
+  {
+   "area": "C",
+   "centre": [
+    13.2,
+    57.4
+   ],
+   "m2": 38.6,
+   "extent": [
+    7.7,
+    52.9,
+    21.7,
+    59.5
+   ],
+   "id": "OS08",
+   "touching_plots": [
+    "C03"
+   ],
+   "use": "quiet space: small garden, laundry court or play corner (inner)"
+  },
+  {
+   "area": "C",
+   "centre": [
+    5.6,
+    33.9
+   ],
+   "m2": 37.2,
+   "extent": [
+    0.3,
+    31.3,
+    11.9,
+    37.7
+   ],
+   "id": "OS09",
+   "touching_plots": [
+    "C02"
+   ],
+   "use": "quiet space: small garden, laundry court or play corner (inner)"
+  },
+  {
+   "area": "B",
+   "centre": [
+    7.4,
+    28.6
+   ],
+   "m2": 36.6,
+   "extent": [
+    0.3,
+    26.1,
+    13.9,
+    32.9
+   ],
+   "id": "OS10",
+   "touching_plots": [],
+   "use": "quiet space: small garden, laundry court or play corner on the street"
+  },
+  {
+   "area": "F",
+   "centre": [
+    54.9,
+    3.9
+   ],
+   "m2": 35.9,
+   "extent": [
+    49.3,
+    0.3,
+    59.5,
+    8.9
+   ],
+   "id": "OS11",
+   "touching_plots": [
+    "F01",
+    "F02"
+   ],
+   "use": "quiet space: small garden, laundry court or play corner on the street"
+  },
+  {
+   "area": "B",
+   "centre": [
+    6.0,
+    12.6
+   ],
+   "m2": 31.3,
+   "extent": [
+    0.3,
+    11.1,
+    12.9,
+    14.5
+   ],
+   "id": "OS12",
+   "touching_plots": [],
+   "use": "quiet space: small garden, laundry court or play corner on the street"
+  },
+  {
+   "area": "B",
+   "centre": [
+    4.7,
+    22.8
+   ],
+   "m2": 31.0,
+   "extent": [
+    0.3,
+    16.3,
+    13.5,
+    25.5
+   ],
+   "id": "OS13",
+   "touching_plots": [
+    "B03",
+    "B04"
+   ],
+   "use": "quiet space: small garden, laundry court or play corner on the street"
+  },
+  {
+   "area": "A",
+   "centre": [
+    42.2,
+    2.4
+   ],
+   "m2": 28.9,
+   "extent": [
+    27.7,
+    0.3,
+    47.7,
+    6.9
+   ],
+   "id": "OS14",
+   "touching_plots": [
+    "A02"
+   ],
+   "use": "back yard / quintal of A02"
+  },
+  {
+   "area": "B",
+   "centre": [
+    9.3,
+    17.4
+   ],
+   "m2": 27.0,
+   "extent": [
+    2.5,
+    15.3,
+    13.9,
+    22.1
+   ],
+   "id": "OS15",
+   "touching_plots": [
+    "B03",
+    "B04"
+   ],
+   "use": "back yard / quintal of B03"
+  },
+  {
+   "area": "A",
+   "centre": [
+    23.4,
+    13.5
+   ],
+   "m2": 22.9,
+   "extent": [
+    15.7,
+    12.1,
+    36.9,
+    16.3
+   ],
+   "id": "OS16",
+   "touching_plots": [
+    "A01"
+   ],
+   "use": "back yard / quintal of A01"
+  },
+  {
+   "area": "A",
+   "centre": [
+    40.3,
+    30.1
+   ],
+   "m2": 21.8,
+   "extent": [
+    37.9,
+    24.5,
+    43.9,
+    33.9
+   ],
+   "id": "OS17",
+   "touching_plots": [
+    "A04"
+   ],
+   "use": "back yard / quintal of A04"
+  },
+  {
+   "area": "E",
+   "centre": [
+    44.3,
+    46.0
+   ],
+   "m2": 21.1,
+   "extent": [
+    42.1,
+    38.3,
+    46.1,
+    50.7
+   ],
+   "id": "OS18",
+   "touching_plots": [
+    "E03"
+   ],
+   "use": "back yard / quintal of E03"
+  },
+  {
+   "area": "E",
+   "centre": [
+    51.1,
+    57.4
+   ],
+   "m2": 19.5,
+   "extent": [
+    48.9,
+    54.7,
+    54.1,
+    59.5
+   ],
+   "id": "OS19",
+   "touching_plots": [
+    "E01"
+   ],
+   "use": "back yard / quintal of E01"
+  },
+  {
+   "area": "A",
+   "centre": [
+    21.3,
+    32.7
+   ],
+   "m2": 17.8,
+   "extent": [
+    17.1,
+    29.7,
+    26.5,
+    34.9
+   ],
+   "id": "OS20",
+   "touching_plots": [
+    "A03"
+   ],
+   "use": "back yard / quintal of A03"
+  },
+  {
+   "area": "A",
+   "centre": [
+    51.3,
+    18.0
+   ],
+   "m2": 17.6,
+   "extent": [
+    42.7,
+    11.5,
+    53.7,
+    25.5
+   ],
+   "id": "OS21",
+   "touching_plots": [
+    "A05"
+   ],
+   "use": "back yard / quintal of A05"
+  },
+  {
+   "area": "E",
+   "centre": [
+    57.5,
+    55.5
+   ],
+   "m2": 17.5,
+   "extent": [
+    52.5,
+    51.1,
+    59.5,
+    59.5
+   ],
+   "id": "OS22",
+   "touching_plots": [
+    "E01"
+   ],
+   "use": "back yard / quintal of E01"
+  },
+  {
+   "area": "B",
+   "centre": [
+    7.1,
+    3.9
+   ],
+   "m2": 17.3,
+   "extent": [
+    0.3,
+    0.3,
+    18.7,
+    7.5
+   ],
+   "id": "OS23",
+   "touching_plots": [
+    "B01",
+    "B02"
+   ],
+   "use": "back yard / quintal of B01"
+  },
+  {
+   "area": "E",
+   "centre": [
+    48.3,
+    38.8
+   ],
+   "m2": 16.1,
+   "extent": [
+    41.9,
+    33.9,
+    53.3,
+    41.5
+   ],
+   "id": "OS24",
+   "touching_plots": [
+    "E03"
+   ],
+   "use": "back yard / quintal of E03"
+  }
+ ],
+ "areas": {
+  "A": {
+   "name": "Core (test area, around the protected block)",
+   "non_street_ground_m2": 1094,
+   "new_plots": 5,
+   "new_homes": 0,
+   "rear_houses": 0,
+   "small_shop_plots": 5,
+   "residential_units": 0,
+   "new_building_footprint_m2": 64,
+   "building_share_incl_existing": 0.488,
+   "lot_share_new": 0.091,
+   "open_spaces_ge_15m2": [
+    "OS14",
+    "OS16",
+    "OS17",
+    "OS20",
+    "OS21"
+   ],
+   "storeys": {
+    "1": 5,
+    "2": 0,
+    "3": 0,
+    "4": 0
+   },
+   "families": {
+    "C_expand": 0,
+    "D_row": 0,
+    "D_low": 5,
+    "D_sheet": 0,
+    "Old_plastered": 0
+   }
+  },
+  "B": {
+   "name": "West band",
+   "non_street_ground_m2": 309,
+   "new_plots": 4,
+   "new_homes": 4,
+   "rear_houses": 0,
+   "small_shop_plots": 0,
+   "residential_units": 4,
+   "new_building_footprint_m2": 124,
+   "building_share_incl_existing": 0.402,
+   "lot_share_new": 0.398,
+   "open_spaces_ge_15m2": [
+    "OS10",
+    "OS12",
+    "OS13",
+    "OS15",
+    "OS23"
+   ],
+   "storeys": {
+    "1": 0,
+    "2": 4,
+    "3": 0,
+    "4": 0
+   },
+   "families": {
+    "C_expand": 0,
+    "D_row": 3,
+    "D_low": 0,
+    "D_sheet": 1,
+    "Old_plastered": 0
+   }
+  },
+  "C": {
+   "name": "North-west platform",
+   "non_street_ground_m2": 473,
+   "new_plots": 4,
+   "new_homes": 4,
+   "rear_houses": 0,
+   "small_shop_plots": 0,
+   "residential_units": 5,
+   "new_building_footprint_m2": 123,
+   "building_share_incl_existing": 0.26,
+   "lot_share_new": 0.233,
+   "open_spaces_ge_15m2": [
+    "OS04",
+    "OS05",
+    "OS08",
+    "OS09"
+   ],
+   "storeys": {
+    "1": 0,
+    "2": 3,
+    "3": 1,
+    "4": 0
+   },
+   "families": {
+    "C_expand": 1,
+    "D_row": 2,
+    "D_low": 0,
+    "D_sheet": 0,
+    "Old_plastered": 1
+   }
+  },
+  "D": {
+   "name": "North-centre",
+   "non_street_ground_m2": 441,
+   "new_plots": 6,
+   "new_homes": 6,
+   "rear_houses": 0,
+   "small_shop_plots": 0,
+   "residential_units": 7,
+   "new_building_footprint_m2": 212,
+   "building_share_incl_existing": 0.481,
+   "lot_share_new": 0.519,
+   "open_spaces_ge_15m2": [
+    "OS01",
+    "OS02"
+   ],
+   "storeys": {
+    "1": 0,
+    "2": 5,
+    "3": 1,
+    "4": 0
+   },
+   "families": {
+    "C_expand": 1,
+    "D_row": 5,
+    "D_low": 0,
+    "D_sheet": 0,
+    "Old_plastered": 0
+   }
+  },
+  "E": {
+   "name": "North-east platform",
+   "non_street_ground_m2": 329,
+   "new_plots": 3,
+   "new_homes": 3,
+   "rear_houses": 0,
+   "small_shop_plots": 0,
+   "residential_units": 3,
+   "new_building_footprint_m2": 88,
+   "building_share_incl_existing": 0.268,
+   "lot_share_new": 0.255,
+   "open_spaces_ge_15m2": [
+    "OS06",
+    "OS18",
+    "OS19",
+    "OS22",
+    "OS24"
+   ],
+   "storeys": {
+    "1": 0,
+    "2": 3,
+    "3": 0,
+    "4": 0
+   },
+   "families": {
+    "C_expand": 1,
+    "D_row": 1,
+    "D_low": 0,
+    "D_sheet": 0,
+    "Old_plastered": 1
+   }
+  },
+  "F": {
+   "name": "East / south-east",
+   "non_street_ground_m2": 189,
+   "new_plots": 3,
+   "new_homes": 2,
+   "rear_houses": 0,
+   "small_shop_plots": 1,
+   "residential_units": 2,
+   "new_building_footprint_m2": 73,
+   "building_share_incl_existing": 0.386,
+   "lot_share_new": 0.246,
+   "open_spaces_ge_15m2": [
+    "OS03",
+    "OS07",
+    "OS11"
+   ],
+   "storeys": {
+    "1": 1,
+    "2": 2,
+    "3": 0,
+    "4": 0
+   },
+   "families": {
+    "C_expand": 0,
+    "D_row": 2,
+    "D_low": 1,
+    "D_sheet": 0,
+    "Old_plastered": 0
+   }
+  }
+ },
+ "checks": [
+  {
+   "name": "no plot touches a street (front edge >= 0.2 m from every street)",
+   "ok": true,
+   "value": []
+  },
+  {
+   "name": "no overlapping lots",
+   "ok": true,
+   "value": []
+  },
+  {
+   "name": "approved V2 units kept (>= 0.6 m to every new lot)",
+   "ok": true,
+   "value": []
+  },
+  {
+   "name": "every plot entrance reaches a street on open ground (<= 1.8 m, or through its reserved beco)",
+   "ok": true,
+   "value": []
+  },
+  {
+   "name": "reserved becos stay clear of every lot",
+   "ok": true,
+   "value": []
+  },
+  {
+   "name": "protected entrances (H1 player home, H2, Mercadinho) keep >= 2 m clear",
+   "ok": true,
+   "value": [
+    [
+     "H1",
+     5.42
+    ],
+    [
+     "H2",
+     13.29
+    ],
+    [
+     "M1 opening",
+     5.22
+    ]
+   ]
+  },
+  {
+   "name": "all 13 edge connections to the future 150 x 150 m map stay clear (>= 1.5 m)",
+   "ok": true,
+   "value": [
+    [
+     "C1",
+     3.41
+    ],
+    [
+     "C2",
+     2.73
+    ],
+    [
+     "C3",
+     14.18
+    ],
+    [
+     "C4",
+     2.69
+    ],
+    [
+     "C5",
+     1.63
+    ],
+    [
+     "C6",
+     1.58
+    ],
+    [
+     "C7",
+     3.9
+    ],
+    [
+     "C8",
+     6.82
+    ],
+    [
+     "C9",
+     5.11
+    ],
+    [
+     "C10",
+     8.42
+    ],
+    [
+     "C11",
+     2.79
+    ],
+    [
+     "C12",
+     5.27
+    ],
+    [
+     "C13",
+     1.84
+    ]
+   ]
+  },
+  {
+   "name": "street network from the player-home doorstep reaches all 13 connections",
+   "ok": true,
+   "value": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true,
+    "C8": true,
+    "C9": true,
+    "C10": true,
+    "C11": true,
+    "C12": true,
+    "C13": true
+   }
+  },
+  {
+   "name": "plot entrances connected to the street network",
+   "ok": true,
+   "value": "25/25"
+  },
+  {
+   "name": "independent homes meet the 4.3 m / 24 m2 guideline (R1); smaller plots are shops/utility only",
+   "ok": true,
+   "value": []
+  }
+ ],
+ "passed": true
+}

@@ -1,0 +1,773 @@
+{
+ "failures": [],
+ "warnings": [],
+ "info": {
+  "extent_m": {
+   "x": [
+    0.0,
+    60.0
+   ],
+   "y": [
+    0.0,
+    60.0
+   ],
+   "z_top": [
+    -2.6,
+    7.65
+   ]
+  },
+  "buildings_total": 20,
+  "buildings_new_residential": 15,
+  "buildings_existing_block": 4,
+  "market": 1,
+  "storeys": {
+   "3": 12,
+   "2": 2,
+   "4": 1
+  },
+  "roof_types": {
+   "mono_S": 3,
+   "flat": 20,
+   "frame": 6,
+   "mono_E": 3,
+   "gable_x": 1,
+   "mono_N": 2,
+   "gable_y": 1
+  },
+  "volumes_total": 36,
+  "volumes_per_building": {
+   "R04": 3,
+   "R05": 2,
+   "R06": 2,
+   "R07": 2,
+   "R08": 1,
+   "R09": 2,
+   "R10": 4,
+   "R11": 3,
+   "R14": 2,
+   "R15": 2,
+   "R16": 2,
+   "R17": 2,
+   "R18": 3,
+   "R19": 3,
+   "R20": 3
+  },
+  "with_cantilever_overhang": [
+   "R06",
+   "R07"
+  ],
+  "wall_colours": {
+   "ochre": 2,
+   "coral": 2,
+   "blue": 2,
+   "sage": 1,
+   "pink": 2,
+   "mustard": 2,
+   "white": 2,
+   "turq": 1,
+   "grey": 1
+  },
+  "tiers": {
+   "B": 8,
+   "C": 7
+  },
+  "with_setback_unfinished_top": [
+   "R05",
+   "R10",
+   "R11",
+   "R16",
+   "R18",
+   "R19"
+  ],
+  "with_balcony": [
+   "R04",
+   "R07",
+   "R09",
+   "R11",
+   "R14",
+   "R15",
+   "R19",
+   "R20"
+  ],
+  "height_range_m": [
+   7.0,
+   12.1
+  ],
+  "closest_building_gaps_m": {
+   "R05-R06": -0.0,
+   "R07-R08": -0.0,
+   "R19-R20": -0.0,
+   "H1-H3": 0.28,
+   "H2-H4": 0.48,
+   "R07-H1": 0.5,
+   "R08-H1": 0.5,
+   "H1-H4": 0.9,
+   "R04-R06": 1.26,
+   "H1-H2": 1.3,
+   "H3-H4": 1.55,
+   "R07-H3": 1.65,
+   "R08-H3": 1.65,
+   "R09-R10": 1.85
+  },
+  "attached_pairs_gap_0": [
+   "R05-R06",
+   "R07-R08",
+   "R19-R20"
+  ],
+  "home_keepout_box": [
+   22.1,
+   16.29,
+   31.4,
+   25.69
+  ],
+  "stairs": {
+   "count": 12,
+   "max_riser_m": 0.1787,
+   "min_tread_m": 0.28,
+   "min_width_m": 1.5
+  },
+  "home_preservation": {
+   "objects_compared": 124,
+   "identical": 124,
+   "differences": []
+  },
+  "nav_collision": {
+   "objects": 117,
+   "triangles": 68164
+  },
+  "nav_nodes_total": 95308,
+  "nav_nodes_reachable_from_home_door": 58497,
+  "nav_targets": {
+   "NAV_Conn_C1": "reachable",
+   "NAV_Conn_C10": "reachable",
+   "NAV_Conn_C11": "reachable",
+   "NAV_Conn_C12": "reachable",
+   "NAV_Conn_C13": "reachable",
+   "NAV_Conn_C2": "reachable",
+   "NAV_Conn_C3": "reachable",
+   "NAV_Conn_C4": "reachable",
+   "NAV_Conn_C5": "reachable",
+   "NAV_Conn_C6": "reachable",
+   "NAV_Conn_C7": "reachable",
+   "NAV_Conn_C8": "reachable",
+   "NAV_Conn_C9": "reachable",
+   "NAV_Door_H1": "reachable",
+   "NAV_Door_H2": "reachable",
+   "NAV_Door_M1": "reachable",
+   "NAV_Door_R04": "reachable",
+   "NAV_Door_R05": "reachable",
+   "NAV_Door_R06": "reachable",
+   "NAV_Door_R07": "reachable",
+   "NAV_Door_R08": "reachable",
+   "NAV_Door_R09": "reachable",
+   "NAV_Door_R10": "reachable",
+   "NAV_Door_R11": "reachable",
+   "NAV_Door_R14": "reachable",
+   "NAV_Door_R15": "reachable",
+   "NAV_Door_R16": "reachable",
+   "NAV_Door_R17": "reachable",
+   "NAV_Door_R18": "reachable",
+   "NAV_Door_R19": "reachable",
+   "NAV_Door_R20": "reachable",
+   "NAV_Event_E1": "reachable",
+   "NAV_Event_E2": "reachable",
+   "NAV_Event_E3": "reachable",
+   "NAV_Event_E4": "reachable",
+   "NAV_Event_E5": "reachable",
+   "NAV_Event_E6": "reachable",
+   "NAV_Event_E7": "reachable",
+   "NAV_Event_E8": "reachable"
+  },
+  "market_interior_reachable": true,
+  "market_roof_reachable": true,
+  "walkable_islands_not_connected_to_home": [
+   {
+    "cells": 1551,
+    "area_m2": 96.9,
+    "centre": [
+     7.3,
+     15.9,
+     3.39
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 1487,
+    "area_m2": 92.9,
+    "centre": [
+     6.9,
+     15.8,
+     6.64
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 876,
+    "area_m2": 54.8,
+    "centre": [
+     7.3,
+     24.2,
+     8.62
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 1115,
+    "area_m2": 69.7,
+    "centre": [
+     7.4,
+     24.8,
+     5.52
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 1435,
+    "area_m2": 89.7,
+    "centre": [
+     7.0,
+     51.1,
+     10.01
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 590,
+    "area_m2": 36.9,
+    "centre": [
+     4.4,
+     51.0,
+     12.94
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 740,
+    "area_m2": 46.2,
+    "centre": [
+     9.6,
+     50.9,
+     13.44
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 249,
+    "area_m2": 15.6,
+    "centre": [
+     10.8,
+     16.9,
+     9.12
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 361,
+    "area_m2": 22.6,
+    "centre": [
+     19.5,
+     21.2,
+     8.26
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 288,
+    "area_m2": 18.0,
+    "centre": [
+     19.4,
+     21.3,
+     11.19
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 494,
+    "area_m2": 30.9,
+    "centre": [
+     19.8,
+     27.1,
+     8.83
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 776,
+    "area_m2": 48.5,
+    "centre": [
+     19.6,
+     24.6,
+     5.52
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 876,
+    "area_m2": 54.8,
+    "centre": [
+     20.3,
+     39.1,
+     13.99
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 808,
+    "area_m2": 50.5,
+    "centre": [
+     20.4,
+     39.1,
+     10.59
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 876,
+    "area_m2": 54.8,
+    "centre": [
+     20.6,
+     39.0,
+     7.79
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 682,
+    "area_m2": 42.6,
+    "centre": [
+     21.5,
+     52.7,
+     13.05
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 2631,
+    "area_m2": 164.4,
+    "centre": [
+     30.6,
+     51.7,
+     10.38
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 589,
+    "area_m2": 36.8,
+    "centre": [
+     21.5,
+     52.8,
+     15.98
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 180,
+    "area_m2": 11.2,
+    "centre": [
+     29.4,
+     15.0,
+     3.9
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 885,
+    "area_m2": 55.3,
+    "centre": [
+     26.1,
+     21.2,
+     8.5
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 336,
+    "area_m2": 21.0,
+    "centre": [
+     26.9,
+     27.1,
+     5.56
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 269,
+    "area_m2": 16.8,
+    "centre": [
+     26.3,
+     51.8,
+     13.18
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 448,
+    "area_m2": 28.0,
+    "centre": [
+     28.4,
+     21.1,
+     11.67
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 646,
+    "area_m2": 40.4,
+    "centre": [
+     31.0,
+     52.4,
+     16.64
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 554,
+    "area_m2": 34.6,
+    "centre": [
+     31.0,
+     52.4,
+     13.27
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 266,
+    "area_m2": 16.6,
+    "centre": [
+     34.2,
+     26.4,
+     8.3
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 381,
+    "area_m2": 23.8,
+    "centre": [
+     34.3,
+     20.3,
+     8.31
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 390,
+    "area_m2": 24.4,
+    "centre": [
+     34.5,
+     20.3,
+     5.4
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 288,
+    "area_m2": 18.0,
+    "centre": [
+     34.2,
+     26.5,
+     5.4
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 390,
+    "area_m2": 24.4,
+    "centre": [
+     35.6,
+     50.7,
+     13.4
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 894,
+    "area_m2": 55.9,
+    "centre": [
+     41.0,
+     38.6,
+     8.08
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 556,
+    "area_m2": 34.8,
+    "centre": [
+     40.7,
+     50.2,
+     16.72
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 488,
+    "area_m2": 30.5,
+    "centre": [
+     40.7,
+     50.2,
+     13.27
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 876,
+    "area_m2": 54.8,
+    "centre": [
+     41.1,
+     38.5,
+     11.15
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 430,
+    "area_m2": 26.9,
+    "centre": [
+     41.1,
+     40.8,
+     13.81
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 304,
+    "area_m2": 19.0,
+    "centre": [
+     41.8,
+     24.1,
+     12.9
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 375,
+    "area_m2": 23.4,
+    "centre": [
+     41.6,
+     25.3,
+     9.51
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 435,
+    "area_m2": 27.2,
+    "centre": [
+     41.7,
+     25.5,
+     6.67
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 530,
+    "area_m2": 33.1,
+    "centre": [
+     49.1,
+     26.1,
+     9.6
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 695,
+    "area_m2": 43.4,
+    "centre": [
+     49.6,
+     26.1,
+     6.77
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 657,
+    "area_m2": 41.1,
+    "centre": [
+     49.6,
+     38.6,
+     8.21
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 538,
+    "area_m2": 33.6,
+    "centre": [
+     49.6,
+     38.4,
+     11.14
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 814,
+    "area_m2": 50.9,
+    "centre": [
+     50.1,
+     51.6,
+     13.46
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 1243,
+    "area_m2": 77.7,
+    "centre": [
+     51.5,
+     51.4,
+     10.66
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 784,
+    "area_m2": 49.0,
+    "centre": [
+     50.3,
+     51.4,
+     16.39
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 539,
+    "area_m2": 33.7,
+    "centre": [
+     54.2,
+     15.6,
+     10.0
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 904,
+    "area_m2": 56.5,
+    "centre": [
+     55.4,
+     15.8,
+     7.11
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 1018,
+    "area_m2": 63.6,
+    "centre": [
+     55.7,
+     15.8,
+     4.27
+    ],
+    "at_ground": false
+   },
+   {
+    "cells": 329,
+    "area_m2": 20.6,
+    "centre": [
+     54.0,
+     50.7,
+     13.59
+    ],
+    "at_ground": false
+   }
+  ],
+  "reachable_area_m2": 3656.1,
+  "redundancy_single_stair_closed": {
+   "without ST01 (Escadaria 1): street + market reachable via the Beco do Mercado": "OK",
+   "without ST04 (Beco do Mercado): street reachable via the Escadaria": "OK",
+   "without ST02 (Escadaria 2): Largo reachable via the Escada do Largo": "OK",
+   "without ST07 (Escada do Largo): Largo reachable via the Escadaria": "OK",
+   "without ST05 (Beco do Mercado sup.): east terrace + market roof via the Escada Leste": "OK",
+   "without ST06 (Escada Leste): east terrace + market roof via the Beco do Mercado": "OK",
+   "without ST03 (Escadaria 3): upper street via the Beco Estreito / Escada Alto Leste": "OK"
+  },
+  "lane_clear_width_m": {
+   "Rua Principal": {
+    "min": 7.06,
+    "median": 13.44,
+    "max": 16.0,
+    "samples": 63
+   },
+   "Escadaria / Viela": {
+    "min": 3.95,
+    "median": 4.4,
+    "max": 10.33,
+    "samples": 13
+   },
+   "Beco da Casa": {
+    "min": 1.94,
+    "median": 3.41,
+    "max": 16.0,
+    "samples": 15
+   },
+   "Beco da Casa leste": {
+    "min": 10.91,
+    "median": 10.91,
+    "max": 10.91,
+    "samples": 2
+   },
+   "Viela do Mercado": {
+    "min": 3.27,
+    "median": 9.51,
+    "max": 16.0,
+    "samples": 19
+   },
+   "Beco Estreito baixo": {
+    "min": 2.41,
+    "median": 3.36,
+    "max": 9.23,
+    "samples": 7
+   },
+   "Beco Estreito meio": {
+    "min": 2.93,
+    "median": 9.13,
+    "max": 16.0,
+    "samples": 10
+   },
+   "Rua do Largo oeste": {
+    "min": 3.98,
+    "median": 12.19,
+    "max": 16.0,
+    "samples": 32
+   },
+   "Rua do Largo leste": {
+    "min": 4.1,
+    "median": 13.83,
+    "max": 16.0,
+    "samples": 26
+   },
+   "Beco de Tras T2": {
+    "min": 3.18,
+    "median": 9.07,
+    "max": 9.34,
+    "samples": 15
+   },
+   "Rua de Cima": {
+    "min": 2.61,
+    "median": 9.61,
+    "max": 16.0,
+    "samples": 73
+   },
+   "Beco do Muro T1": {
+    "min": 2.07,
+    "median": 2.56,
+    "max": 16.0,
+    "samples": 17
+   },
+   "Viela T2": {
+    "min": 4.64,
+    "median": 10.82,
+    "max": 16.0,
+    "samples": 10
+   },
+   "Beco do Alto Leste": {
+    "min": 9.71,
+    "median": 9.88,
+    "max": 16.0,
+    "samples": 7
+   }
+  }
+ },
+ "status": "PASS"
+}

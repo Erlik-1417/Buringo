@@ -1,0 +1,212 @@
+"""3D validation of the v7 player home (measures the ACTUAL mesh with ray casts, not the plan data).
+
+    blender --background favela_stage1_v7_home.blend --python-exit-code 1 --python tools/validate_home_v7.py -- --out previews/home_v7/validation_v7.json
+
+Checks: room clear dimensions, interior door width/height, internal stair (riser, tread, width, headroom, top/bottom floors),
+neighbour clearance and intersections. Exit code 1 if any check fails.
+"""
+import json
+import sys
+from pathlib import Path
+
+import bpy
+from mathutils import Vector
+from mathutils.bvhtree import BVHTree
+
+SRC = Path(__file__).resolve().parent.parent / "src"
+sys.path.insert(0, str(SRC))
+import home_v7_layout as L  # noqa: E402
+
+HERO = "BLD_Residential_001_"
+SOLID = ["Concrete_Gray", "Brick_Red", "Paint_Turquoise", "Plaster_Old_White", "Int_Walls", "Int_Floor", "Int_Stair"]
+checks = []
+
+
+def check(name, ok, detail):
+    checks.append({"name": name, "pass": bool(ok), "detail": detail})
+    print(("PASS " if ok else "FAIL ") + name + " :: " + detail)
+
+
+def tree(obj):
+    dg = bpy.context.evaluated_depsgraph_get()
+    ev = obj.evaluated_get(dg)
+    mesh = ev.to_mesh()
+    verts = [obj.matrix_world @ v.co for v in mesh.vertices]
+    polys = [tuple(p.vertices) for p in mesh.polygons]
+    t = BVHTree.FromPolygons(verts, polys)
+    ev.to_mesh_clear()
+    return t
+
+
+TREES = {k: tree(bpy.data.objects[HERO + k]) for k in SOLID}
+
+
+def cast(origin, direction, names=None, far=20.0):
+    best = None
+    d = Vector(direction).normalized()
+    for k, t in TREES.items():
+        if names and k not in names:
+            continue
+        hit = t.ray_cast(Vector(origin), d, far)
+        if hit[0] is not None and (best is None or hit[3] < best):
+            best = hit[3]
+    return best
+
+
+def span(p, axis, z):
+    """Clear distance across the room along `axis` ('x' or 'y') through point p at height z (both directions)."""
+    o = (p[0], p[1], z)
+    dirs = ((1, 0, 0), (-1, 0, 0)) if axis == "x" else ((0, 1, 0), (0, -1, 0))
+    a, b = cast(o, dirs[0]), cast(o, dirs[1])
+    return None if a is None or b is None else a + b
+
+
+def main():
+    argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
+    out = Path(argv[argv.index("--out") + 1]) if "--out" in argv else None
+
+    # ---- room dimensions: every plan rectangle must be matched by a measured wall-to-wall span somewhere inside it (probes avoid door lines)
+    def probes(r):
+        xs = [r[0] + (r[2] - r[0]) * f for f in (0.2, 0.35, 0.5, 0.65, 0.8)]
+        ys = [r[1] + (r[3] - r[1]) * f for f in (0.2, 0.35, 0.5, 0.65, 0.8)]
+        return [(x, y) for x in xs for y in ys]
+    for fl, rooms in L.ROOMS.items():
+        z = L.FLOORS[fl][0] + 0.5   # below every window sill, so the probes hit walls
+        for name, rects in rooms.items():
+            if name == "ESCADA":
+                continue
+            r = max(rects, key=lambda q: (q[2] - q[0]) * (q[3] - q[1]))
+            ex, ey = r[2] - r[0], r[3] - r[1]
+            okx = oky = False
+            best = []
+            for p in probes(r):
+                dx, dy = span(p, "x", z), span(p, "y", z)
+                okx |= dx is not None and abs(dx - ex) < 0.03
+                oky |= dy is not None and abs(dy - ey) < 0.03
+                best.append((dx, dy))
+            need_x, need_y = {"HALL": (True, False), "CORREDOR": (False, True)}.get(name, (True, True))   # hall/corridor are open at one end: only the enclosed axis is checked
+            check(f"room_{fl}_{name}", (okx or not need_x) and (oky or not need_y), f"main rectangle {ex:.2f} x {ey:.2f} m: x span matched={okx} (required {need_x}), y span matched={oky} (required {need_y})")
+
+    # ---- pantry under the stair: opening width and height
+    pf, pa, pc_, pu0, pu1, ptop, pholes, phh = L.PANTRY_WALL
+    uc = 0.5 * (pholes[0][0] + pholes[0][1])
+    w = span((uc, pc_), "x", 0.5)
+    h = cast((uc, pc_, 0.05), (0, 0, 1), names=("Int_Walls", "Int_Stair"))
+    check("pantry_opening", w is not None and abs(w - (pholes[0][1] - pholes[0][0])) < 0.03 and h is not None and abs(h + 0.05 - phh) < 0.03,
+          f"opening {w and round(w, 3)} x {h and round(h + 0.05, 3)} m (design {pholes[0][1] - pholes[0][0]:.2f} x {phh})")
+
+    # ---- interior doors: clear width and height from the mesh
+    for fl, axis, c, u0, u1, holes in L.PARTITIONS:
+        z0 = L.FLOORS[fl][0]
+        for ua, ub in holes:
+            uc = 0.5 * (ua + ub)
+            p = (uc, c) if axis == "y" else (c, uc)
+            along = "x" if axis == "y" else "y"
+            width = span(p, along, z0 + 1.0)
+            o = Vector((p[0], p[1], z0 + 0.05))
+            h = cast(o, (0, 0, 1), names=("Int_Walls", "Concrete_Gray"))
+            height = None if h is None else h + 0.05
+            ok = width is not None and abs(width - (ub - ua)) < 0.02 and height is not None and abs(height - L.DOOR_H) < 0.02
+            check(f"door_{fl}_{axis}{c}_{round(uc, 2)}", ok, f"clear width {width and round(width, 3)} m (design {ub - ua:.2f}), height {height and round(height, 3)} m (design {L.DOOR_H})")
+
+    # ---- internal stair
+    treads = [(r, h) for r, h in L.LOWER] + [L.LANDING] + [(r, h) for r, h in L.UPPER]
+    tops, headroom = [], []
+    for (x0, y0, x1, y1), h in treads:
+        cx, cy = 0.5 * (x0 + x1), 0.5 * (y0 + y1)
+        d = cast((cx, cy, 5.0), (0, 0, -1), names=("Int_Stair",))
+        z = None if d is None else 5.0 - d
+        tops.append(z)
+        up = cast((cx, cy, (z or h) + 0.02), (0, 0, 1), names=("Concrete_Gray", "Int_Walls", "Int_Stair"))
+        headroom.append(None if up is None else up + 0.02)
+    ok_heights = all(z is not None and abs(z - h) < 0.01 for z, (_, h) in zip(tops, treads))
+    check("stair_tread_heights", ok_heights, f"{len(treads)} treads match their design heights (max error {max(abs(z - h) for z, (_, h) in zip(tops, treads)):.4f} m)")
+    rises = [b - a for a, b in zip(tops[:-1], tops[1:])] + [L.FLOORS["F"][0] - tops[-1]]
+    rises = [tops[0]] + rises
+    check("stair_risers", max(rises) <= 0.19 and min(rises) >= 0.17, f"{len(rises)} risers, min {min(rises):.3f} max {max(rises):.3f} m (landing is two risers high steps incl.)")
+    check("stair_tread_depth", abs(L.TREAD - 0.25) < 1e-9 and 2 * max(rises) + L.TREAD < 0.64 and 2 * min(rises) + L.TREAD > 0.60, f"2R+T = {2 * max(rises) + L.TREAD:.3f}..{2 * min(rises) + L.TREAD:.3f} (comfort 0.60-0.64)")
+    flo = cast((7.33, 6.0, 5.0), (0, 0, -1), names=("Concrete_Gray",))
+    check("stair_arrives_on_first_floor", flo is not None and abs((5.0 - flo) - L.FLOORS["F"][0]) < 0.01, f"first-floor slab top z {None if flo is None else round(5.0 - flo, 3)}")
+    hm = min(x for x in headroom if x is not None)
+    check("stair_headroom", hm >= 2.0, f"minimum headroom {hm:.3f} m over {len(headroom)} treads (>= 2.00 required)")
+    wup = span((7.33, 8.0), "x", 1.6)
+    check("stair_clear_width_upper", wup is not None and abs(wup - L.STAIR_W) < 0.03, f"upper flight clear width {wup and round(wup, 3)} m (design {L.STAIR_W})")
+    wb = cast((6.5, 9.48, 1.5), (0, 1, 0))
+    check("stair_lower_flight_depth", wb is not None and abs(wb - 0.90) < 0.03, f"lower flight: back wall {wb and round(wb, 3)} m from the first-riser line (design 0.90)")
+
+    # ---- ground floor / slab thickness / floor-to-floor
+    g = cast((3.0, 5.0, 1.0), (0, 0, 1), names=("Concrete_Gray",))
+    check("ground_ceiling", g is not None and abs(1.0 + g - 2.9) < 0.01, f"ground-floor clear height {g and round(1.0 + g, 3)} m")
+    f = cast((3.0, 5.0, 3.5), (0, 0, 1), names=("Concrete_Gray",))
+    check("first_ceiling", f is not None and abs(3.5 + f - 5.9) < 0.01, f"first-floor clear height {f and round(3.5 + f - 3.1, 3)} m")
+
+    # ---- footprint and neighbours
+    hero_bbox = {}  # (diagnostic only)
+    for k in ("Concrete_Gray", "Brick_Red", "Plaster_Old_White", "Paint_Turquoise"):
+        o = bpy.data.objects[HERO + k]
+        pts = [o.matrix_world @ Vector(c) for c in o.bound_box]
+        hero_bbox[k] = [[min(p[i] for p in pts) for i in range(3)], [max(p[i] for p in pts) for i in range(3)]]
+    ext = {"x": (min(b[0][0] for b in hero_bbox.values()), max(b[1][0] for b in hero_bbox.values())),
+           "y": (min(b[0][1] for b in hero_bbox.values()), max(b[1][1] for b in hero_bbox.values()))}
+    wx = cast((0.3, 7.0, 0.5), (1, 0, 0))
+    by = cast((4.5, 12.0, 0.5), (0, -1, 0))
+    check("footprint_west_back", wx is not None and abs(0.3 + wx - 1.2) < 0.015 and by is not None and abs(12.0 - by - 10.6) < 0.015, f"outer west face x {wx and round(0.3 + wx, 3)} (design 1.20), outer back face y {by and round(12.0 - by, 3)} (design 10.60)")
+
+    # back passage to house 3 (BLD_Residential_003 wall at y = 11.6) at several x and heights
+    h3_objs = [o for o in bpy.data.objects if o.name.startswith("BLD_Residential_003_") and o.type == "MESH"]
+    h3_trees = [tree(o) for o in h3_objs]
+    gaps = []
+    for x in (2.2, 3.5, 5.0, 6.5, 7.8):
+        for z in (0.5, 1.0, 2.0):
+            best = None
+            for t in h3_trees:
+                hit = t.ray_cast(Vector((x, 10.6, z)), Vector((0, 1, 0)), 5.0)
+                if hit[0] is not None and (best is None or hit[3] < best):
+                    best = hit[3]
+            gaps.append(best)
+    gmin = min(g for g in gaps if g is not None)
+    check("back_passage_to_house3", gmin >= 0.9, f"clear gap hero back wall -> house 3 (x 2.2..7.8, z 0.5..2.0): min {gmin:.3f} m (plan 1.0 m)")
+    # eaves / roof sheet of house 3 at head height
+    eave = []
+    for x in (2.2, 4.0, 6.0, 7.8):
+        best = None
+        for t in h3_trees:
+            hit = t.ray_cast(Vector((x, 10.6, 2.6)), Vector((0, 1, 0)), 5.0)
+            if hit[0] is not None and (best is None or hit[3] < best):
+                best = hit[3]
+        eave.append(best)
+    check("eaves_of_house3_clear_of_hero", all(e is None or e > 0.3 for e in eave), f"eave distance at z 2.6: {[None if e is None else round(e, 2) for e in eave]}")
+    # west side: nothing of the stage-1 block stands west of x = 2.0 near the house
+    west = []
+    for o in bpy.data.objects:
+        if o.type != "MESH" or o.name.startswith(("BLD_Residential_001_", "TERRAIN_", "FX_", "ALLEY_", "PROP_Street", "PROP_Electrical")):
+            continue
+        pts = [o.matrix_world @ Vector(c) for c in o.bound_box]
+        if min(p[0] for p in pts) < 2.0 and max(p[0] for p in pts) > 1.0 and min(p[1] for p in pts) < 11.0 and max(p[1] for p in pts) > 3.5:
+            west.append(o.name)
+    check("west_extension_free", not west, f"other objects overlapping the new west bay region: {west}")
+    # geometry intersections with other objects (props, cables, neighbours) -- coarse bbox test against the new volumes
+    new_vol = [(1.22, 3.62, 0.0, 1.98, 10.58, 6.2), (1.22, 10.0, 0.0, 7.98, 10.58, 8.9)]  # shrunk 2 cm so surfaces that merely touch the outer faces do not count
+    hits = []
+    for o in bpy.data.objects:
+        if o.type != "MESH" or o.name.startswith(("BLD_Residential_001_", "TERRAIN_", "FX_")):
+            continue
+        t = tree(o)
+        for (ax0, ay0, az0, ax1, ay1, az1) in new_vol:
+            box = BVHTree.FromPolygons([Vector(v) for v in [(ax0, ay0, az0), (ax1, ay0, az0), (ax1, ay1, az0), (ax0, ay1, az0), (ax0, ay0, az1), (ax1, ay0, az1), (ax1, ay1, az1), (ax0, ay1, az1)]],
+                                       [(0, 1, 2, 3), (4, 5, 6, 7), (0, 1, 5, 4), (1, 2, 6, 5), (2, 3, 7, 6), (3, 0, 4, 7)])
+            if t.overlap(box):
+                hits.append(o.name)
+                break
+    check("no_intersection_with_other_objects", not hits, f"objects whose surface crosses the new west/back volumes: {hits}")
+
+    report = {"file": bpy.data.filepath, "passed": all(c["pass"] for c in checks), "checks": checks}
+    if out:
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(json.dumps(report, indent=1), encoding="utf-8")
+    print("HOME_V7_VALIDATION", "passed" if report["passed"] else "FAILED", f"{sum(c['pass'] for c in checks)}/{len(checks)}")
+    if not report["passed"]:
+        sys.exit(1)
+
+
+main()

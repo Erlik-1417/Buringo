@@ -1,0 +1,974 @@
+{
+  "fbx": "Favela_PlayerHome_v10.fbx",
+  "source_blend": "favela_stage1_v10_home.blend",
+  "scope": "home",
+  "materials": [
+    {
+      "name": "M_Brick_Ceramic",
+      "surface": "opaque",
+      "baseMap": "T_BrickCeramic_BaseColor.png",
+      "normalMap": "T_BrickCeramic_Normal.png",
+      "maskMap": "T_BrickCeramic_Mask.png",
+      "colorHex": "#FFFFFF",
+      "tiling": [
+        0.81967,
+        0.81301
+      ],
+      "smoothness": 0.5,
+      "metallic": 0.0,
+      "alpha": 1.0
+    },
+    {
+      "name": "M_Concrete_Cast",
+      "surface": "opaque",
+      "baseMap": "T_ConcreteCast_BaseColor.png",
+      "normalMap": "T_ConcreteCast_Normal.png",
+      "maskMap": "T_ConcreteCast_Mask.png",
+      "colorHex": "#FFFFFF",
+      "tiling": [
+        0.5,
+        0.5
+      ],
+      "smoothness": 0.5,
+      "metallic": 0.0,
+      "alpha": 1.0
+    },
+    {
+      "name": "M_Concrete_Ground",
+      "surface": "opaque",
+      "baseMap": "T_ConcreteGround_BaseColor.png",
+      "normalMap": "T_ConcreteGround_Normal.png",
+      "maskMap": "T_ConcreteGround_Mask.png",
+      "colorHex": "#FFFFFF",
+      "tiling": [
+        0.33333,
+        0.33333
+      ],
+      "smoothness": 0.5,
+      "metallic": 0.0,
+      "alpha": 1.0
+    },
+    {
+      "name": "M_Decal_Atlas",
+      "surface": "transparent",
+      "baseMap": "T_DecalAtlas_BaseColor.png",
+      "normalMap": "",
+      "maskMap": "",
+      "colorHex": "#FFFFFF",
+      "tiling": [
+        1.0,
+        1.0
+      ],
+      "smoothness": 0.1,
+      "metallic": 0.0,
+      "alpha": 1.0
+    },
+    {
+      "name": "M_Dirt_Ground",
+      "surface": "opaque",
+      "baseMap": "T_DirtGround_BaseColor.png",
+      "normalMap": "T_DirtGround_Normal.png",
+      "maskMap": "T_DirtGround_Mask.png",
+      "colorHex": "#FFFFFF",
+      "tiling": [
+        0.5,
+        0.5
+      ],
+      "smoothness": 0.5,
+      "metallic": 0.0,
+      "alpha": 1.0
+    },
+    {
+      "name": "M_Fabric_Blue",
+      "surface": "opaque",
+      "baseMap": "",
+      "normalMap": "",
+      "maskMap": "",
+      "colorHex": "#45618A",
+      "tiling": [
+        1.0,
+        1.0
+      ],
+      "smoothness": 0.05,
+      "metallic": 0.0,
+      "alpha": 1.0
+    },
+    {
+      "name": "M_Fabric_Red",
+      "surface": "opaque",
+      "baseMap": "",
+      "normalMap": "",
+      "maskMap": "",
+      "colorHex": "#A2443A",
+      "tiling": [
+        1.0,
+        1.0
+      ],
+      "smoothness": 0.05,
+      "metallic": 0.0,
+      "alpha": 1.0
+    },
+    {
+      "name": "M_Glass_Window",
+      "surface": "transparent",
+      "baseMap": "",
+      "normalMap": "",
+      "maskMap": "",
+      "colorHex": "#26302F",
+      "tiling": [
+        1.0,
+        1.0
+      ],
+      "smoothness": 0.94,
+      "metallic": 0.0,
+      "alpha": 0.35
+    },
+    {
+      "name": "M_Metal_Galvanized",
+      "surface": "opaque",
+      "baseMap": "T_MetalGalvanized_BaseColor.png",
+      "normalMap": "T_MetalGalvanized_Normal.png",
+      "maskMap": "T_MetalGalvanized_Mask.png",
+      "colorHex": "#FFFFFF",
+      "tiling": [
+        1.0,
+        1.0
+      ],
+      "smoothness": 0.5,
+      "metallic": 0.0,
+      "alpha": 1.0
+    },
+    {
+      "name": "M_Metal_Painted_Blue",
+      "surface": "opaque",
+      "baseMap": "T_MetalPainted_BaseColor.png",
+      "normalMap": "T_MetalPainted_Normal.png",
+      "maskMap": "T_MetalPainted_Mask.png",
+      "colorHex": "#5D7F96",
+      "tiling": [
+        1.0,
+        1.0
+      ],
+      "smoothness": 0.5,
+      "metallic": 0.0,
+      "alpha": 1.0
+    },
+    {
+      "name": "M_Metal_Painted_Frame",
+      "surface": "opaque",
+      "baseMap": "T_MetalPainted_BaseColor.png",
+      "normalMap": "T_MetalPainted_Normal.png",
+      "maskMap": "T_MetalPainted_Mask.png",
+      "colorHex": "#E2DACA",
+      "tiling": [
+        1.0,
+        1.0
+      ],
+      "smoothness": 0.5,
+      "metallic": 0.0,
+      "alpha": 1.0
+    },
+    {
+      "name": "M_Metal_Rust",
+      "surface": "opaque",
+      "baseMap": "T_MetalRust_BaseColor.png",
+      "normalMap": "T_MetalRust_Normal.png",
+      "maskMap": "T_MetalRust_Mask.png",
+      "colorHex": "#FFFFFF",
+      "tiling": [
+        2.0,
+        2.0
+      ],
+      "smoothness": 0.5,
+      "metallic": 0.0,
+      "alpha": 1.0
+    },
+    {
+      "name": "M_Paint_Interior",
+      "surface": "opaque",
+      "baseMap": "T_PlasterPaint_BaseColor.png",
+      "normalMap": "T_PlasterPaint_Normal.png",
+      "maskMap": "T_PlasterPaint_Mask.png",
+      "colorHex": "#DCD3BE",
+      "tiling": [
+        0.5,
+        0.5
+      ],
+      "smoothness": 0.5,
+      "metallic": 0.0,
+      "alpha": 1.0
+    },
+    {
+      "name": "M_Paint_OffWhite",
+      "surface": "opaque",
+      "baseMap": "T_PlasterPaint_BaseColor.png",
+      "normalMap": "T_PlasterPaint_Normal.png",
+      "maskMap": "T_PlasterPaint_Mask.png",
+      "colorHex": "#E6DFCF",
+      "tiling": [
+        0.5,
+        0.5
+      ],
+      "smoothness": 0.5,
+      "metallic": 0.0,
+      "alpha": 1.0
+    },
+    {
+      "name": "M_Paint_Turquoise",
+      "surface": "opaque",
+      "baseMap": "T_PlasterPaint_BaseColor.png",
+      "normalMap": "T_PlasterPaint_Normal.png",
+      "maskMap": "T_PlasterPaint_Mask.png",
+      "colorHex": "#7DB3AA",
+      "tiling": [
+        0.5,
+        0.5
+      ],
+      "smoothness": 0.5,
+      "metallic": 0.0,
+      "alpha": 1.0
+    },
+    {
+      "name": "M_Plastic_OffWhite",
+      "surface": "opaque",
+      "baseMap": "",
+      "normalMap": "",
+      "maskMap": "",
+      "colorHex": "#D9D5CA",
+      "tiling": [
+        1.0,
+        1.0
+      ],
+      "smoothness": 0.5,
+      "metallic": 0.0,
+      "alpha": 1.0
+    },
+    {
+      "name": "M_Sign_Text_Cream",
+      "surface": "opaque",
+      "baseMap": "",
+      "normalMap": "",
+      "maskMap": "",
+      "colorHex": "#EFE7D3",
+      "tiling": [
+        1.0,
+        1.0
+      ],
+      "smoothness": 0.5,
+      "metallic": 0.0,
+      "alpha": 1.0
+    }
+  ],
+  "objects": [
+    {
+      "name": "BLD_Residential_001_Brick_Red",
+      "role": "static",
+      "door": null,
+      "dims": [
+        7.4,
+        7.4,
+        8.6
+      ],
+      "center": [
+        4.3,
+        7.3,
+        4.3
+      ],
+      "collider": true,
+      "polygons": 1066,
+      "materials": [
+        "M_Brick_Ceramic"
+      ]
+    },
+    {
+      "name": "BLD_Residential_001_Concrete_Gray",
+      "role": "static",
+      "door": null,
+      "dims": [
+        8.5,
+        8.45,
+        8.8
+      ],
+      "center": [
+        4.75,
+        6.925,
+        4.4
+      ],
+      "collider": true,
+      "polygons": 1794,
+      "materials": [
+        "M_Concrete_Cast"
+      ]
+    },
+    {
+      "name": "BLD_Residential_001_Corrugated_Metal",
+      "role": "static",
+      "door": null,
+      "dims": [
+        3.3,
+        7.98033,
+        0.72775
+      ],
+      "center": [
+        6.5,
+        7.298,
+        9.27492
+      ],
+      "collider": true,
+      "polygons": 364,
+      "materials": [
+        "M_Metal_Galvanized"
+      ]
+    },
+    {
+      "name": "BLD_Residential_001_Decals",
+      "role": "visual",
+      "door": null,
+      "dims": [
+        6.004,
+        5.724,
+        8.58
+      ],
+      "center": [
+        5.002,
+        6.458,
+        4.29
+      ],
+      "collider": false,
+      "polygons": 26,
+      "materials": [
+        "M_Decal_Atlas"
+      ]
+    },
+    {
+      "name": "BLD_Residential_001_Door_East",
+      "role": "door",
+      "door": {
+        "hinge": [
+          7.89,
+          5.12,
+          3.12
+        ],
+        "swing": [
+          -1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "dims": [
+        0.05,
+        0.76,
+        2.06
+      ],
+      "center": [
+        7.89,
+        5.5,
+        4.15
+      ],
+      "collider": true,
+      "polygons": 26,
+      "materials": [
+        "M_Metal_Painted_Blue"
+      ]
+    },
+    {
+      "name": "BLD_Residential_001_Door_Front",
+      "role": "door",
+      "door": {
+        "hinge": [
+          3.02,
+          3.71,
+          0.03
+        ],
+        "swing": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "dims": [
+        0.86,
+        0.05,
+        2.21
+      ],
+      "center": [
+        3.45,
+        3.71,
+        1.135
+      ],
+      "collider": true,
+      "polygons": 26,
+      "materials": [
+        "M_Metal_Painted_Blue"
+      ]
+    },
+    {
+      "name": "BLD_Residential_001_Fabric_Blue",
+      "role": "visual",
+      "door": null,
+      "dims": [
+        0.4,
+        0.01,
+        0.6
+      ],
+      "center": [
+        6.5,
+        2.9,
+        3.8
+      ],
+      "collider": false,
+      "polygons": 26,
+      "materials": [
+        "M_Fabric_Blue"
+      ]
+    },
+    {
+      "name": "BLD_Residential_001_Fabric_Red",
+      "role": "visual",
+      "door": null,
+      "dims": [
+        0.45,
+        0.01,
+        0.55
+      ],
+      "center": [
+        5.9,
+        2.9,
+        3.8
+      ],
+      "collider": false,
+      "polygons": 26,
+      "materials": [
+        "M_Fabric_Red"
+      ]
+    },
+    {
+      "name": "BLD_Residential_001_Galvanized_Steel",
+      "role": "static",
+      "door": null,
+      "dims": [
+        8.37133,
+        7.965,
+        9.0
+      ],
+      "center": [
+        4.79811,
+        6.6775,
+        4.5
+      ],
+      "collider": true,
+      "polygons": 1528,
+      "materials": [
+        "M_Metal_Galvanized"
+      ]
+    },
+    {
+      "name": "BLD_Residential_001_Gate_Balcony",
+      "role": "static",
+      "door": null,
+      "dims": [
+        1.06,
+        0.04,
+        2.06
+      ],
+      "center": [
+        5.95,
+        3.71,
+        4.15
+      ],
+      "collider": true,
+      "polygons": 338,
+      "materials": [
+        "M_Metal_Painted_Frame"
+      ]
+    },
+    {
+      "name": "BLD_Residential_001_Glass_Dark",
+      "role": "visual",
+      "door": null,
+      "dims": [
+        7.2,
+        7.2,
+        6.58
+      ],
+      "center": [
+        4.3,
+        7.3,
+        4.35
+      ],
+      "collider": false,
+      "polygons": 520,
+      "materials": [
+        "M_Glass_Window"
+      ]
+    },
+    {
+      "name": "BLD_Residential_001_Int_Floor",
+      "role": "static",
+      "door": null,
+      "dims": [
+        6.96,
+        6.96,
+        0.02
+      ],
+      "center": [
+        4.3,
+        7.3,
+        0.01
+      ],
+      "collider": true,
+      "polygons": 26,
+      "materials": [
+        "M_Concrete_Cast"
+      ]
+    },
+    {
+      "name": "BLD_Residential_001_Int_Liner",
+      "role": "visual",
+      "door": null,
+      "dims": [
+        7.18,
+        7.18,
+        5.9
+      ],
+      "center": [
+        4.3,
+        7.3,
+        2.95
+      ],
+      "collider": true,
+      "polygons": 140,
+      "materials": [
+        "M_Paint_Interior"
+      ]
+    },
+    {
+      "name": "BLD_Residential_001_Int_Stair",
+      "role": "static",
+      "door": null,
+      "dims": [
+        1.65,
+        3.9,
+        2.91765
+      ],
+      "center": [
+        6.955,
+        8.83,
+        1.45882
+      ],
+      "collider": true,
+      "polygons": 416,
+      "materials": [
+        "M_Concrete_Cast"
+      ]
+    },
+    {
+      "name": "BLD_Residential_001_Int_Walls",
+      "role": "static",
+      "door": null,
+      "dims": [
+        6.96,
+        6.96,
+        6.0
+      ],
+      "center": [
+        4.3,
+        7.3,
+        3.0
+      ],
+      "collider": true,
+      "polygons": 150,
+      "materials": [
+        "M_Paint_Interior"
+      ]
+    },
+    {
+      "name": "BLD_Residential_001_Paint_Turquoise",
+      "role": "static",
+      "door": null,
+      "dims": [
+        7.4,
+        7.4,
+        2.8
+      ],
+      "center": [
+        4.3,
+        7.3,
+        4.5
+      ],
+      "collider": true,
+      "polygons": 546,
+      "materials": [
+        "M_Paint_Turquoise"
+      ]
+    },
+    {
+      "name": "BLD_Residential_001_Plaster_Old_White",
+      "role": "static",
+      "door": null,
+      "dims": [
+        7.4,
+        7.4,
+        2.8
+      ],
+      "center": [
+        4.3,
+        7.3,
+        4.5
+      ],
+      "collider": true,
+      "polygons": 546,
+      "materials": [
+        "M_Paint_OffWhite"
+      ]
+    },
+    {
+      "name": "BLD_Residential_001_Plastic_White",
+      "role": "static",
+      "door": null,
+      "dims": [
+        2.2,
+        6.02285,
+        6.06753
+      ],
+      "center": [
+        3.6,
+        6.51142,
+        4.48377
+      ],
+      "collider": true,
+      "polygons": 176,
+      "materials": [
+        "M_Plastic_OffWhite"
+      ]
+    },
+    {
+      "name": "BLD_Residential_001_Rust_Metal",
+      "role": "static",
+      "door": null,
+      "dims": [
+        7.525,
+        7.525,
+        6.68
+      ],
+      "center": [
+        4.3,
+        7.3,
+        4.35
+      ],
+      "collider": true,
+      "polygons": 5148,
+      "materials": [
+        "M_Metal_Rust"
+      ]
+    },
+    {
+      "name": "BLD_Residential_001_Sign_Board_Blue",
+      "role": "static",
+      "door": null,
+      "dims": [
+        0.9,
+        0.04,
+        0.22
+      ],
+      "center": [
+        3.45,
+        3.58,
+        2.47
+      ],
+      "collider": true,
+      "polygons": 26,
+      "materials": [
+        "M_Metal_Painted_Blue"
+      ]
+    },
+    {
+      "name": "BLD_Residential_001_Window_Sash",
+      "role": "visual",
+      "door": null,
+      "dims": [
+        7.244,
+        7.244,
+        6.56
+      ],
+      "center": [
+        4.3025,
+        7.2975,
+        4.35
+      ],
+      "collider": false,
+      "polygons": 1994,
+      "materials": [
+        "M_Metal_Painted_Frame"
+      ]
+    },
+    {
+      "name": "BLD_Residential_001_Wood_Weathered",
+      "role": "static",
+      "door": null,
+      "dims": [
+        7.23,
+        7.23,
+        7.7
+      ],
+      "center": [
+        4.3,
+        7.3,
+        3.85
+      ],
+      "collider": true,
+      "polygons": 2470,
+      "materials": [
+        "M_Metal_Painted_Frame"
+      ]
+    },
+    {
+      "name": "SIGN_PTBR_Entrada",
+      "role": "visual",
+      "door": null,
+      "dims": [
+        0.42028,
+        0.008,
+        0.09674
+      ],
+      "center": [
+        3.4605,
+        3.555,
+        2.46874
+      ],
+      "collider": false,
+      "polygons": 1808,
+      "materials": [
+        "M_Sign_Text_Cream"
+      ]
+    },
+    {
+      "name": "TERRAIN_Stage1_Concrete_Gray",
+      "role": "static",
+      "door": null,
+      "dims": [
+        15.0,
+        9.82,
+        1.5
+      ],
+      "center": [
+        7.5,
+        5.69,
+        0.75
+      ],
+      "collider": true,
+      "polygons": 78,
+      "materials": [
+        "M_Concrete_Cast"
+      ]
+    },
+    {
+      "name": "TERRAIN_Stage1_Dirt_Ground",
+      "role": "static",
+      "door": null,
+      "dims": [
+        15.0,
+        15.0,
+        0.2
+      ],
+      "center": [
+        7.5,
+        7.5,
+        -0.1
+      ],
+      "collider": true,
+      "polygons": 26,
+      "materials": [
+        "M_Dirt_Ground"
+      ]
+    },
+    {
+      "name": "TERRAIN_Stage1_Pavement_Worn",
+      "role": "static",
+      "door": null,
+      "dims": [
+        15.0,
+        10.42718,
+        0.03
+      ],
+      "center": [
+        7.5,
+        6.81359,
+        0.015
+      ],
+      "collider": true,
+      "polygons": 104,
+      "materials": [
+        "M_Concrete_Ground"
+      ]
+    },
+    {
+      "name": "TEST_Origin",
+      "role": "visual",
+      "door": null,
+      "dims": [
+        0.1,
+        0.1,
+        0.1
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "collider": false,
+      "polygons": 6,
+      "materials": [
+        "M_Plastic_OffWhite"
+      ]
+    },
+    {
+      "name": "TEST_Axis_X",
+      "role": "visual",
+      "door": null,
+      "dims": [
+        0.1,
+        0.1,
+        0.1
+      ],
+      "center": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "collider": false,
+      "polygons": 6,
+      "materials": [
+        "M_Plastic_OffWhite"
+      ]
+    },
+    {
+      "name": "TEST_Axis_Y",
+      "role": "visual",
+      "door": null,
+      "dims": [
+        0.1,
+        0.1,
+        0.1
+      ],
+      "center": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "collider": false,
+      "polygons": 6,
+      "materials": [
+        "M_Plastic_OffWhite"
+      ]
+    },
+    {
+      "name": "TEST_Axis_Z",
+      "role": "visual",
+      "door": null,
+      "dims": [
+        0.1,
+        0.1,
+        0.1
+      ],
+      "center": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "collider": false,
+      "polygons": 6,
+      "materials": [
+        "M_Plastic_OffWhite"
+      ]
+    }
+  ],
+  "markers": [
+    {
+      "name": "TEST_Origin",
+      "loc": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "TEST_Axis_X",
+      "loc": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "TEST_Axis_Y",
+      "loc": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "TEST_Axis_Z",
+      "loc": [
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "capsule": {
+    "base": [
+      5.0,
+      2.6,
+      0.03
+    ],
+    "height": 1.8,
+    "radius": 0.3
+  },
+  "sunDir": [
+    0.742404,
+    0.519837,
+    -0.422618
+  ],
+  "sunTempK": 4300.0,
+  "sunIntensity": 1.6,
+  "ambientSky": "#6F8FB8",
+  "ambientEquator": "#B8AEA8",
+  "ambientGround": "#8A7E70",
+  "ambientScale": 0.85,
+  "fogColor": "#E9D3B6",
+  "fogDensity": 0.006,
+  "cameras": [],
+  "textures": [
+    "T_BrickCeramic_BaseColor.png",
+    "T_BrickCeramic_Mask.png",
+    "T_BrickCeramic_Normal.png",
+    "T_ConcreteCast_BaseColor.png",
+    "T_ConcreteCast_Mask.png",
+    "T_ConcreteCast_Normal.png",
+    "T_ConcreteGround_BaseColor.png",
+    "T_ConcreteGround_Mask.png",
+    "T_ConcreteGround_Normal.png",
+    "T_DecalAtlas_BaseColor.png",
+    "T_DirtGround_BaseColor.png",
+    "T_DirtGround_Mask.png",
+    "T_DirtGround_Normal.png",
+    "T_InteriorAtlas_BaseColor.png",
+    "T_MetalGalvanized_BaseColor.png",
+    "T_MetalGalvanized_Mask.png",
+    "T_MetalGalvanized_Normal.png",
+    "T_MetalPainted_BaseColor.png",
+    "T_MetalPainted_Mask.png",
+    "T_MetalPainted_Normal.png",
+    "T_MetalRust_BaseColor.png",
+    "T_MetalRust_Mask.png",
+    "T_MetalRust_Normal.png",
+    "T_PlasterPaint_BaseColor.png",
+    "T_PlasterPaint_Mask.png",
+    "T_PlasterPaint_Normal.png",
+    "T_WoodWeathered_BaseColor.png",
+    "T_WoodWeathered_Mask.png",
+    "T_WoodWeathered_Normal.png"
+  ]
+}

@@ -1,0 +1,1201 @@
+{
+  "size_m": [
+    60,
+    60
+  ],
+  "block_offset": [
+    22.0,
+    14.0,
+    2.4
+  ],
+  "zones": [
+    [
+      "Z_SOUTH",
+      "Frente Sul (fachadas de fundo)",
+      "0.0",
+      [
+        [
+          0,
+          0,
+          60,
+          4.5
+        ]
+      ],
+      "#E9E1D3"
+    ],
+    [
+      "Z_STREET",
+      "Rua Principal",
+      "0.0 → +1.0 (oeste → leste)",
+      [
+        [
+          0,
+          4.5,
+          60,
+          12
+        ]
+      ],
+      "#CFC8BC"
+    ],
+    [
+      "Z_WALK",
+      "Calçada sob o muro",
+      "+0.2 … +0.7",
+      [
+        [
+          14,
+          12,
+          39,
+          14.8
+        ]
+      ],
+      "#D9D2C6"
+    ],
+    [
+      "Z_STREETLOTS",
+      "Lotes no nível da rua",
+      "+0.1 … +0.9",
+      [
+        [
+          0,
+          12,
+          14,
+          20
+        ],
+        [
+          39,
+          12,
+          60,
+          21
+        ]
+      ],
+      "#E2DACB"
+    ],
+    [
+      "Z_T1",
+      "Terraço 1",
+      "+2.4",
+      [
+        [
+          0,
+          20,
+          14,
+          31
+        ],
+        [
+          14,
+          14.8,
+          37,
+          31
+        ]
+      ],
+      "#E8DFC9"
+    ],
+    [
+      "Z_T1E",
+      "Terraço 1 Leste",
+      "+3.6",
+      [
+        [
+          37,
+          21,
+          60,
+          31
+        ],
+        [
+          37,
+          18,
+          39,
+          21
+        ]
+      ],
+      "#E4D8BE"
+    ],
+    [
+      "Z_T2",
+      "Terraço 2",
+      "+4.8",
+      [
+        [
+          0,
+          31,
+          60,
+          48
+        ]
+      ],
+      "#DCCFB2"
+    ],
+    [
+      "Z_T3",
+      "Terraço 3 (alto)",
+      "+7.2",
+      [
+        [
+          0,
+          48,
+          60,
+          60
+        ]
+      ],
+      "#D2C3A3"
+    ]
+  ],
+  "walls": [
+    [
+      [
+        [
+          17,
+          14.8
+        ],
+        [
+          37,
+          14.8
+        ]
+      ],
+      "existing block wall, +2.4 (parapet 1.5 m)"
+    ],
+    [
+      [
+        [
+          0,
+          20
+        ],
+        [
+          14,
+          20
+        ]
+      ],
+      "+2.4"
+    ],
+    [
+      [
+        [
+          37,
+          21
+        ],
+        [
+          39,
+          21
+        ]
+      ],
+      "+1.2"
+    ],
+    [
+      [
+        [
+          37,
+          18
+        ],
+        [
+          37,
+          31
+        ]
+      ],
+      "+1.2"
+    ],
+    [
+      [
+        [
+          0,
+          31
+        ],
+        [
+          60,
+          31
+        ]
+      ],
+      "+2.4 / +1.2"
+    ],
+    [
+      [
+        [
+          0,
+          48
+        ],
+        [
+          60,
+          48
+        ]
+      ],
+      "+2.4"
+    ]
+  ],
+  "buildings": [
+    {
+      "id": "H1",
+      "name": "CASA DO JOGADOR (BLD_Residential_001)",
+      "rect": [
+        24.0,
+        17.6,
+        30.0,
+        24.0
+      ],
+      "z": 2.4,
+      "storeys": "2 + terraço",
+      "tier": "A",
+      "kind": "home",
+      "enterable": "full",
+      "note": "existing hero house promoted to player home; both floors + roof terrace enterable"
+    },
+    {
+      "id": "H2",
+      "name": "Armarinho (BLD_Residential_002)",
+      "rect": [
+        32.4,
+        17.6,
+        36.8,
+        23.2
+      ],
+      "z": 2.4,
+      "storeys": 2,
+      "tier": "B",
+      "kind": "res",
+      "enterable": "no",
+      "note": "existing; closed shop ground floor"
+    },
+    {
+      "id": "H3",
+      "name": "Casa rosa (BLD_Residential_003)",
+      "rect": [
+        24.0,
+        25.6,
+        30.0,
+        28.8
+      ],
+      "z": 2.4,
+      "storeys": 1,
+      "tier": "B",
+      "kind": "res",
+      "enterable": "no",
+      "note": "existing"
+    },
+    {
+      "id": "H4",
+      "name": "Casa azul (BLD_Residential_004)",
+      "rect": [
+        32.0,
+        24.6,
+        36.8,
+        28.8
+      ],
+      "z": 2.4,
+      "storeys": "2 + obra",
+      "tier": "B",
+      "kind": "res",
+      "enterable": "no",
+      "note": "existing"
+    },
+    {
+      "id": "M1",
+      "name": "MERCADINHO (mercado de bairro)",
+      "rect": [
+        39.5,
+        12.4,
+        51.0,
+        21.0
+      ],
+      "z": 0.7,
+      "storeys": 1,
+      "tier": "A",
+      "kind": "market",
+      "enterable": "full",
+      "note": "shop floor + counter enterable; stockroom door locked; roof slab = 'Laje do Mercado' walkway at +3.6"
+    },
+    {
+      "id": "W1",
+      "name": "OFICINA (consertos)",
+      "rect": [
+        3.0,
+        12.4,
+        13.0,
+        20.0
+      ],
+      "z": 0.1,
+      "storeys": 2,
+      "tier": "A",
+      "kind": "workshop",
+      "enterable": "partial",
+      "note": "front work bay enterable behind half-open shutter; rear store + upper flat closed"
+    },
+    {
+      "id": "R05",
+      "name": "Residência 05",
+      "rect": [
+        2.0,
+        21.0,
+        8.0,
+        28.0
+      ],
+      "z": 2.4,
+      "storeys": 3,
+      "tier": "C",
+      "kind": "res",
+      "enterable": "no",
+      "note": ""
+    },
+    {
+      "id": "R06",
+      "name": "Residência 06",
+      "rect": [
+        8.5,
+        21.0,
+        13.6,
+        27.0
+      ],
+      "z": 2.4,
+      "storeys": 2,
+      "tier": "B",
+      "kind": "res",
+      "enterable": "no",
+      "note": "faces escadaria"
+    },
+    {
+      "id": "R07",
+      "name": "Residência 07",
+      "rect": [
+        17.4,
+        18.2,
+        22.0,
+        24.0
+      ],
+      "z": 2.4,
+      "storeys": 3,
+      "tier": "B",
+      "kind": "res",
+      "enterable": "no",
+      "note": "corner of beco + escadaria"
+    },
+    {
+      "id": "R08",
+      "name": "Residência 08",
+      "rect": [
+        17.4,
+        24.6,
+        22.0,
+        30.6
+      ],
+      "z": 2.4,
+      "storeys": 2,
+      "tier": "B",
+      "kind": "res",
+      "enterable": "no",
+      "note": ""
+    },
+    {
+      "id": "R09",
+      "name": "Residência 09",
+      "rect": [
+        39.6,
+        22.0,
+        44.4,
+        29.5
+      ],
+      "z": 3.6,
+      "storeys": 3,
+      "tier": "B",
+      "kind": "res",
+      "enterable": "no",
+      "note": "overlooks Laje do Mercado"
+    },
+    {
+      "id": "R10",
+      "name": "Residência 10",
+      "rect": [
+        46.2,
+        22.0,
+        52.0,
+        30.0
+      ],
+      "z": 3.6,
+      "storeys": 2,
+      "tier": "C",
+      "kind": "res",
+      "enterable": "no",
+      "note": ""
+    },
+    {
+      "id": "R11",
+      "name": "Residência 11",
+      "rect": [
+        53.6,
+        12.4,
+        60.0,
+        20.5
+      ],
+      "z": 0.9,
+      "storeys": 3,
+      "tier": "B",
+      "kind": "res",
+      "enterable": "no",
+      "note": "street frontage, next to Escada Leste"
+    },
+    {
+      "id": "R12",
+      "name": "Residência 12",
+      "rect": [
+        53.0,
+        22.0,
+        60.0,
+        30.0
+      ],
+      "z": 3.6,
+      "storeys": 2,
+      "tier": "C",
+      "kind": "res",
+      "enterable": "no",
+      "note": ""
+    },
+    {
+      "id": "R13",
+      "name": "Residência 13",
+      "rect": [
+        2.0,
+        33.0,
+        9.0,
+        41.0
+      ],
+      "z": 4.8,
+      "storeys": 3,
+      "tier": "C",
+      "kind": "res",
+      "enterable": "no",
+      "note": ""
+    },
+    {
+      "id": "R14",
+      "name": "Residência 14",
+      "rect": [
+        17.6,
+        33.5,
+        23.4,
+        41.0
+      ],
+      "z": 4.8,
+      "storeys": 3,
+      "tier": "B",
+      "kind": "res",
+      "enterable": "no",
+      "note": "west edge of Pracinha"
+    },
+    {
+      "id": "R15",
+      "name": "Residência 15",
+      "rect": [
+        38.0,
+        33.0,
+        44.4,
+        41.0
+      ],
+      "z": 4.8,
+      "storeys": 2,
+      "tier": "B",
+      "kind": "res",
+      "enterable": "no",
+      "note": "east edge of Pracinha"
+    },
+    {
+      "id": "R16",
+      "name": "Residência 16",
+      "rect": [
+        46.2,
+        33.0,
+        53.0,
+        42.0
+      ],
+      "z": 4.8,
+      "storeys": 3,
+      "tier": "C",
+      "kind": "res",
+      "enterable": "no",
+      "note": ""
+    },
+    {
+      "id": "R17",
+      "name": "Residência 17",
+      "rect": [
+        53.4,
+        33.0,
+        60.0,
+        41.0
+      ],
+      "z": 4.8,
+      "storeys": 2,
+      "tier": "C",
+      "kind": "res",
+      "enterable": "no",
+      "note": ""
+    },
+    {
+      "id": "K1",
+      "name": "Quiosque / boteco",
+      "rect": [
+        24.0,
+        42.4,
+        28.0,
+        44.8
+      ],
+      "z": 4.8,
+      "storeys": 1,
+      "tier": "B",
+      "kind": "kiosk",
+      "enterable": "counter",
+      "note": "serving hatch onto the Pracinha"
+    },
+    {
+      "id": "R18",
+      "name": "Residência 18",
+      "rect": [
+        2.0,
+        50.5,
+        11.0,
+        58.0
+      ],
+      "z": 7.2,
+      "storeys": 3,
+      "tier": "C",
+      "kind": "res",
+      "enterable": "no",
+      "note": "shell"
+    },
+    {
+      "id": "R19",
+      "name": "Residência 19",
+      "rect": [
+        19.0,
+        50.5,
+        27.0,
+        58.5
+      ],
+      "z": 7.2,
+      "storeys": 4,
+      "tier": "C",
+      "kind": "res",
+      "enterable": "no",
+      "note": "shell"
+    },
+    {
+      "id": "R20",
+      "name": "Residência 20",
+      "rect": [
+        29.0,
+        50.5,
+        38.0,
+        58.0
+      ],
+      "z": 7.2,
+      "storeys": 3,
+      "tier": "C",
+      "kind": "res",
+      "enterable": "no",
+      "note": "shell"
+    },
+    {
+      "id": "R21",
+      "name": "Residência 21",
+      "rect": [
+        40.0,
+        50.5,
+        49.0,
+        58.5
+      ],
+      "z": 7.2,
+      "storeys": 4,
+      "tier": "C",
+      "kind": "res",
+      "enterable": "no",
+      "note": "shell"
+    },
+    {
+      "id": "R22",
+      "name": "Residência 22",
+      "rect": [
+        9.0,
+        0.5,
+        17.0,
+        4.5
+      ],
+      "z": 0.0,
+      "storeys": 3,
+      "tier": "C",
+      "kind": "res",
+      "enterable": "no",
+      "note": "shell"
+    },
+    {
+      "id": "R23",
+      "name": "Residência 23",
+      "rect": [
+        26.0,
+        0.5,
+        35.0,
+        4.5
+      ],
+      "z": 0.2,
+      "storeys": 2,
+      "tier": "C",
+      "kind": "res",
+      "enterable": "no",
+      "note": "shell"
+    },
+    {
+      "id": "R24",
+      "name": "Residência 24",
+      "rect": [
+        44.0,
+        0.5,
+        52.0,
+        4.5
+      ],
+      "z": 0.7,
+      "storeys": 3,
+      "tier": "C",
+      "kind": "res",
+      "enterable": "no",
+      "note": "shell"
+    },
+    {
+      "id": "S1",
+      "name": "Loja fechada 'Lanchonete'",
+      "rect": [
+        2.0,
+        0.5,
+        9.0,
+        4.5
+      ],
+      "z": 0.0,
+      "storeys": 1,
+      "tier": "C",
+      "kind": "shop",
+      "enterable": "no",
+      "note": "shutter down"
+    },
+    {
+      "id": "S2",
+      "name": "Loja fechada 'Salão'",
+      "rect": [
+        17.0,
+        0.5,
+        26.0,
+        4.5
+      ],
+      "z": 0.1,
+      "storeys": 2,
+      "tier": "C",
+      "kind": "shop",
+      "enterable": "no",
+      "note": "shutter down"
+    },
+    {
+      "id": "S3",
+      "name": "Loja fechada 'Materiais'",
+      "rect": [
+        35.0,
+        0.5,
+        44.0,
+        4.5
+      ],
+      "z": 0.4,
+      "storeys": 1,
+      "tier": "C",
+      "kind": "shop",
+      "enterable": "no",
+      "note": "shutter down"
+    }
+  ],
+  "open_spaces": [
+    [
+      "P1",
+      "PRACINHA (área de convivência)",
+      [
+        24.0,
+        33.0,
+        37.4,
+        42.2
+      ],
+      4.8,
+      "~13 x 9 m: almond tree, concrete bench, plastic chairs, painted mural wall, open centre for events"
+    ],
+    [
+      "P2",
+      "Laje do Mercado (terraço sobre o mercado)",
+      [
+        39.5,
+        12.4,
+        51.0,
+        21.0
+      ],
+      3.6,
+      "roof-top walkway, sunset view of the player home"
+    ]
+  ],
+  "stairs": [
+    [
+      "ST1",
+      "Escadaria — lance 1",
+      [
+        14.0,
+        12.4,
+        17.0,
+        16.2
+      ],
+      0.2,
+      2.4,
+      13,
+      "N"
+    ],
+    [
+      "ST2",
+      "Escadaria — lance 2",
+      [
+        14.0,
+        27.4,
+        17.0,
+        31.0
+      ],
+      2.4,
+      4.8,
+      14,
+      "N"
+    ],
+    [
+      "ST3",
+      "Escadaria — lance 3",
+      [
+        14.0,
+        44.4,
+        17.0,
+        48.0
+      ],
+      4.8,
+      7.2,
+      14,
+      "N"
+    ],
+    [
+      "ST4",
+      "Beco do Mercado — inferior",
+      [
+        37.0,
+        12.4,
+        39.0,
+        16.0
+      ],
+      0.5,
+      2.4,
+      13,
+      "N"
+    ],
+    [
+      "ST5",
+      "Beco do Mercado — superior",
+      [
+        37.0,
+        17.6,
+        39.0,
+        19.6
+      ],
+      2.4,
+      3.6,
+      7,
+      "N"
+    ],
+    [
+      "ST6",
+      "Escada Leste (atalho)",
+      [
+        51.7,
+        12.4,
+        53.3,
+        16.6
+      ],
+      0.9,
+      3.6,
+      16,
+      "N"
+    ],
+    [
+      "ST7",
+      "Escada da Pracinha",
+      [
+        30.0,
+        27.4,
+        32.0,
+        31.0
+      ],
+      2.4,
+      4.8,
+      14,
+      "N"
+    ],
+    [
+      "ST8",
+      "Beco Estreito — degraus",
+      [
+        44.6,
+        29.0,
+        46.0,
+        31.0
+      ],
+      3.6,
+      4.8,
+      7,
+      "N"
+    ],
+    [
+      "ST9",
+      "Escada do Alto Leste",
+      [
+        52.0,
+        44.4,
+        53.4,
+        48.0
+      ],
+      4.8,
+      7.2,
+      14,
+      "N"
+    ]
+  ],
+  "paths": [
+    [
+      "A1",
+      "Beco da Casa (existing alley, extended west)",
+      [
+        17.0,
+        15.6,
+        37.0,
+        17.6
+      ],
+      2.4,
+      2.0
+    ],
+    [
+      "A2",
+      "Viela da Escadaria",
+      [
+        14.0,
+        16.2,
+        17.0,
+        27.4
+      ],
+      2.4,
+      3.0
+    ],
+    [
+      "A3",
+      "Passagem lateral (existing)",
+      [
+        31.0,
+        17.6,
+        32.4,
+        24.6
+      ],
+      2.4,
+      1.4
+    ],
+    [
+      "A4",
+      "Passagem dos fundos (existing)",
+      [
+        24.0,
+        24.0,
+        32.0,
+        25.6
+      ],
+      2.4,
+      1.6
+    ],
+    [
+      "A5",
+      "Vão entre casas 3 e 4",
+      [
+        30.0,
+        25.6,
+        32.0,
+        27.4
+      ],
+      2.4,
+      2.0
+    ],
+    [
+      "A6",
+      "Rua da Pracinha",
+      [
+        0.0,
+        31.0,
+        60.0,
+        33.0
+      ],
+      4.8,
+      2.0
+    ],
+    [
+      "A7",
+      "Beco Estreito (atalho)",
+      [
+        44.4,
+        31.0,
+        46.2,
+        44.4
+      ],
+      4.8,
+      1.2
+    ],
+    [
+      "A8",
+      "Rua de Cima",
+      [
+        0.0,
+        48.0,
+        60.0,
+        50.5
+      ],
+      7.2,
+      2.5
+    ],
+    [
+      "A9",
+      "Passarela norte do mercado",
+      [
+        39.0,
+        21.0,
+        53.0,
+        22.0
+      ],
+      3.6,
+      1.0
+    ]
+  ],
+  "routes": [
+    [
+      "Rota principal: rua",
+      "#B0533F",
+      [
+        [
+          1,
+          8.2
+        ],
+        [
+          59,
+          8.2
+        ]
+      ]
+    ],
+    [
+      "Escadaria (rua → alto)",
+      "#2F6F8F",
+      [
+        [
+          15.5,
+          8.2
+        ],
+        [
+          15.5,
+          49.2
+        ]
+      ]
+    ],
+    [
+      "Beco da Casa",
+      "#2F6F8F",
+      [
+        [
+          15.5,
+          16.6
+        ],
+        [
+          38,
+          16.6
+        ]
+      ]
+    ],
+    [
+      "Laço do mercado",
+      "#7A5BA6",
+      [
+        [
+          38,
+          8.2
+        ],
+        [
+          38,
+          20.5
+        ],
+        [
+          45,
+          21.5
+        ],
+        [
+          52.5,
+          21.5
+        ],
+        [
+          52.5,
+          8.2
+        ]
+      ]
+    ],
+    [
+      "Atalho → Pracinha",
+      "#3E8E5A",
+      [
+        [
+          31.7,
+          16.6
+        ],
+        [
+          31.7,
+          24.8
+        ],
+        [
+          31.0,
+          24.8
+        ],
+        [
+          31.0,
+          32.0
+        ],
+        [
+          31.0,
+          37.0
+        ]
+      ]
+    ],
+    [
+      "Rua da Pracinha",
+      "#2F6F8F",
+      [
+        [
+          1,
+          32
+        ],
+        [
+          59,
+          32
+        ]
+      ]
+    ],
+    [
+      "Beco Estreito",
+      "#3E8E5A",
+      [
+        [
+          45.3,
+          21.5
+        ],
+        [
+          45.3,
+          44.0
+        ],
+        [
+          45.3,
+          49.2
+        ]
+      ]
+    ],
+    [
+      "Rua de Cima",
+      "#2F6F8F",
+      [
+        [
+          1,
+          49.2
+        ],
+        [
+          59,
+          49.2
+        ]
+      ]
+    ]
+  ],
+  "events": [
+    [
+      "E1",
+      "Soleira da casa",
+      [
+        26.6,
+        17.0
+      ],
+      "family conversations on the doorstep bench; start/end of day"
+    ],
+    [
+      "E2",
+      "Balcão do mercado",
+      [
+        42.4,
+        14.0
+      ],
+      "shop owner NPC: buy, gossip, errand"
+    ],
+    [
+      "E3",
+      "Baia da oficina",
+      [
+        4.8,
+        13.6
+      ],
+      "mechanic NPC: repair quest, partially enterable"
+    ],
+    [
+      "E4",
+      "Pracinha",
+      [
+        30.6,
+        37.6
+      ],
+      "group gatherings, scripted community events"
+    ],
+    [
+      "E5",
+      "Patamar da escadaria",
+      [
+        15.5,
+        17.4
+      ],
+      "chance encounters; overlook of the street and the home"
+    ],
+    [
+      "E6",
+      "Calçada sob o muro",
+      [
+        33.0,
+        13.4
+      ],
+      "street vendor / waiting spot under the home's wall"
+    ],
+    [
+      "E7",
+      "Laje do Mercado",
+      [
+        46.0,
+        18.0
+      ],
+      "rooftop talk at sunset facing the home"
+    ],
+    [
+      "E8",
+      "Beco Estreito",
+      [
+        45.3,
+        37.0
+      ],
+      "shortcut, hiding / chase beat"
+    ]
+  ],
+  "counts": {
+    "residential_buildings": 24,
+    "existing_reused": 4,
+    "new_residential": 20,
+    "by_tier": {
+      "A": 3,
+      "B": 11,
+      "C": 16
+    },
+    "enterable": [
+      "H1",
+      "M1",
+      "W1",
+      "K1"
+    ]
+  }
+}

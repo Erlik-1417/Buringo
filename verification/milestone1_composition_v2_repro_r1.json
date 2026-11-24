@@ -1,0 +1,54 @@
+{
+ "milestone": "Stage A expansion milestone 1: favela_res package reproduces Composition V2",
+ "date": "2026-11-19",
+ "approved": {
+  "file": "favela_neighborhood_composition_test_v2.blend",
+  "md5": "dbbc540cbca4bdfcd4ea0281bcef0492",
+  "script": "src/build_composition_test_v2.py",
+  "script_md5": "1e56afbc29746fe8682f385d0e8081b2"
+ },
+ "reproduction": {
+  "file": "favela_neighborhood_composition_v2_repro_r1.blend",
+  "script": "src/build_composition_v2_repro_r1.py"
+ },
+ "signature_comparison": "IDENTICAL: 208/208 objects (mesh vertices/topology/UV/material indices, curves, text, cameras, lights, transforms, parents, collections), 96/96 materials incl. node trees, worlds, render settings (tools/compare_blend_signatures.py on verification/sig_*.json)",
+ "render_pixel_comparison": {
+  "comp_v2_01_aerial_overview.png": {
+   "max_abs_diff_0_255": 1,
+   "mean_abs_diff": 0.0015
+  },
+  "comp_v2_02_street_home_and_new.png": {
+   "max_abs_diff_0_255": 1,
+   "mean_abs_diff": 0.0019
+  },
+  "comp_v2_03_street_attached_S_cluster.png": {
+   "max_abs_diff_0_255": 1,
+   "mean_abs_diff": 0.0007
+  },
+  "comp_v2_04_rooftop_density.png": {
+   "max_abs_diff_0_255": 1,
+   "mean_abs_diff": 0.0014
+  },
+  "comp_v2_05_from_player_front_door.png": {
+   "max_abs_diff_0_255": 1,
+   "mean_abs_diff": 0.0004
+  },
+  "comp_v2_06_protected_vs_new.png": {
+   "max_abs_diff_0_255": 0,
+   "mean_abs_diff": 0.0
+  },
+  "comp_v2_07_street_west_strip.png": {
+   "max_abs_diff_0_255": 1,
+   "mean_abs_diff": 0.0012
+  },
+  "comp_v2_08_street_beco_do_mercado.png": {
+   "max_abs_diff_0_255": 1,
+   "mean_abs_diff": 0.0045
+  },
+  "comp_v2_09_aerial_east_and_market.png": {
+   "max_abs_diff_0_255": 1,
+   "mean_abs_diff": 0.0015
+  }
+ },
+ "family_test": "verification/favela_res_family_test.json: 253/253 cases as expected"
+}

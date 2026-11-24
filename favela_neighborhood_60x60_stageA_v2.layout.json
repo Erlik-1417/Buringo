@@ -1,0 +1,725 @@
+{
+ "version": "stageA_v2",
+ "seed": 20261119,
+ "size_m": [
+  60,
+  60
+ ],
+ "base": "C:\\Users\\erlik\\Desktop\\favela\\favela_stage1_v10_home.blend",
+ "buildings": {
+  "R04": {
+   "name": "Casa com oficina fechada (3 volumes)",
+   "rect": [
+    1.5,
+    11.9,
+    13.2,
+    19.9
+   ],
+   "volumes": 3,
+   "storeys": 3,
+   "tier": "B",
+   "roof": "flat+mono_S",
+   "roofs": [
+    "mono_S",
+    "flat",
+    "flat"
+   ],
+   "colour": "ochre",
+   "features": [
+    "shop",
+    "balcony",
+    "tank",
+    "multi_volume"
+   ],
+   "base_z": 0.32,
+   "height_m": 10.3,
+   "rot": 0.0,
+   "facing": "S",
+   "door_access": [
+    3.18,
+    11.15
+   ],
+   "door_access_z": 0.053,
+   "setback": false,
+   "overhang": false
+  },
+  "R05": {
+   "name": "Residencia 05 (laje inacabada)",
+   "rect": [
+    1.6,
+    21.9,
+    8.0,
+    28.2
+   ],
+   "volumes": 2,
+   "storeys": 3,
+   "tier": "C",
+   "roof": "flat+frame",
+   "roofs": [
+    "flat",
+    "frame"
+   ],
+   "colour": "coral",
+   "features": [
+    "setback",
+    "multi_volume"
+   ],
+   "base_z": 2.39,
+   "height_m": 9.3,
+   "rot": 0.0,
+   "facing": "S",
+   "door_access": [
+    4.47,
+    21.36
+   ],
+   "door_access_z": 2.39,
+   "setback": true,
+   "overhang": false
+  },
+  "R06": {
+   "name": "Residencia 06 (andar em balanco)",
+   "rect": [
+    8.0,
+    22.0,
+    13.6,
+    27.4
+   ],
+   "volumes": 2,
+   "storeys": 2,
+   "tier": "B",
+   "roof": "flat+mono_E",
+   "roofs": [
+    "flat",
+    "mono_E"
+   ],
+   "colour": "blue",
+   "features": [
+    "overhang",
+    "multi_volume"
+   ],
+   "base_z": 2.39,
+   "height_m": 7.0,
+   "rot": 0.0,
+   "facing": "S",
+   "door_access": [
+    11.38,
+    21.36
+   ],
+   "door_access_z": 2.39,
+   "setback": false,
+   "overhang": true
+  },
+  "R07": {
+   "name": "Residencia 07 (andares recuados)",
+   "rect": [
+    17.6,
+    18.3,
+    22.0,
+    24.3
+   ],
+   "volumes": 2,
+   "storeys": 3,
+   "tier": "B",
+   "roof": "flat",
+   "roofs": [
+    "flat",
+    "flat"
+   ],
+   "colour": "sage",
+   "features": [
+    "balcony",
+    "tank",
+    "overhang",
+    "multi_volume"
+   ],
+   "base_z": 2.39,
+   "height_m": 10.3,
+   "rot": 0.0,
+   "facing": "W",
+   "door_access": [
+    16.6,
+    20.83
+   ],
+   "door_access_z": 2.39,
+   "setback": false,
+   "overhang": true
+  },
+  "R08": {
+   "name": "Residencia 08 (telhado de duas aguas)",
+   "rect": [
+    17.6,
+    24.3,
+    22.0,
+    30.3
+   ],
+   "volumes": 1,
+   "storeys": 2,
+   "tier": "B",
+   "roof": "gable_x",
+   "roofs": [
+    "gable_x"
+   ],
+   "colour": "pink",
+   "features": [],
+   "base_z": 2.39,
+   "height_m": 7.1,
+   "rot": 0.0,
+   "facing": "W",
+   "door_access": [
+    16.6,
+    25.51
+   ],
+   "door_access_z": 2.39,
+   "setback": false,
+   "overhang": false
+  },
+  "R09": {
+   "name": "Residencia 09 (em L)",
+   "rect": [
+    39.8,
+    22.5,
+    44.1,
+    29.8
+   ],
+   "volumes": 2,
+   "storeys": 3,
+   "tier": "B",
+   "roof": "flat+mono_N",
+   "roofs": [
+    "mono_N",
+    "flat"
+   ],
+   "colour": "mustard",
+   "features": [
+    "balcony",
+    "tank",
+    "multi_volume"
+   ],
+   "base_z": 3.6,
+   "height_m": 9.8,
+   "rot": 0.0,
+   "facing": "S",
+   "door_access": [
+    43.17,
+    21.5
+   ],
+   "door_access_z": 3.6,
+   "setback": false,
+   "overhang": false
+  },
+  "R10": {
+   "name": "Residencia 10 (com saliencia e anexo)",
+   "rect": [
+    45.95,
+    22.7,
+    53.0,
+    29.6
+   ],
+   "volumes": 4,
+   "storeys": 3,
+   "tier": "C",
+   "roof": "flat+frame+mono_E",
+   "roofs": [
+    "flat",
+    "flat",
+    "mono_E",
+    "frame"
+   ],
+   "colour": "white",
+   "features": [
+    "setback",
+    "multi_volume"
+   ],
+   "base_z": 3.6,
+   "height_m": 9.3,
+   "rot": 0.0,
+   "facing": "S",
+   "door_access": [
+    48.66,
+    21.78
+   ],
+   "door_access_z": 3.6,
+   "setback": true,
+   "overhang": false
+  },
+  "R11": {
+   "name": "Residencia 11 (loja fechada, 2 volumes)",
+   "rect": [
+    51.8,
+    12.0,
+    60.0,
+    19.7
+   ],
+   "volumes": 3,
+   "storeys": 3,
+   "tier": "B",
+   "roof": "flat+frame",
+   "roofs": [
+    "flat",
+    "flat",
+    "frame"
+   ],
+   "colour": "turq",
+   "features": [
+    "shop",
+    "balcony",
+    "tank",
+    "setback",
+    "multi_volume"
+   ],
+   "base_z": 1.2,
+   "height_m": 10.3,
+   "rot": 0.0,
+   "facing": "S",
+   "door_access": [
+    52.93,
+    11.15
+   ],
+   "door_access_z": 0.882,
+   "setback": true,
+   "overhang": false
+  },
+  "R14": {
+   "name": "Residencia 14 (fachada enviesada)",
+   "rect": [
+    17.7,
+    34.21,
+    24.4,
+    43.8
+   ],
+   "volumes": 2,
+   "storeys": 3,
+   "tier": "B",
+   "roof": "flat+mono_S",
+   "roofs": [
+    "mono_S",
+    "flat"
+   ],
+   "colour": "coral",
+   "features": [
+    "balcony",
+    "multi_volume"
+   ],
+   "base_z": 4.716,
+   "height_m": 9.8,
+   "rot": 0.0,
+   "facing": "S",
+   "door_access": [
+    21.81,
+    34.19
+   ],
+   "door_access_z": 4.677,
+   "setback": false,
+   "overhang": false
+  },
+  "R15": {
+   "name": "Residencia 15 (escalonada)",
+   "rect": [
+    38.2,
+    33.9,
+    43.9,
+    43.6
+   ],
+   "volumes": 2,
+   "storeys": 3,
+   "tier": "B",
+   "roof": "flat+gable_y",
+   "roofs": [
+    "gable_y",
+    "flat"
+   ],
+   "colour": "blue",
+   "features": [
+    "balcony",
+    "room",
+    "multi_volume"
+   ],
+   "base_z": 5.008,
+   "height_m": 11.25,
+   "rot": 0.0,
+   "facing": "W",
+   "door_access": [
+    37.4,
+    36.3
+   ],
+   "door_access_z": 4.911,
+   "setback": false,
+   "overhang": false
+  },
+  "R16": {
+   "name": "Residencia 16 (laje inacabada)",
+   "rect": [
+    46.8,
+    34.67,
+    52.9,
+    42.0
+   ],
+   "volumes": 2,
+   "storeys": 3,
+   "tier": "C",
+   "roof": "flat+frame",
+   "roofs": [
+    "flat",
+    "frame"
+   ],
+   "colour": "grey",
+   "features": [
+    "setback",
+    "multi_volume"
+   ],
+   "base_z": 5.143,
+   "height_m": 9.3,
+   "rot": 0.0,
+   "facing": "S",
+   "door_access": [
+    50.25,
+    34.54
+   ],
+   "door_access_z": 5.104,
+   "setback": true,
+   "overhang": false
+  },
+  "R17": {
+   "name": "Residencia 17 (2 volumes escalonados)",
+   "rect": [
+    47.8,
+    45.82,
+    56.0,
+    57.0
+   ],
+   "volumes": 2,
+   "storeys": 3,
+   "tier": "C",
+   "roof": "flat",
+   "roofs": [
+    "flat",
+    "flat"
+   ],
+   "colour": "ochre",
+   "features": [
+    "tank",
+    "room",
+    "multi_volume"
+   ],
+   "base_z": 7.59,
+   "height_m": 11.25,
+   "rot": 0.0,
+   "facing": "S",
+   "door_access": [
+    50.87,
+    45.25
+   ],
+   "door_access_z": 7.513,
+   "setback": false,
+   "overhang": false
+  },
+  "R18": {
+   "name": "Residencia 18 (laje inacabada)",
+   "rect": [
+    2.0,
+    46.195,
+    12.4,
+    56.0
+   ],
+   "volumes": 3,
+   "storeys": 3,
+   "tier": "C",
+   "roof": "flat+frame+mono_E",
+   "roofs": [
+    "flat",
+    "frame",
+    "mono_E"
+   ],
+   "colour": "white",
+   "features": [
+    "setback",
+    "multi_volume"
+   ],
+   "base_z": 6.936,
+   "height_m": 9.3,
+   "rot": 0.0,
+   "facing": "S",
+   "door_access": [
+    4.18,
+    45.95
+   ],
+   "door_access_z": 6.813,
+   "setback": true,
+   "overhang": false
+  },
+  "R19": {
+   "name": "Residencia 19 (4 pavimentos)",
+   "rect": [
+    19.0,
+    48.217,
+    28.5,
+    56.8
+   ],
+   "volumes": 3,
+   "storeys": 4,
+   "tier": "C",
+   "roof": "flat+frame",
+   "roofs": [
+    "flat",
+    "frame",
+    "flat"
+   ],
+   "colour": "mustard",
+   "features": [
+    "balcony",
+    "tank",
+    "setback",
+    "multi_volume"
+   ],
+   "base_z": 7.178,
+   "height_m": 12.1,
+   "rot": 0.0,
+   "facing": "S",
+   "door_access": [
+    21.39,
+    47.89
+   ],
+   "door_access_z": 7.071,
+   "setback": true,
+   "overhang": false
+  },
+  "R20": {
+   "name": "Residencia 20 (3 volumes)",
+   "rect": [
+    28.5,
+    47.52,
+    43.6,
+    56.0
+   ],
+   "volumes": 3,
+   "storeys": 3,
+   "tier": "C",
+   "roof": "flat+mono_N+mono_S",
+   "roofs": [
+    "mono_S",
+    "flat",
+    "mono_N"
+   ],
+   "colour": "pink",
+   "features": [
+    "balcony",
+    "tank",
+    "multi_volume"
+   ],
+   "base_z": 7.404,
+   "height_m": 9.8,
+   "rot": 0.0,
+   "facing": "S",
+   "door_access": [
+    32.08,
+    47.64
+   ],
+   "door_access_z": 7.231,
+   "setback": false,
+   "overhang": false
+  }
+ },
+ "stairs": {
+  "ST01": {
+   "name": "Escadaria - lance 1",
+   "rect": [
+    14.0,
+    12.4,
+    17.0,
+    15.8
+   ],
+   "z_lo": 0.408,
+   "z_hi": 2.39,
+   "risers": 12,
+   "riser_m": 0.1651,
+   "tread_m": 0.2833,
+   "width_m": 3.0
+  },
+  "ST02": {
+   "name": "Escadaria - lance 2",
+   "rect": [
+    14.0,
+    27.0,
+    17.0,
+    31.0
+   ],
+   "z_lo": 2.39,
+   "z_hi": 4.582,
+   "risers": 13,
+   "riser_m": 0.1687,
+   "tread_m": 0.3077,
+   "width_m": 3.0
+  },
+  "ST03": {
+   "name": "Escadaria - lance 3 (deslocado)",
+   "rect": [
+    13.2,
+    40.2,
+    16.2,
+    44.5
+   ],
+   "z_lo": 4.571,
+   "z_hi": 6.971,
+   "risers": 14,
+   "riser_m": 0.1714,
+   "tread_m": 0.3071,
+   "width_m": 3.0
+  },
+  "ST04": {
+   "name": "Beco do Mercado - inferior",
+   "rect": [
+    37.0,
+    12.4,
+    39.0,
+    15.2
+   ],
+   "z_lo": 0.783,
+   "z_hi": 2.39,
+   "risers": 9,
+   "riser_m": 0.1785,
+   "tread_m": 0.3111,
+   "width_m": 2.0
+  },
+  "ST05": {
+   "name": "Beco do Mercado - superior",
+   "rect": [
+    37.0,
+    17.6,
+    39.0,
+    20.0
+   ],
+   "z_lo": 2.39,
+   "z_hi": 3.6,
+   "risers": 7,
+   "riser_m": 0.1729,
+   "tread_m": 0.3429,
+   "width_m": 2.0
+  },
+  "ST06": {
+   "name": "Escada Leste",
+   "rect": [
+    49.6,
+    12.4,
+    51.2,
+    16.6
+   ],
+   "z_lo": 1.04,
+   "z_hi": 3.6,
+   "risers": 15,
+   "riser_m": 0.1707,
+   "tread_m": 0.28,
+   "width_m": 1.6
+  },
+  "ST07": {
+   "name": "Escada do Largo",
+   "rect": [
+    30.4,
+    29.4,
+    31.9,
+    33.6
+   ],
+   "z_lo": 2.39,
+   "z_hi": 4.817,
+   "risers": 14,
+   "riser_m": 0.1734,
+   "tread_m": 0.3,
+   "width_m": 1.5
+  },
+  "ST08": {
+   "name": "Beco Estreito - inferior",
+   "rect": [
+    44.4,
+    28.0,
+    46.2,
+    31.0
+   ],
+   "z_lo": 3.6,
+   "z_hi": 5.029,
+   "risers": 8,
+   "riser_m": 0.1787,
+   "tread_m": 0.375,
+   "width_m": 1.8
+  },
+  "ST09": {
+   "name": "Beco Estreito - superior",
+   "rect": [
+    44.4,
+    40.2,
+    46.2,
+    44.5
+   ],
+   "z_lo": 5.029,
+   "z_hi": 7.429,
+   "risers": 14,
+   "riser_m": 0.1714,
+   "tread_m": 0.3071,
+   "width_m": 1.8
+  },
+  "ST10": {
+   "name": "Escada do Alto Leste",
+   "rect": [
+    54.0,
+    40.2,
+    55.6,
+    44.5
+   ],
+   "z_lo": 5.172,
+   "z_hi": 7.572,
+   "risers": 14,
+   "riser_m": 0.1714,
+   "tread_m": 0.3071,
+   "width_m": 1.6
+  },
+  "ST11": {
+   "name": "Escada sul C3 (morro abaixo)",
+   "rect": [
+    25.0,
+    0.6,
+    28.0,
+    4.5
+   ],
+   "z_lo": -1.8,
+   "z_hi": 0.442,
+   "risers": 13,
+   "riser_m": 0.1724,
+   "tread_m": 0.3,
+   "width_m": 3.0
+  },
+  "ST12": {
+   "name": "Escada sul C4 (morro abaixo)",
+   "rect": [
+    47.0,
+    0.2,
+    50.0,
+    4.5
+   ],
+   "z_lo": -1.8,
+   "z_hi": 0.808,
+   "risers": 15,
+   "riser_m": 0.1739,
+   "tread_m": 0.2867,
+   "width_m": 3.0
+  }
+ },
+ "market": {
+  "rect": [
+   39.5,
+   12.4,
+   49.0,
+   20.0
+  ],
+  "floor_z": 0.9,
+  "roof_z": 3.6,
+  "opening_x": [
+   40.3,
+   45.5
+  ],
+  "interior_clear_m": 2.5,
+  "interior": [
+   39.8,
+   12.700000000000001,
+   48.7,
+   19.7
+  ]
+ }
+}

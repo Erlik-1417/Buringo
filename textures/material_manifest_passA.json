@@ -1,0 +1,236 @@
+{
+  "pass": "A",
+  "seed": 20261115,
+  "palette_srgb": {
+    "turquoise_faded": "#7DB3AA",
+    "offwhite_aged": "#E6DFCF",
+    "frame_offwhite": "#E2DACA",
+    "steel_blue": "#5D7F96",
+    "plastic_offwhite": "#D9D5CA",
+    "white": "#FFFFFF"
+  },
+  "materials": {
+    "M_Brick_Ceramic": {
+      "shader": "Universal Render Pipeline/Lit",
+      "surface": "Opaque",
+      "base_map": "T_BrickCeramic_BaseColor.png (sRGB)",
+      "base_color_hex": "#FFFFFF",
+      "normal_map": "T_BrickCeramic_Normal.png (Normal map, OpenGL)",
+      "metallic_map": "T_BrickCeramic_Mask.png (linear; R metallic, A smoothness; Source = Metallic Alpha)",
+      "occlusion_map": "T_BrickCeramic_Mask.png (linear; G read as occlusion)",
+      "tiling": [
+        0.8197,
+        0.813
+      ],
+      "uv": "UVMap, 1 UV unit = 1 m (box projected)"
+    },
+    "M_Paint_Turquoise": {
+      "shader": "Universal Render Pipeline/Lit",
+      "surface": "Opaque",
+      "base_map": "T_PlasterPaint_BaseColor.png (sRGB)",
+      "base_color_hex": "#7DB3AA",
+      "normal_map": "T_PlasterPaint_Normal.png (Normal map, OpenGL)",
+      "metallic_map": "T_PlasterPaint_Mask.png (linear; R metallic, A smoothness; Source = Metallic Alpha)",
+      "occlusion_map": "T_PlasterPaint_Mask.png (linear; G read as occlusion)",
+      "tiling": [
+        0.5,
+        0.5
+      ],
+      "uv": "UVMap, 1 UV unit = 1 m (box projected)"
+    },
+    "M_Paint_OffWhite": {
+      "shader": "Universal Render Pipeline/Lit",
+      "surface": "Opaque",
+      "base_map": "T_PlasterPaint_BaseColor.png (sRGB)",
+      "base_color_hex": "#E6DFCF",
+      "normal_map": "T_PlasterPaint_Normal.png (Normal map, OpenGL)",
+      "metallic_map": "T_PlasterPaint_Mask.png (linear; R metallic, A smoothness; Source = Metallic Alpha)",
+      "occlusion_map": "T_PlasterPaint_Mask.png (linear; G read as occlusion)",
+      "tiling": [
+        0.5,
+        0.5
+      ],
+      "uv": "UVMap, 1 UV unit = 1 m (box projected)"
+    },
+    "M_Concrete_Cast": {
+      "shader": "Universal Render Pipeline/Lit",
+      "surface": "Opaque",
+      "base_map": "T_ConcreteCast_BaseColor.png (sRGB)",
+      "base_color_hex": "#FFFFFF",
+      "normal_map": "T_ConcreteCast_Normal.png (Normal map, OpenGL)",
+      "metallic_map": "T_ConcreteCast_Mask.png (linear; R metallic, A smoothness; Source = Metallic Alpha)",
+      "occlusion_map": "T_ConcreteCast_Mask.png (linear; G read as occlusion)",
+      "tiling": [
+        0.5,
+        0.5
+      ],
+      "uv": "UVMap, 1 UV unit = 1 m (box projected)"
+    },
+    "M_Concrete_Ground": {
+      "shader": "Universal Render Pipeline/Lit",
+      "surface": "Opaque",
+      "base_map": "T_ConcreteGround_BaseColor.png (sRGB)",
+      "base_color_hex": "#FFFFFF",
+      "normal_map": "T_ConcreteGround_Normal.png (Normal map, OpenGL)",
+      "metallic_map": "T_ConcreteGround_Mask.png (linear; R metallic, A smoothness; Source = Metallic Alpha)",
+      "occlusion_map": "T_ConcreteGround_Mask.png (linear; G read as occlusion)",
+      "tiling": [
+        0.3333,
+        0.3333
+      ],
+      "uv": "UVMap, 1 UV unit = 1 m (box projected)"
+    },
+    "M_Dirt_Ground": {
+      "shader": "Universal Render Pipeline/Lit",
+      "surface": "Opaque",
+      "base_map": "T_DirtGround_BaseColor.png (sRGB)",
+      "base_color_hex": "#FFFFFF",
+      "normal_map": "T_DirtGround_Normal.png (Normal map, OpenGL)",
+      "metallic_map": "T_DirtGround_Mask.png (linear; R metallic, A smoothness; Source = Metallic Alpha)",
+      "occlusion_map": "T_DirtGround_Mask.png (linear; G read as occlusion)",
+      "tiling": [
+        0.5,
+        0.5
+      ],
+      "uv": "UVMap, 1 UV unit = 1 m (box projected)"
+    },
+    "M_Metal_Painted_Blue": {
+      "shader": "Universal Render Pipeline/Lit",
+      "surface": "Opaque",
+      "base_map": "T_MetalPainted_BaseColor.png (sRGB)",
+      "base_color_hex": "#5D7F96",
+      "normal_map": "T_MetalPainted_Normal.png (Normal map, OpenGL)",
+      "metallic_map": "T_MetalPainted_Mask.png (linear; R metallic, A smoothness; Source = Metallic Alpha)",
+      "occlusion_map": "T_MetalPainted_Mask.png (linear; G read as occlusion)",
+      "tiling": [
+        1.0,
+        1.0
+      ],
+      "uv": "UVMap, 1 UV unit = 1 m (box projected)"
+    },
+    "M_Metal_Painted_Frame": {
+      "shader": "Universal Render Pipeline/Lit",
+      "surface": "Opaque",
+      "base_map": "T_MetalPainted_BaseColor.png (sRGB)",
+      "base_color_hex": "#E2DACA",
+      "normal_map": "T_MetalPainted_Normal.png (Normal map, OpenGL)",
+      "metallic_map": "T_MetalPainted_Mask.png (linear; R metallic, A smoothness; Source = Metallic Alpha)",
+      "occlusion_map": "T_MetalPainted_Mask.png (linear; G read as occlusion)",
+      "tiling": [
+        1.0,
+        1.0
+      ],
+      "uv": "UVMap, 1 UV unit = 1 m (box projected)"
+    },
+    "M_Metal_Rust": {
+      "shader": "Universal Render Pipeline/Lit",
+      "surface": "Opaque",
+      "base_map": "T_MetalRust_BaseColor.png (sRGB)",
+      "base_color_hex": "#FFFFFF",
+      "normal_map": "T_MetalRust_Normal.png (Normal map, OpenGL)",
+      "metallic_map": "T_MetalRust_Mask.png (linear; R metallic, A smoothness; Source = Metallic Alpha)",
+      "occlusion_map": "T_MetalRust_Mask.png (linear; G read as occlusion)",
+      "tiling": [
+        2.0,
+        2.0
+      ],
+      "uv": "UVMap, 1 UV unit = 1 m (box projected)"
+    },
+    "M_Metal_Galvanized": {
+      "shader": "Universal Render Pipeline/Lit",
+      "surface": "Opaque",
+      "base_map": "T_MetalGalvanized_BaseColor.png (sRGB)",
+      "base_color_hex": "#FFFFFF",
+      "normal_map": "T_MetalGalvanized_Normal.png (Normal map, OpenGL)",
+      "metallic_map": "T_MetalGalvanized_Mask.png (linear; R metallic, A smoothness; Source = Metallic Alpha)",
+      "occlusion_map": "T_MetalGalvanized_Mask.png (linear; G read as occlusion)",
+      "tiling": [
+        1.0,
+        1.0
+      ],
+      "uv": "UVMap, 1 UV unit = 1 m (box projected)"
+    },
+    "M_Wood_Weathered": {
+      "shader": "Universal Render Pipeline/Lit",
+      "surface": "Opaque",
+      "base_map": "T_WoodWeathered_BaseColor.png (sRGB)",
+      "base_color_hex": "#FFFFFF",
+      "normal_map": "T_WoodWeathered_Normal.png (Normal map, OpenGL)",
+      "metallic_map": "T_WoodWeathered_Mask.png (linear; R metallic, A smoothness; Source = Metallic Alpha)",
+      "occlusion_map": "T_WoodWeathered_Mask.png (linear; G read as occlusion)",
+      "tiling": [
+        1.0,
+        1.0
+      ],
+      "uv": "UVMap, 1 UV unit = 1 m (box projected)"
+    },
+    "M_Plastic_OffWhite": {
+      "shader": "Universal Render Pipeline/Lit",
+      "surface": "Opaque",
+      "base_color_hex": "#D9D5CA",
+      "smoothness": 0.5,
+      "metallic": 0.0
+    },
+    "M_Glass_Window": {
+      "shader": "Universal Render Pipeline/Lit",
+      "surface": "Transparent (alpha 0.35)",
+      "base_color_hex": "#26302F",
+      "smoothness": 0.94,
+      "metallic": 0.0
+    },
+    "M_Interior_Atlas": {
+      "shader": "Universal Render Pipeline/Lit",
+      "surface": "Opaque + Alpha Clipping 0.5",
+      "base_map": "T_InteriorAtlas_BaseColor.png (sRGB, alpha = transparency)",
+      "smoothness": 0.1
+    },
+    "M_Decal_Atlas": {
+      "shader": "Universal Render Pipeline/Lit",
+      "surface": "Transparent, Alpha blend (or URP Decal Projector with Decal renderer feature)",
+      "base_map": "T_DecalAtlas_BaseColor.png (sRGB, alpha = transparency)",
+      "smoothness": 0.1
+    }
+  },
+  "light_rigs": {
+    "warm": {
+      "sun_temp": 4300.0,
+      "sun_energy": 3.6,
+      "sun_angle": 2.0,
+      "sun_rot": [
+        65.0,
+        0.0,
+        -55.0
+      ],
+      "sky": "#6F8FB8",
+      "equator": "#B8AEA8",
+      "ground": "#8A7E70",
+      "ambient": 0.85,
+      "camera_sky": 1.25,
+      "haze_density": 0.006,
+      "haze_color": "#E9D3B6"
+    },
+    "neutral": {
+      "sun_temp": 5800.0,
+      "sun_energy": 3.4,
+      "sun_angle": 2.0,
+      "sun_rot": [
+        38.0,
+        0.0,
+        -35.0
+      ],
+      "sky": "#8FA6C2",
+      "equator": "#C2C2BF",
+      "ground": "#7A746C",
+      "ambient": 0.9,
+      "camera_sky": 1.2,
+      "haze_density": 0.0,
+      "haze_color": "#DADADA"
+    }
+  },
+  "notes": [
+    "Ambient = Unity Environment Lighting 'Gradient' (sky/equator/ground).",
+    "Sun temperature in Kelvin; enable 'Lights Use Color Temperature' in URP project settings.",
+    "Haze is preview-only in Blender; recreate with URP fog.",
+    "Decal quads cast no shadows; interior cards cast no shadows; glass casts no shadows."
+  ]
+}

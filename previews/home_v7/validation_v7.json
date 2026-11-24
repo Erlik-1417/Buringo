@@ -1,0 +1,146 @@
+{
+ "file": "C:\\Users\\erlik\\Desktop\\favela\\favela_stage1_v7_home.blend",
+ "passed": true,
+ "checks": [
+  {
+   "name": "room_G_SALA_JANTAR_COZINHA",
+   "pass": true,
+   "detail": "main rectangle 6.36 x 3.50 m: x span matched=True (required True), y span matched=True (required True)"
+  },
+  {
+   "name": "room_G_PAIS",
+   "pass": true,
+   "detail": "main rectangle 2.26 x 2.94 m: x span matched=True (required True), y span matched=True (required True)"
+  },
+  {
+   "name": "room_G_BANHO",
+   "pass": true,
+   "detail": "main rectangle 1.40 x 2.00 m: x span matched=True (required True), y span matched=True (required True)"
+  },
+  {
+   "name": "room_F_HALL",
+   "pass": true,
+   "detail": "main rectangle 2.46 x 2.66 m: x span matched=True (required True), y span matched=False (required False)"
+  },
+  {
+   "name": "room_F_CORREDOR",
+   "pass": true,
+   "detail": "main rectangle 3.90 x 0.90 m: x span matched=False (required False), y span matched=True (required True)"
+  },
+  {
+   "name": "room_F_IRMAOS",
+   "pass": true,
+   "detail": "main rectangle 3.78 x 2.72 m: x span matched=True (required True), y span matched=True (required True)"
+  },
+  {
+   "name": "room_F_MULTIUSO",
+   "pass": true,
+   "detail": "main rectangle 2.50 x 2.70 m: x span matched=True (required True), y span matched=True (required True)"
+  },
+  {
+   "name": "room_F_JOGADOR",
+   "pass": true,
+   "detail": "main rectangle 2.72 x 2.70 m: x span matched=True (required True), y span matched=True (required True)"
+  },
+  {
+   "name": "pantry_opening",
+   "pass": true,
+   "detail": "opening 0.7 x 1.7 m (design 0.70 x 1.7)"
+  },
+  {
+   "name": "door_G_x3.74_7.9",
+   "pass": true,
+   "detail": "clear width 0.8 m (design 0.80), height 2.1 m (design 2.1)"
+  },
+  {
+   "name": "door_G_y8.32_4.3",
+   "pass": true,
+   "detail": "clear width 0.8 m (design 0.80), height 2.1 m (design 2.1)"
+  },
+  {
+   "name": "door_F_x5.26_4.8",
+   "pass": true,
+   "detail": "clear width 0.8 m (design 0.80), height 2.1 m (design 2.1)"
+  },
+  {
+   "name": "door_F_y7.62_2.95",
+   "pass": true,
+   "detail": "clear width 0.8 m (design 0.80), height 2.1 m (design 2.1)"
+  },
+  {
+   "name": "door_F_y7.62_5.6",
+   "pass": true,
+   "detail": "clear width 0.8 m (design 0.80), height 2.1 m (design 2.1)"
+  },
+  {
+   "name": "stair_tread_heights",
+   "pass": true,
+   "detail": "16 treads match their design heights (max error 0.0000 m)"
+  },
+  {
+   "name": "stair_risers",
+   "pass": true,
+   "detail": "17 risers, min 0.182 max 0.182 m (landing is two risers high steps incl.)"
+  },
+  {
+   "name": "stair_tread_depth",
+   "pass": true,
+   "detail": "2R+T = 0.615..0.615 (comfort 0.60-0.64)"
+  },
+  {
+   "name": "stair_arrives_on_first_floor",
+   "pass": true,
+   "detail": "first-floor slab top z 3.1"
+  },
+  {
+   "name": "stair_headroom",
+   "pass": true,
+   "detail": "minimum headroom 2.353 m over 16 treads (>= 2.00 required)"
+  },
+  {
+   "name": "stair_clear_width_upper",
+   "pass": true,
+   "detail": "upper flight clear width 0.9 m (design 0.9)"
+  },
+  {
+   "name": "stair_lower_flight_depth",
+   "pass": true,
+   "detail": "lower flight: back wall 0.908 m from the first-riser line (design 0.90)"
+  },
+  {
+   "name": "ground_ceiling",
+   "pass": true,
+   "detail": "ground-floor clear height 2.9 m"
+  },
+  {
+   "name": "first_ceiling",
+   "pass": true,
+   "detail": "first-floor clear height 2.8 m"
+  },
+  {
+   "name": "footprint_west_back",
+   "pass": true,
+   "detail": "outer west face x 1.2 (design 1.20), outer back face y 10.6 (design 10.60)"
+  },
+  {
+   "name": "back_passage_to_house3",
+   "pass": true,
+   "detail": "clear gap hero back wall -> house 3 (x 2.2..7.8, z 0.5..2.0): min 0.908 m (plan 1.0 m)"
+  },
+  {
+   "name": "eaves_of_house3_clear_of_hero",
+   "pass": true,
+   "detail": "eave distance at z 2.6: [0.95, 1.0, 1.0, 0.95]"
+  },
+  {
+   "name": "west_extension_free",
+   "pass": true,
+   "detail": "other objects overlapping the new west bay region: []"
+  },
+  {
+   "name": "no_intersection_with_other_objects",
+   "pass": true,
+   "detail": "objects whose surface crosses the new west/back volumes: []"
+  }
+ ]
+}

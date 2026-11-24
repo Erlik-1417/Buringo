@@ -1,0 +1,637 @@
+{
+ "version": "archetypes_v1",
+ "archetypes": {
+  "A": {
+   "code": "A",
+   "name": "Casa terrea (single-storey family home)",
+   "floors": 1,
+   "width_m": 6.2,
+   "depth_m": 8.0,
+   "ground_floor_gross_m2": 49.6,
+   "gross_floor_area_m2": 49.6,
+   "ffl_m": 0.3,
+   "clear_height_m": 2.8,
+   "eave_plate_m": 3.22,
+   "ridge_m": 4.72,
+   "roof": "ceramic tile gable, 18 deg, 0.50 m eaves / 0.30 m verges, over a 12 cm concrete ceiling slab",
+   "lot_m": [
+    6.2,
+    9.6
+   ],
+   "setback_m": 1.6,
+   "openings": [
+    {
+     "side": "front",
+     "key": "door",
+     "w": 0.9,
+     "h": 2.1,
+     "sill": 0.0,
+     "floor_z": 0.3
+    },
+    {
+     "side": "front",
+     "key": "win_l",
+     "w": 1.5,
+     "h": 1.1,
+     "sill": 1.0,
+     "floor_z": 0.3
+    },
+    {
+     "side": "front",
+     "key": "win_s",
+     "w": 1.0,
+     "h": 1.0,
+     "sill": 1.1,
+     "floor_z": 0.3
+    },
+    {
+     "side": "back",
+     "key": "door80",
+     "w": 0.8,
+     "h": 2.1,
+     "sill": 0.0,
+     "floor_z": 0.3
+    },
+    {
+     "side": "back",
+     "key": "win",
+     "w": 1.2,
+     "h": 1.1,
+     "sill": 1.0,
+     "floor_z": 0.3
+    },
+    {
+     "side": "back",
+     "key": "win_s",
+     "w": 1.0,
+     "h": 1.0,
+     "sill": 1.1,
+     "floor_z": 0.3
+    },
+    {
+     "side": "right",
+     "key": "win_s",
+     "w": 1.0,
+     "h": 1.0,
+     "sill": 1.1,
+     "floor_z": 0.3
+    },
+    {
+     "side": "right",
+     "key": "bath",
+     "w": 0.6,
+     "h": 0.6,
+     "sill": 1.5,
+     "floor_z": 0.3
+    },
+    {
+     "side": "right",
+     "key": "win_s",
+     "w": 1.0,
+     "h": 1.0,
+     "sill": 1.1,
+     "floor_z": 0.3
+    }
+   ],
+   "origin_x_m": 0.0,
+   "measured_bbox_m": {
+    "x": 6.86,
+    "y": 10.23,
+    "z": 4.72
+   }
+  },
+  "B": {
+   "code": "B",
+   "name": "Sobrado geminado (two-storey attached family house)",
+   "floors": 2,
+   "width_m": 5.6,
+   "depth_m": 9.0,
+   "ground_floor_gross_m2": 50.4,
+   "gross_floor_area_m2": 100.8,
+   "ffl_m": 0.2,
+   "clear_height_m": 2.8,
+   "roof_slab_m": 6.1,
+   "parapet_top_m": 7.24,
+   "laundry_shelter_top_m": 8.6,
+   "roof": "flat concrete laje used as roof terrace: 1.10 m parapet, open fibre-cement laundry shelter over the stair opening, 1000 l tank",
+   "upper_floor": "identical 5.60 x 9.00 m footprint, walls continuous with the ground floor; 1.0 m balcony",
+   "party_walls": "left and right (raw brick, ready for neighbours)",
+   "openings": [
+    {
+     "side": "front",
+     "key": "door",
+     "w": 0.9,
+     "h": 2.1,
+     "sill": 0.0,
+     "floor_z": 0.2
+    },
+    {
+     "side": "front",
+     "key": "win_l",
+     "w": 1.5,
+     "h": 1.1,
+     "sill": 1.0,
+     "floor_z": 0.2
+    },
+    {
+     "side": "back",
+     "key": "win",
+     "w": 1.2,
+     "h": 1.1,
+     "sill": 1.0,
+     "floor_z": 0.2
+    },
+    {
+     "side": "back",
+     "key": "door80",
+     "w": 0.8,
+     "h": 2.1,
+     "sill": 0.0,
+     "floor_z": 0.2
+    },
+    {
+     "side": "front",
+     "key": "door80",
+     "w": 0.8,
+     "h": 2.1,
+     "sill": 0.0,
+     "floor_z": 3.15
+    },
+    {
+     "side": "front",
+     "key": "win",
+     "w": 1.2,
+     "h": 1.1,
+     "sill": 1.0,
+     "floor_z": 3.15
+    },
+    {
+     "side": "back",
+     "key": "win_s",
+     "w": 1.0,
+     "h": 1.0,
+     "sill": 1.1,
+     "floor_z": 3.15
+    },
+    {
+     "side": "back",
+     "key": "bath",
+     "w": 0.6,
+     "h": 0.6,
+     "sill": 1.5,
+     "floor_z": 3.15
+    },
+    {
+     "side": "back",
+     "key": "win_s",
+     "w": 1.0,
+     "h": 1.0,
+     "sill": 1.1,
+     "floor_z": 3.15
+    }
+   ],
+   "origin_x_m": 10.2,
+   "measured_bbox_m": {
+    "x": 5.65,
+    "y": 10.15,
+    "z": 8.57
+   }
+  },
+  "C": {
+   "code": "C",
+   "name": "Casa ampliada (incrementally expanded self-built house)",
+   "floors": 2,
+   "width_m": 6.6,
+   "depth_m": 8.4,
+   "ground_floor_gross_m2": 55.4,
+   "upper_floor_gross_m2": 34.3,
+   "gross_floor_area_m2": 89.8,
+   "ffl_m": 0.25,
+   "clear_height_m": 2.8,
+   "upper_clear_height_m": 2.9,
+   "terrace_m": [
+    6.6,
+    3.2
+   ],
+   "roof_slab_m": 6.22,
+   "stair": "external concrete, 18 risers x 0.178 m, 0.27 m treads, 0.90 m wide, landing at terrace level",
+   "phases": "1: plastered turquoise single storey with laje; 2: concrete frame + raw brick rear upper floor (6.60 x 5.20 m), front 3.2 m of the old laje kept as terrace; 3 (future): starter bars on every column",
+   "upper_floor_alignment": "shares the left, right and back wall lines with phase 1 (no inward setback except the functional front terrace)",
+   "openings": [
+    {
+     "side": "front",
+     "key": "door",
+     "w": 0.9,
+     "h": 2.1,
+     "sill": 0.0,
+     "floor_z": 0.25
+    },
+    {
+     "side": "front",
+     "key": "win",
+     "w": 1.2,
+     "h": 1.1,
+     "sill": 1.0,
+     "floor_z": 0.25
+    },
+    {
+     "side": "front",
+     "key": "win_s",
+     "w": 1.0,
+     "h": 1.0,
+     "sill": 1.1,
+     "floor_z": 0.25
+    },
+    {
+     "side": "back",
+     "key": "win_s",
+     "w": 1.0,
+     "h": 1.0,
+     "sill": 1.1,
+     "floor_z": 0.25
+    },
+    {
+     "side": "back",
+     "key": "win_s",
+     "w": 1.0,
+     "h": 1.0,
+     "sill": 1.1,
+     "floor_z": 0.25
+    },
+    {
+     "side": "right",
+     "key": "win_s",
+     "w": 1.0,
+     "h": 1.0,
+     "sill": 1.1,
+     "floor_z": 0.25
+    },
+    {
+     "side": "right",
+     "key": "bath",
+     "w": 0.6,
+     "h": 0.6,
+     "sill": 1.5,
+     "floor_z": 0.25
+    },
+    {
+     "side": "x-panel",
+     "key": "door80",
+     "w": 0.8,
+     "h": 2.1,
+     "sill": 0.0,
+     "floor_z": 3.1999999999999997
+    },
+    {
+     "side": "x-panel",
+     "key": "win",
+     "w": 1.2,
+     "h": 1.1,
+     "sill": 1.0,
+     "floor_z": 3.1999999999999997
+    },
+    {
+     "side": "x-panel",
+     "key": "win_s",
+     "w": 1.0,
+     "h": 1.0,
+     "sill": 1.1,
+     "floor_z": 3.1999999999999997
+    },
+    {
+     "side": "x-panel",
+     "key": "bath",
+     "w": 0.6,
+     "h": 0.6,
+     "sill": 1.5,
+     "floor_z": 3.1999999999999997
+    },
+    {
+     "side": "y-panel",
+     "key": "win_s",
+     "w": 1.0,
+     "h": 1.0,
+     "sill": 1.1,
+     "floor_z": 3.1999999999999997
+    },
+    {
+     "side": "y-panel",
+     "key": "win_s",
+     "w": 1.0,
+     "h": 1.0,
+     "sill": 1.1,
+     "floor_z": 3.1999999999999997
+    }
+   ],
+   "origin_x_m": 19.799999999999997,
+   "measured_bbox_m": {
+    "x": 7.64,
+    "y": 9.15,
+    "z": 7.17
+   }
+  },
+  "D": {
+   "code": "D",
+   "name": "Conjunto geminado (compact attached cluster of three homes)",
+   "floors": "2 / 1 / 2",
+   "width_m": 16.0,
+   "depth_m": 9.0,
+   "units": [
+    {
+     "unit": "D1",
+     "width_m": 5.0,
+     "depth_m": 8.5,
+     "floors": 2,
+     "gross_m2": 85.0,
+     "roof": "flat laje, 0.90 m parapet, tank"
+    },
+    {
+     "unit": "D2",
+     "width_m": 5.8,
+     "depth_m": 8.0,
+     "floors": 1,
+     "gross_m2": 41.8,
+     "roof": "laje terrace with railings, tank, clothes line; 0.8 m covered porch"
+    },
+    {
+     "unit": "D3",
+     "width_m": 5.2,
+     "depth_m": 9.0,
+     "floors": 2,
+     "gross_m2": 96.7,
+     "roof": "fibre-cement mono-pitch (7 %) over a raw-brick upper floor cantilevered 0.60 m over the sidewalk"
+    }
+   ],
+   "gross_floor_area_m2": 223.5,
+   "ffl_m": 0.2,
+   "clear_height_m": 2.8,
+   "shared_walls": "D1|D2 and D2|D3 (single 15 cm party walls owned by the taller unit)",
+   "openings": [
+    {
+     "side": "front",
+     "key": "door",
+     "w": 0.9,
+     "h": 2.1,
+     "sill": 0.0,
+     "floor_z": 0.2
+    },
+    {
+     "side": "front",
+     "key": "win",
+     "w": 1.2,
+     "h": 1.1,
+     "sill": 1.0,
+     "floor_z": 0.2
+    },
+    {
+     "side": "back",
+     "key": "win_s",
+     "w": 1.0,
+     "h": 1.0,
+     "sill": 1.1,
+     "floor_z": 0.2
+    },
+    {
+     "side": "back",
+     "key": "door80",
+     "w": 0.8,
+     "h": 2.1,
+     "sill": 0.0,
+     "floor_z": 0.2
+    },
+    {
+     "side": "front",
+     "key": "win_s",
+     "w": 1.0,
+     "h": 1.0,
+     "sill": 1.1,
+     "floor_z": 3.15
+    },
+    {
+     "side": "front",
+     "key": "win",
+     "w": 1.2,
+     "h": 1.1,
+     "sill": 1.0,
+     "floor_z": 3.15
+    },
+    {
+     "side": "back",
+     "key": "win_s",
+     "w": 1.0,
+     "h": 1.0,
+     "sill": 1.1,
+     "floor_z": 3.15
+    },
+    {
+     "side": "back",
+     "key": "bath",
+     "w": 0.6,
+     "h": 0.6,
+     "sill": 1.5,
+     "floor_z": 3.15
+    },
+    {
+     "side": "front",
+     "key": "door",
+     "w": 0.9,
+     "h": 2.1,
+     "sill": 0.0,
+     "floor_z": 0.2
+    },
+    {
+     "side": "front",
+     "key": "win_l",
+     "w": 1.5,
+     "h": 1.1,
+     "sill": 1.0,
+     "floor_z": 0.2
+    },
+    {
+     "side": "front",
+     "key": "win_s",
+     "w": 1.0,
+     "h": 1.0,
+     "sill": 1.1,
+     "floor_z": 0.2
+    },
+    {
+     "side": "back",
+     "key": "win_s",
+     "w": 1.0,
+     "h": 1.0,
+     "sill": 1.1,
+     "floor_z": 0.2
+    },
+    {
+     "side": "back",
+     "key": "win_s",
+     "w": 1.0,
+     "h": 1.0,
+     "sill": 1.1,
+     "floor_z": 0.2
+    },
+    {
+     "side": "front",
+     "key": "door",
+     "w": 0.9,
+     "h": 2.1,
+     "sill": 0.0,
+     "floor_z": 0.2
+    },
+    {
+     "side": "front",
+     "key": "win",
+     "w": 1.2,
+     "h": 1.1,
+     "sill": 1.0,
+     "floor_z": 0.2
+    },
+    {
+     "side": "front",
+     "key": "win_s",
+     "w": 1.0,
+     "h": 1.0,
+     "sill": 1.1,
+     "floor_z": 0.2
+    },
+    {
+     "side": "back",
+     "key": "win_s",
+     "w": 1.0,
+     "h": 1.0,
+     "sill": 1.1,
+     "floor_z": 0.2
+    },
+    {
+     "side": "front",
+     "key": "win_l",
+     "w": 1.5,
+     "h": 1.1,
+     "sill": 1.0,
+     "floor_z": 3.15
+    },
+    {
+     "side": "front",
+     "key": "bath",
+     "w": 0.6,
+     "h": 0.6,
+     "sill": 1.5,
+     "floor_z": 3.15
+    },
+    {
+     "side": "back",
+     "key": "win_s",
+     "w": 1.0,
+     "h": 1.0,
+     "sill": 1.1,
+     "floor_z": 3.15
+    },
+    {
+     "side": "back",
+     "key": "win_s",
+     "w": 1.0,
+     "h": 1.0,
+     "sill": 1.1,
+     "floor_z": 3.15
+    }
+   ],
+   "origin_x_m": 31.4,
+   "measured_bbox_m": {
+    "x": 16.12,
+    "y": 10.3,
+    "z": 7.05
+   }
+  }
+ },
+ "checks": [
+  {
+   "name": "REF_Human_175_A height",
+   "ok": true,
+   "value": 1.75
+  },
+  {
+   "name": "REF_Human_175_B height",
+   "ok": true,
+   "value": 1.75
+  },
+  {
+   "name": "REF_Human_175_C height",
+   "ok": true,
+   "value": 1.75
+  },
+  {
+   "name": "REF_Human_175_D height",
+   "ok": true,
+   "value": 1.75
+  },
+  {
+   "name": "A/B no overlap",
+   "ok": true,
+   "value": 3.64
+  },
+  {
+   "name": "B/C no overlap",
+   "ok": true,
+   "value": 3.93
+  },
+  {
+   "name": "C/D no overlap",
+   "ok": true,
+   "value": 3.98
+  },
+  {
+   "name": "A doors >= 0.80 x 2.10",
+   "ok": true,
+   "value": 2
+  },
+  {
+   "name": "A clear storey height >= 2.70",
+   "ok": true,
+   "value": 2.8
+  },
+  {
+   "name": "B doors >= 0.80 x 2.10",
+   "ok": true,
+   "value": 3
+  },
+  {
+   "name": "B clear storey height >= 2.70",
+   "ok": true,
+   "value": 2.8
+  },
+  {
+   "name": "C doors >= 0.80 x 2.10",
+   "ok": true,
+   "value": 2
+  },
+  {
+   "name": "C clear storey height >= 2.70",
+   "ok": true,
+   "value": 2.8
+  },
+  {
+   "name": "D doors >= 0.80 x 2.10",
+   "ok": true,
+   "value": 4
+  },
+  {
+   "name": "D clear storey height >= 2.70",
+   "ok": true,
+   "value": 2.8
+  }
+ ],
+ "passed": true,
+ "cameras": [
+  "CAM_00_Overview",
+  "CAM_A_Street",
+  "CAM_A_Aerial",
+  "CAM_B_Street",
+  "CAM_B_Aerial",
+  "CAM_C_Street",
+  "CAM_C_Aerial",
+  "CAM_D_Street",
+  "CAM_D_Aerial",
+  "CAM_Elevation_Ortho"
+ ]
+}

@@ -1,0 +1,10492 @@
+{
+"info": {
+"scene": "Scene",
+"world": "WORLD_Composition_Daylight",
+"engine": "BLENDER_EEVEE",
+"res": [
+1600,
+900
+],
+"view": "AgX",
+"look": "AgX - Medium High Contrast",
+"samples": 48,
+"collections": {
+"00_Terrain": [
+"TERRAIN_Stage1_Concrete_Gray",
+"TERRAIN_Stage1_Dirt_Ground",
+"TERRAIN_Stage1_Pavement_Worn"
+],
+"02_Alleyways": [
+"ALLEY_Decals_001",
+"ALLEY_Decals_002"
+],
+"03_Residential_Buildings": [
+"BLD_Residential_001_Brick_Red",
+"BLD_Residential_001_Concrete_Gray",
+"BLD_Residential_001_Corrugated_Metal",
+"BLD_Residential_001_Decals",
+"BLD_Residential_001_Door_East",
+"BLD_Residential_001_Door_Front",
+"BLD_Residential_001_Fabric_Blue",
+"BLD_Residential_001_Fabric_Red",
+"BLD_Residential_001_Galvanized_Steel",
+"BLD_Residential_001_Gate_Balcony",
+"BLD_Residential_001_Glass_Dark",
+"BLD_Residential_001_Int_Floor",
+"BLD_Residential_001_Int_Liner",
+"BLD_Residential_001_Int_Stair",
+"BLD_Residential_001_Int_Walls",
+"BLD_Residential_001_Paint_Turquoise",
+"BLD_Residential_001_Plaster_Old_White",
+"BLD_Residential_001_Plastic_White",
+"BLD_Residential_001_Rust_Metal",
+"BLD_Residential_001_Sign_Board_Blue",
+"BLD_Residential_001_Window_Sash",
+"BLD_Residential_001_Wood_Weathered",
+"BLD_Residential_002_Brick_Red",
+"BLD_Residential_002_Concrete_Gray",
+"BLD_Residential_002_Corrugated_Metal",
+"BLD_Residential_002_Decals",
+"BLD_Residential_002_Galvanized_Steel",
+"BLD_Residential_002_Glass_Dark",
+"BLD_Residential_002_Interior_Cards",
+"BLD_Residential_002_Paint_Yellow_Dirty",
+"BLD_Residential_002_Plastic_Blue",
+"BLD_Residential_002_Plastic_White",
+"BLD_Residential_002_Rust_Metal",
+"BLD_Residential_002_Sign_Board_Red",
+"BLD_Residential_002_Window_Sash",
+"BLD_Residential_002_Wood_Weathered",
+"BLD_Residential_003_Brick_Red",
+"BLD_Residential_003_Concrete_Gray",
+"BLD_Residential_003_Corrugated_Metal",
+"BLD_Residential_003_Decals",
+"BLD_Residential_003_Galvanized_Steel",
+"BLD_Residential_003_Glass_Dark",
+"BLD_Residential_003_Interior_Cards",
+"BLD_Residential_003_Paint_Pink_Weathered",
+"BLD_Residential_003_Plaster_Old_White",
+"BLD_Residential_003_Plastic_White",
+"BLD_Residential_003_Rust_Metal",
+"BLD_Residential_003_Sign_Board_Blue",
+"BLD_Residential_003_Tire_Rubber",
+"BLD_Residential_003_Window_Sash",
+"BLD_Residential_003_Wood_Weathered",
+"BLD_Residential_004_Brick_Red",
+"BLD_Residential_004_Concrete_Gray",
+"BLD_Residential_004_Corrugated_Metal",
+"BLD_Residential_004_Decals",
+"BLD_Residential_004_Fabric_Blue",
+"BLD_Residential_004_Fabric_Yellow",
+"BLD_Residential_004_Galvanized_Steel",
+"BLD_Residential_004_Glass_Dark",
+"BLD_Residential_004_Interior_Cards",
+"BLD_Residential_004_Paint_Blue_Faded",
+"BLD_Residential_004_Plaster_Old_White",
+"BLD_Residential_004_Plastic_White",
+"BLD_Residential_004_Rust_Metal",
+"BLD_Residential_004_Steel_Door_Blue",
+"BLD_Residential_004_Window_Sash",
+"BLD_Residential_004_Wood_Weathered"
+],
+"16_Street_Props": [
+"PROP_Passage_Cable_Black",
+"PROP_Passage_Concrete_Gray",
+"PROP_Passage_Fabric_Blue",
+"PROP_Passage_Fabric_Red",
+"PROP_Passage_Galvanized_Steel",
+"PROP_Passage_Plastic_Blue",
+"PROP_Passage_Plastic_White",
+"PROP_Passage_Rust_Metal",
+"PROP_Passage_Wood_Weathered",
+"PROP_Street_Brick_Red",
+"PROP_Street_Chair_Plastic_Red",
+"PROP_Street_Concrete_Gray",
+"PROP_Street_Plastic_White",
+"PROP_Street_Rust_Metal",
+"PROP_Street_Tire_Rubber",
+"PROP_Street_Wood_Weathered"
+],
+"17_Electrical_Network": [
+"PROP_Electrical_Cable_Black"
+],
+"19_Signage_PTBR": [
+"SIGN_PTBR_Armarinho",
+"SIGN_PTBR_Entrada",
+"SIGN_PTBR_Fechado",
+"SIGN_PTBR_Vende_se_gelo"
+],
+"22_Lighting": [
+"CAM_Block_Overview",
+"CAM_Block_Overview_NE",
+"CAM_Elevated_3Q",
+"CAM_Eye_Alley_East",
+"CAM_Eye_Alley_Long",
+"CAM_Eye_Alley_West",
+"CAM_Eye_Back_Passage",
+"CAM_Eye_House2",
+"CAM_Eye_House4",
+"CAM_Eye_Side_Passage",
+"CAM_Hero_Detail",
+"CAM_Home_Cut_First",
+"CAM_Home_Cut_Ground",
+"CAM_Home_Entrance",
+"CAM_Home_Section",
+"CAM_Street_Facade",
+"CAM_Top_Ortho",
+"FX_Haze_PreviewOnly",
+"FX_HomeBulb_Bath",
+"FX_HomeBulb_Corridor",
+"FX_HomeBulb_Dining",
+"FX_HomeBulb_Hall",
+"FX_HomeBulb_Kitchen",
+"FX_HomeBulb_Living",
+"FX_HomeBulb_Multiuse",
+"FX_HomeBulb_Pantry",
+"FX_HomeBulb_Protagonist",
+"FX_HomeBulb_Siblings",
+"FX_HomeBulb_Stair",
+"SUN_Neutral",
+"SUN_Warm"
+],
+"CAMERAS_LIGHTS_Composition": [
+"CAM_01_Aerial_Overview",
+"CAM_02_Street_Home_And_New",
+"CAM_03_Street_Attached_Clusters",
+"CAM_04_Rooftop_Level",
+"CAM_05_From_Player_Front_Door",
+"CAM_07_West_Strip_Rua_da_Volta",
+"CAM_08_Beco_do_Mercado",
+"CAM_09_Aerial_East_Pocket",
+"SUN_Composition_North"
+],
+"Favela_Stage1": [],
+"NEW_E1": [
+"NEW_E1_Details",
+"NEW_E1_Openings",
+"NEW_E1_Roof",
+"NEW_E1_Root",
+"NEW_E1_Structure",
+"NEW_E1_Walls"
+],
+"NEW_E2": [
+"NEW_E2_Details",
+"NEW_E2_Openings",
+"NEW_E2_Roof",
+"NEW_E2_Root",
+"NEW_E2_Structure",
+"NEW_E2_Walls"
+],
+"NEW_Residential_Units_v2": [],
+"NEW_S1": [
+"NEW_S1_Details",
+"NEW_S1_Openings",
+"NEW_S1_Roof",
+"NEW_S1_Root",
+"NEW_S1_Structure",
+"NEW_S1_Walls"
+],
+"NEW_S2": [
+"NEW_S2_Details",
+"NEW_S2_Openings",
+"NEW_S2_Roof",
+"NEW_S2_Root",
+"NEW_S2_Sign_PTBR",
+"NEW_S2_Structure",
+"NEW_S2_Walls"
+],
+"NEW_S3": [
+"NEW_S3_Details",
+"NEW_S3_Openings",
+"NEW_S3_Roof",
+"NEW_S3_Root",
+"NEW_S3_Structure",
+"NEW_S3_Walls"
+],
+"NEW_S4": [
+"NEW_S4_Details",
+"NEW_S4_Openings",
+"NEW_S4_Roof",
+"NEW_S4_Root",
+"NEW_S4_Structure",
+"NEW_S4_Walls"
+],
+"NEW_Service_Cables": [
+"CABLE_E2_Service",
+"CABLE_Pole_P_0",
+"CABLE_Pole_P_1",
+"CABLE_S1_Service",
+"CABLE_S2_Service",
+"CABLE_S3_Service",
+"CABLE_S4_Service",
+"CABLE_W1_Service",
+"CABLE_W2_Service"
+],
+"NEW_W1": [
+"NEW_W1_Details",
+"NEW_W1_Openings",
+"NEW_W1_Roof",
+"NEW_W1_Root",
+"NEW_W1_Structure",
+"NEW_W1_Walls"
+],
+"NEW_W2": [
+"NEW_W2_Details",
+"NEW_W2_Openings",
+"NEW_W2_Roof",
+"NEW_W2_Root",
+"NEW_W2_Structure",
+"NEW_W2_Walls"
+],
+"PROTECTED_Stage1_Block_Root": [
+"BLOCK_Existing_Root"
+],
+"PROTECTED_StageA_v3_Layout": [
+"BLD_M1_Mercadinho_Shell",
+"PROP_Plaza_TreeBench",
+"SIGN_M1_AguaGelada",
+"SIGN_M1_Mercadinho",
+"STAIR_District_Platforms",
+"TERRAIN_District_Zones",
+"UTIL_District_Poles",
+"WALL_District_Retaining_Rails"
+],
+"REF_Human_Scale_175": [
+"FIG_Beco_Mercado",
+"FIG_Escada",
+"FIG_FrontDoor",
+"FIG_Ring_Road",
+"FIG_RuaPrincipal",
+"FIG_S_Cluster",
+"FIG_Terrace_S3",
+"FIG_West_Strip"
+]
+},
+"coll_children": {
+"00_Terrain": [],
+"02_Alleyways": [],
+"03_Residential_Buildings": [],
+"16_Street_Props": [],
+"17_Electrical_Network": [],
+"19_Signage_PTBR": [],
+"22_Lighting": [],
+"CAMERAS_LIGHTS_Composition": [],
+"Favela_Stage1": [
+"00_Terrain",
+"02_Alleyways",
+"03_Residential_Buildings",
+"16_Street_Props",
+"17_Electrical_Network",
+"19_Signage_PTBR",
+"22_Lighting"
+],
+"NEW_E1": [],
+"NEW_E2": [],
+"NEW_Residential_Units_v2": [
+"NEW_E1",
+"NEW_E2",
+"NEW_S1",
+"NEW_S2",
+"NEW_S3",
+"NEW_S4",
+"NEW_Service_Cables",
+"NEW_W1",
+"NEW_W2"
+],
+"NEW_S1": [],
+"NEW_S2": [],
+"NEW_S3": [],
+"NEW_S4": [],
+"NEW_Service_Cables": [],
+"NEW_W1": [],
+"NEW_W2": [],
+"PROTECTED_Stage1_Block_Root": [],
+"PROTECTED_StageA_v3_Layout": [],
+"REF_Human_Scale_175": []
+},
+"counts": {
+"objects": 208,
+"meshes": 150,
+"curves": 10,
+"materials": 96,
+"images": 29,
+"collections": 22,
+"cameras": 25,
+"lights": 14,
+"worlds": 3
+}
+},
+"objects": {
+"ALLEY_Decals_001": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"02_Alleyways"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Decal_Atlas"
+],
+"mods": [],
+"hide_render": false,
+"data": "ALLEY_Decals_001_mesh",
+"mesh": {
+"v": 100,
+"f": 25,
+"co": "769c1a917d8358a3",
+"topo": "c0174e50f1b913bc",
+"mi": "6d0bb00954ceb7fb",
+"bbox": [
+0.0,
+1.6,
+0.0,
+15.0,
+3.6,
+1.38
+],
+"uv": "68abd30791071f90"
+}
+},
+"ALLEY_Decals_002": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"02_Alleyways"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Decal_Atlas"
+],
+"mods": [],
+"hide_render": false,
+"data": "ALLEY_Decals_002_mesh",
+"mesh": {
+"v": 60,
+"f": 15,
+"co": "81c9c595eba90f92",
+"topo": "32857a5c11936640",
+"mi": "a302a771ee0e3127",
+"bbox": [
+2.0,
+3.25,
+0.028,
+14.8,
+12.0454,
+0.034
+],
+"uv": "11380e351c316e69"
+}
+},
+"BLD_M1_Mercadinho_Shell": {
+"type": "MESH",
+"parent": null,
+"colls": [
+"PROTECTED_StageA_v3_Layout"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"BO_Foundation",
+"BO_Floor",
+"BO_Wall_ochre",
+"BO_Shutter",
+"BO_Roof_Slab",
+"BO_Furniture",
+"BO_Door"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_M1_Mercadinho_Shell",
+"mesh": {
+"v": 504,
+"f": 126,
+"co": "9fc3723fac66e869",
+"topo": "2149b0304a47b450",
+"mi": "e3d6b4b4f3cc4584",
+"bbox": [
+39.4,
+12.28,
+0.61,
+49.1,
+20.05,
+4.75
+]
+}
+},
+"BLD_Residential_001_Brick_Red": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Brick_Ceramic"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_001_Brick_Red_mesh",
+"mesh": {
+"v": 984,
+"f": 1066,
+"co": "962d4d0e2ab342d2",
+"topo": "f2694b24030d42c9",
+"mi": "90d19bb4d7b1bd1f",
+"bbox": [
+0.6,
+3.6,
+0.0,
+8.0,
+11.0,
+8.6
+],
+"uv": "55be3b9255bca72c"
+}
+},
+"BLD_Residential_001_Concrete_Gray": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Concrete_Cast"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_001_Concrete_Gray_mesh",
+"mesh": {
+"v": 1656,
+"f": 1794,
+"co": "861418e437e69864",
+"topo": "1cfce47a9e5f2cd7",
+"mi": "c6e9197d563bf3ae",
+"bbox": [
+0.5,
+2.7,
+0.0,
+9.0,
+11.15,
+8.8
+],
+"uv": "2c0bbd0dfc6bacc0"
+}
+},
+"BLD_Residential_001_Corrugated_Metal": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Metal_Galvanized"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_001_Corrugated_Metal_mesh",
+"mesh": {
+"v": 336,
+"f": 364,
+"co": "93b7adb34abba0b9",
+"topo": "08c0316bb41500da",
+"mi": "06af37dac237da1f",
+"bbox": [
+4.85,
+3.3078,
+8.911,
+8.15,
+11.2882,
+9.6388
+],
+"uv": "0aab35629ff108f8"
+}
+},
+"BLD_Residential_001_Decals": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Decal_Atlas"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_001_Decals_mesh",
+"mesh": {
+"v": 104,
+"f": 26,
+"co": "0b05467b07888d32",
+"topo": "b914b3b049c663f3",
+"mi": "3189de1ff1f8afed",
+"bbox": [
+2.0,
+3.596,
+0.0,
+8.004,
+9.32,
+8.58
+],
+"uv": "6dbf39a0ec16fdf0"
+}
+},
+"BLD_Residential_001_Door_East": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+29.89,
+0.0,
+1.0,
+0.0,
+19.12,
+0.0,
+0.0,
+1.0,
+5.52,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Metal_Painted_Blue"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_001_Door_East_mesh",
+"mesh": {
+"v": 24,
+"f": 26,
+"co": "024ea8a8873b1879",
+"topo": "ef55a141700b8e0a",
+"mi": "3189de1ff1f8afed",
+"bbox": [
+-0.025,
+0.0,
+0.0,
+0.025,
+0.76,
+2.06
+],
+"uv": "2bf50650111a149d"
+}
+},
+"BLD_Residential_001_Door_Front": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+25.02,
+0.0,
+1.0,
+0.0,
+17.71,
+0.0,
+0.0,
+1.0,
+2.43,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Metal_Painted_Blue"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_001_Door_Front_mesh",
+"mesh": {
+"v": 24,
+"f": 26,
+"co": "4acbf6947e97e017",
+"topo": "ef55a141700b8e0a",
+"mi": "3189de1ff1f8afed",
+"bbox": [
+0.0,
+-0.025,
+-0.0,
+0.86,
+0.025,
+2.21
+],
+"uv": "d54829f3068a37bc"
+}
+},
+"BLD_Residential_001_Fabric_Blue": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Fabric_Blue"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_001_Fabric_Blue_mesh",
+"mesh": {
+"v": 24,
+"f": 26,
+"co": "949978f7df904728",
+"topo": "ef55a141700b8e0a",
+"mi": "3189de1ff1f8afed",
+"bbox": [
+6.3,
+2.895,
+3.5,
+6.7,
+2.905,
+4.1
+],
+"uv": "b2e1a9688109f036"
+}
+},
+"BLD_Residential_001_Fabric_Red": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Fabric_Red"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_001_Fabric_Red_mesh",
+"mesh": {
+"v": 24,
+"f": 26,
+"co": "693e11fafb501052",
+"topo": "ef55a141700b8e0a",
+"mi": "3189de1ff1f8afed",
+"bbox": [
+5.675,
+2.895,
+3.525,
+6.125,
+2.905,
+4.075
+],
+"uv": "71253924c8224804"
+}
+},
+"BLD_Residential_001_Galvanized_Steel": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Metal_Galvanized"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_001_Galvanized_Steel_mesh",
+"mesh": {
+"v": 1416,
+"f": 1528,
+"co": "311a822c64d0a6c9",
+"topo": "e6274567de5f68a7",
+"mi": "84415aadff4c31d0",
+"bbox": [
+0.6124,
+2.695,
+0.0,
+8.9838,
+10.66,
+9.0
+],
+"uv": "e2b1fbde7fdc43d8"
+}
+},
+"BLD_Residential_001_Gate_Balcony": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+27.42,
+0.0,
+1.0,
+0.0,
+17.71,
+0.0,
+0.0,
+1.0,
+5.52,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Metal_Painted_Frame"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_001_Gate_Balcony_mesh",
+"mesh": {
+"v": 312,
+"f": 338,
+"co": "b6c1847a431bbd16",
+"topo": "276f662611355623",
+"mi": "a0215f05c6ba8bc7",
+"bbox": [
+0.0,
+-0.02,
+0.0,
+1.06,
+0.02,
+2.06
+],
+"uv": "1fe37a7b86ad3169"
+}
+},
+"BLD_Residential_001_Glass_Dark": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Glass_Window"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_001_Glass_Dark_mesh",
+"mesh": {
+"v": 480,
+"f": 520,
+"co": "3def458e8b1b4b1d",
+"topo": "9a4d288b34355d5c",
+"mi": "589472bfb721700b",
+"bbox": [
+0.7,
+3.7,
+1.06,
+7.9,
+10.9,
+7.64
+],
+"uv": "0317a072b4c65572"
+}
+},
+"BLD_Residential_001_Int_Floor": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Concrete_Cast"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_001_Int_Floor_mesh.001",
+"mesh": {
+"v": 24,
+"f": 26,
+"co": "69a0ba9d2d917ce0",
+"topo": "ef55a141700b8e0a",
+"mi": "3189de1ff1f8afed",
+"bbox": [
+0.82,
+3.82,
+0.0,
+7.78,
+10.78,
+0.02
+],
+"uv": "dd227abff41a1fa3"
+}
+},
+"BLD_Residential_001_Int_Liner": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Paint_Interior"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_001_Int_Liner_mesh.001",
+"mesh": {
+"v": 560,
+"f": 140,
+"co": "64ae666609461a7d",
+"topo": "30567a347b84182e",
+"mi": "f1084a10edd9af76",
+"bbox": [
+0.71,
+3.71,
+0.0,
+7.89,
+10.89,
+5.9
+],
+"uv": "2f4e4a58a1a972f2"
+}
+},
+"BLD_Residential_001_Int_Stair": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Concrete_Cast"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_001_Int_Stair_mesh.001",
+"mesh": {
+"v": 384,
+"f": 416,
+"co": "ec3ecf6fe2d8108d",
+"topo": "6400a402220cfe00",
+"mi": "9f01f9f9c8034566",
+"bbox": [
+6.13,
+6.88,
+0.0,
+7.78,
+10.78,
+2.9176
+],
+"uv": "02bc282fcf1ac79e"
+}
+},
+"BLD_Residential_001_Int_Walls": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Paint_Interior"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_001_Int_Walls_mesh.001",
+"mesh": {
+"v": 192,
+"f": 144,
+"co": "d465e2a6247b1016",
+"topo": "e3fc846070cac154",
+"mi": "36ab5bbc84127288",
+"bbox": [
+0.82,
+3.82,
+0.0,
+7.78,
+10.78,
+6.0
+],
+"uv": "92f317e2874dc47f"
+}
+},
+"BLD_Residential_001_Paint_Turquoise": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Paint_Turquoise"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_001_Paint_Turquoise_mesh",
+"mesh": {
+"v": 504,
+"f": 546,
+"co": "d72ed15c0c6ee561",
+"topo": "4402468da7e8125e",
+"mi": "2c1638e1591c7466",
+"bbox": [
+0.6,
+3.6,
+3.1,
+8.0,
+11.0,
+5.9
+],
+"uv": "80c8902298fead5a"
+}
+},
+"BLD_Residential_001_Plaster_Old_White": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Paint_OffWhite"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_001_Plaster_Old_White_mesh",
+"mesh": {
+"v": 504,
+"f": 546,
+"co": "b8ffc72bdc09849a",
+"topo": "fdd2127cb2befe9c",
+"mi": "2c1638e1591c7466",
+"bbox": [
+0.6,
+3.6,
+3.1,
+8.0,
+11.0,
+5.9
+],
+"uv": "8be290b4eebdbeda"
+}
+},
+"BLD_Residential_001_Plastic_White": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Plastic_OffWhite"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_001_Plastic_White_mesh",
+"mesh": {
+"v": 168,
+"f": 176,
+"co": "7dffc4c2e42348b4",
+"topo": "c8424a7325c8d904",
+"mi": "18ed71dfb57d0b80",
+"bbox": [
+2.5,
+3.5,
+1.45,
+4.7,
+9.5228,
+7.5175
+],
+"uv": "794dc8e6dc6b5f48"
+}
+},
+"BLD_Residential_001_Rust_Metal": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Metal_Rust"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_001_Rust_Metal_mesh",
+"mesh": {
+"v": 4752,
+"f": 5148,
+"co": "321ae53f8ff7a8d3",
+"topo": "4baa492e21e1762e",
+"mi": "e0dbddbf1ee6b7ff",
+"bbox": [
+0.5375,
+3.5375,
+1.01,
+8.0625,
+11.0625,
+7.69
+],
+"uv": "aa971e5bd5273c98"
+}
+},
+"BLD_Residential_001_Sign_Board_Blue": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Metal_Painted_Blue"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_001_Sign_Board_Blue_mesh",
+"mesh": {
+"v": 24,
+"f": 26,
+"co": "5ea05d9925ed8fbb",
+"topo": "ef55a141700b8e0a",
+"mi": "3189de1ff1f8afed",
+"bbox": [
+3.0,
+3.56,
+2.36,
+3.9,
+3.6,
+2.58
+],
+"uv": "0921e277ff86023b"
+}
+},
+"BLD_Residential_001_Window_Sash": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Metal_Painted_Frame"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_001_Window_Sash_mesh",
+"mesh": {
+"v": 2376,
+"f": 1994,
+"co": "c3865dc358f74e1d",
+"topo": "c915993a73c4b2e1",
+"mi": "5791c7e41f3bd442",
+"bbox": [
+0.6805,
+3.6755,
+1.07,
+7.9245,
+10.9195,
+7.63
+],
+"uv": "ea113a1b2d19b320"
+}
+},
+"BLD_Residential_001_Wood_Weathered": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Metal_Painted_Frame"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_001_Wood_Weathered_mesh",
+"mesh": {
+"v": 2280,
+"f": 2470,
+"co": "cff533f6317ed425",
+"topo": "092321b1856c5fce",
+"mi": "33193ad9a39f27bc",
+"bbox": [
+0.685,
+3.685,
+0.0,
+7.915,
+10.915,
+7.7
+],
+"uv": "475deffaaccc937d"
+}
+},
+"BLD_Residential_002_Brick_Red": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Brick_Ceramic"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_002_Brick_Red_mesh",
+"mesh": {
+"v": 768,
+"f": 832,
+"co": "b1fff444adc42946",
+"topo": "f819a0913173f672",
+"mi": "7cbdc1f187bcac4b",
+"bbox": [
+10.4,
+3.6,
+0.0,
+14.8,
+9.2,
+6.5
+],
+"uv": "d36926e2dacae560"
+}
+},
+"BLD_Residential_002_Concrete_Gray": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Concrete_Cast"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_002_Concrete_Gray_mesh",
+"mesh": {
+"v": 384,
+"f": 416,
+"co": "7e53083377c87391",
+"topo": "6400a402220cfe00",
+"mi": "9f01f9f9c8034566",
+"bbox": [
+10.3,
+3.5,
+0.0,
+14.9,
+9.3,
+5.9
+],
+"uv": "eb33abf01f89d624"
+}
+},
+"BLD_Residential_002_Corrugated_Metal": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Metal_Galvanized"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_002_Corrugated_Metal_mesh",
+"mesh": {
+"v": 504,
+"f": 546,
+"co": "b7a738090bc1f7ce",
+"topo": "fdd2127cb2befe9c",
+"mi": "2c1638e1591c7466",
+"bbox": [
+11.02,
+3.675,
+0.01,
+12.98,
+3.725,
+2.29
+],
+"uv": "4a20af42771f9cfe"
+}
+},
+"BLD_Residential_002_Decals": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Decal_Atlas"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_002_Decals_mesh",
+"mesh": {
+"v": 172,
+"f": 43,
+"co": "1d54309663602551",
+"topo": "f2aa12930a4cb52a",
+"mi": "5363c96604a0db55",
+"bbox": [
+10.396,
+3.596,
+0.0,
+14.804,
+9.204,
+6.2
+],
+"uv": "b585f104b17e2c9e"
+}
+},
+"BLD_Residential_002_Galvanized_Steel": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Metal_Galvanized"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_002_Galvanized_Steel_mesh",
+"mesh": {
+"v": 288,
+"f": 300,
+"co": "5f57fbc9e8315763",
+"topo": "1c65757cf4ae5c02",
+"mi": "fb4aa89fb89bf94d",
+"bbox": [
+10.6772,
+2.7987,
+0.0,
+14.4643,
+8.1186,
+6.8
+],
+"uv": "95bba11f77cea5dd"
+}
+},
+"BLD_Residential_002_Glass_Dark": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Glass_Window"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_002_Glass_Dark_mesh",
+"mesh": {
+"v": 168,
+"f": 182,
+"co": "1b42cedf32df8336",
+"topo": "c1f9e7e08a047c06",
+"mi": "295952536db5fbb6",
+"bbox": [
+10.5,
+3.7,
+1.16,
+14.14,
+9.1,
+4.84
+],
+"uv": "6a4a60f4aec95b02"
+}
+},
+"BLD_Residential_002_Interior_Cards": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Interior_Atlas"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_002_Interior_Cards_mesh",
+"mesh": {
+"v": 148,
+"f": 37,
+"co": "f3dedd6bbaaf1195",
+"topo": "3bf9170f9cae2cc3",
+"mi": "e1666b23e76e17ab",
+"bbox": [
+10.555,
+3.8,
+0.5,
+14.55,
+9.045,
+5.3
+],
+"uv": "400afd5644c4f5dd"
+}
+},
+"BLD_Residential_002_Paint_Yellow_Dirty": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Paint_Ochre"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_002_Paint_Yellow_Dirty_mesh",
+"mesh": {
+"v": 240,
+"f": 260,
+"co": "b7cee6575ac6190e",
+"topo": "0760b6fa1109e5a1",
+"mi": "81ed540e1204e323",
+"bbox": [
+10.4,
+3.6,
+0.0,
+14.8,
+9.2,
+2.8
+],
+"uv": "e881eef97b5e8e95"
+}
+},
+"BLD_Residential_002_Plastic_Blue": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Plastic_Blue"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_002_Plastic_Blue_mesh",
+"mesh": {
+"v": 180,
+"f": 186,
+"co": "233ade644394992f",
+"topo": "8d1ca62f17279293",
+"mi": "809457c05fe696f5",
+"bbox": [
+13.1547,
+7.5284,
+6.2,
+14.2453,
+8.6716,
+7.16
+],
+"uv": "957b112b57037107"
+}
+},
+"BLD_Residential_002_Plastic_White": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Plastic_OffWhite"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_002_Plastic_White_mesh",
+"mesh": {
+"v": 120,
+"f": 130,
+"co": "bdc3dd8592e1200f",
+"topo": "15150840c7ca7410",
+"mi": "4f489a3151ae59c9",
+"bbox": [
+10.7,
+3.5,
+1.34,
+13.36,
+7.854,
+6.2
+],
+"uv": "bc3b6934befb5a1d"
+}
+},
+"BLD_Residential_002_Rust_Metal": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Metal_Rust"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_002_Rust_Metal_mesh",
+"mesh": {
+"v": 2280,
+"f": 2470,
+"co": "b8a1b37e9afad05f",
+"topo": "1b430eba037fc45f",
+"mi": "33193ad9a39f27bc",
+"bbox": [
+10.3375,
+2.7299,
+0.02,
+14.7892,
+9.2625,
+7.27
+],
+"uv": "2ef2ef0486bee54d"
+}
+},
+"BLD_Residential_002_Sign_Board_Red": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Metal_Painted_Red"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_002_Sign_Board_Red_mesh",
+"mesh": {
+"v": 24,
+"f": 26,
+"co": "7eb568f865be33ad",
+"topo": "ef55a141700b8e0a",
+"mi": "3189de1ff1f8afed",
+"bbox": [
+11.0,
+3.56,
+2.4,
+13.0,
+3.6,
+2.72
+],
+"uv": "2080264942b9f6f9"
+}
+},
+"BLD_Residential_002_Window_Sash": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Metal_Painted_Frame"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_002_Window_Sash_mesh",
+"mesh": {
+"v": 840,
+"f": 210,
+"co": "51c1f31d7c57cf9a",
+"topo": "8391d620baa53852",
+"mi": "cf69901e6d460900",
+"bbox": [
+10.4755,
+3.6755,
+1.17,
+14.13,
+9.1245,
+4.83
+],
+"uv": "01f0a6944fa86114"
+}
+},
+"BLD_Residential_002_Wood_Weathered": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Wood_Weathered"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_002_Wood_Weathered_mesh",
+"mesh": {
+"v": 864,
+"f": 936,
+"co": "b18bf03e09a531d0",
+"topo": "2c6b7538d73c236e",
+"mi": "5550c996b73e84ba",
+"bbox": [
+10.485,
+3.674,
+0.01,
+14.28,
+9.126,
+4.9
+],
+"uv": "bdae785be7bd0f3c"
+}
+},
+"BLD_Residential_003_Brick_Red": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Brick_Ceramic"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_003_Brick_Red_mesh",
+"mesh": {
+"v": 240,
+"f": 260,
+"co": "a273e4bb3b3ad8fd",
+"topo": "0760b6fa1109e5a1",
+"mi": "81ed540e1204e323",
+"bbox": [
+2.0,
+11.9718,
+0.0,
+8.0,
+14.8942,
+3.5394
+],
+"uv": "e0279f313d83f571"
+}
+},
+"BLD_Residential_003_Concrete_Gray": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Concrete_Cast"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_003_Concrete_Gray_mesh",
+"mesh": {
+"v": 312,
+"f": 338,
+"co": "23f533f68dcdde10",
+"topo": "276f662611355623",
+"mi": "a0215f05c6ba8bc7",
+"bbox": [
+1.9,
+11.6757,
+0.0,
+8.1,
+14.852,
+2.7
+],
+"uv": "28bbfb76d6144a99"
+}
+},
+"BLD_Residential_003_Corrugated_Metal": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Metal_Galvanized"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_003_Corrugated_Metal_mesh",
+"mesh": {
+"v": 768,
+"f": 832,
+"co": "493bf99c935e9d78",
+"topo": "f819a0913173f672",
+"mi": "7cbdc1f187bcac4b",
+"bbox": [
+1.65,
+11.5656,
+2.7465,
+8.35,
+15.117,
+3.5802
+],
+"uv": "7734ca5ee7c56e88"
+}
+},
+"BLD_Residential_003_Decals": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Decal_Atlas"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_003_Decals_mesh",
+"mesh": {
+"v": 108,
+"f": 27,
+"co": "9ba80c7d2b052803",
+"topo": "e456eef11e16ea30",
+"mi": "60c6b126049a35e5",
+"bbox": [
+1.996,
+12.0237,
+0.0,
+8.004,
+14.8423,
+2.68
+],
+"uv": "cefcebc86ef5367f"
+}
+},
+"BLD_Residential_003_Galvanized_Steel": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Metal_Galvanized"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_003_Galvanized_Steel_mesh",
+"mesh": {
+"v": 60,
+"f": 62,
+"co": "fb9c1f9a37c7a016",
+"topo": "cb0531574d014488",
+"mi": "2f2c09c2e2f5d902",
+"bbox": [
+2.082,
+11.9415,
+0.0,
+2.158,
+12.0074,
+2.7
+],
+"uv": "7b1572920f6f81b0"
+}
+},
+"BLD_Residential_003_Glass_Dark": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Glass_Window"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_003_Glass_Dark_mesh",
+"mesh": {
+"v": 96,
+"f": 104,
+"co": "0c838e4c5fd2938a",
+"topo": "47f176ccc5407000",
+"mi": "c7ea739796f77dea",
+"bbox": [
+2.1,
+12.115,
+1.06,
+7.9,
+13.7317,
+1.94
+],
+"uv": "d376a8e9d7015fc6"
+}
+},
+"BLD_Residential_003_Interior_Cards": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Interior_Atlas"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_003_Interior_Cards_mesh",
+"mesh": {
+"v": 92,
+"f": 23,
+"co": "1d15c2d9848d673c",
+"topo": "3219357bffbc261c",
+"mi": "534d78034b774b62",
+"bbox": [
+2.2,
+12.1634,
+0.4,
+7.845,
+14.092,
+2.4
+],
+"uv": "85fec3f673fd3d26"
+}
+},
+"BLD_Residential_003_Paint_Pink_Weathered": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Paint_Coral"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_003_Paint_Pink_Weathered_mesh",
+"mesh": {
+"v": 216,
+"f": 234,
+"co": "51371a1c3bda5180",
+"topo": "a47a7cbeaac3404a",
+"mi": "0e8478430ca203f3",
+"bbox": [
+2.0,
+12.0272,
+0.0,
+8.0,
+12.2205,
+2.7
+],
+"uv": "f7706a907d61ee7e"
+}
+},
+"BLD_Residential_003_Plaster_Old_White": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Paint_OffWhite"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_003_Plaster_Old_White_mesh",
+"mesh": {
+"v": 120,
+"f": 130,
+"co": "addb1f357cf37681",
+"topo": "15150840c7ca7410",
+"mi": "4f489a3151ae59c9",
+"bbox": [
+2.0,
+11.9718,
+0.0,
+2.22,
+14.8942,
+3.2855
+],
+"uv": "0095b1bb4df80784"
+}
+},
+"BLD_Residential_003_Plastic_White": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Plastic_OffWhite"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_003_Plastic_White_mesh",
+"mesh": {
+"v": 24,
+"f": 26,
+"co": "9a973c5c0398a64a",
+"topo": "ef55a141700b8e0a",
+"mi": "3189de1ff1f8afed",
+"bbox": [
+7.65,
+11.9393,
+2.325,
+7.85,
+12.0272,
+2.575
+],
+"uv": "5bf1fa43cde36b75"
+}
+},
+"BLD_Residential_003_Rust_Metal": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Metal_Rust"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_003_Rust_Metal_mesh",
+"mesh": {
+"v": 1056,
+"f": 1144,
+"co": "3fce6fbc73060b09",
+"topo": "749019ff15ff165f",
+"mi": "eeb283bab1f4c6f1",
+"bbox": [
+1.9375,
+11.9723,
+0.93,
+8.0625,
+14.3934,
+3.4383
+],
+"uv": "fcfaf7957e1b45a7"
+}
+},
+"BLD_Residential_003_Sign_Board_Blue": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Metal_Painted_Blue"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_003_Sign_Board_Blue_mesh",
+"mesh": {
+"v": 24,
+"f": 26,
+"co": "cbcec58c33bb6d83",
+"topo": "ef55a141700b8e0a",
+"mi": "3189de1ff1f8afed",
+"bbox": [
+2.45,
+11.992,
+2.2,
+3.75,
+12.0272,
+2.48
+],
+"uv": "cd2359dc17fce48d"
+}
+},
+"BLD_Residential_003_Tire_Rubber": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Rubber_Black"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_003_Tire_Rubber_mesh",
+"mesh": {
+"v": 60,
+"f": 62,
+"co": "c760c303ee8fa5c2",
+"topo": "cb0531574d014488",
+"mi": "2f2c09c2e2f5d902",
+"bbox": [
+5.4862,
+12.1579,
+2.9554,
+6.1138,
+12.7534,
+3.2705
+],
+"uv": "460bb2ddc9411b1f"
+}
+},
+"BLD_Residential_003_Window_Sash": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Metal_Painted_Frame"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_003_Window_Sash_mesh",
+"mesh": {
+"v": 480,
+"f": 120,
+"co": "84c89100a307174a",
+"topo": "4e9163feace761bd",
+"mi": "90947e3479154523",
+"bbox": [
+2.0755,
+12.0935,
+1.07,
+7.9245,
+13.723,
+1.93
+],
+"uv": "5e9e98d259c589ac"
+}
+},
+"BLD_Residential_003_Wood_Weathered": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Wood_Weathered"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_003_Wood_Weathered_mesh",
+"mesh": {
+"v": 600,
+"f": 650,
+"co": "595a7b0621c41cbf",
+"topo": "77bc0b47b45ebe19",
+"mi": "523d374e4e15e63e",
+"bbox": [
+1.75,
+11.7109,
+0.01,
+8.25,
+14.8627,
+3.4341
+],
+"uv": "81041d76c09ff2f0"
+}
+},
+"BLD_Residential_004_Brick_Red": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Brick_Ceramic"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_004_Brick_Red_mesh",
+"mesh": {
+"v": 600,
+"f": 650,
+"co": "04b84f372b7af6a3",
+"topo": "77bc0b47b45ebe19",
+"mi": "523d374e4e15e63e",
+"bbox": [
+10.0,
+9.8,
+0.0,
+14.8,
+14.8,
+7.1
+],
+"uv": "ceac7d8bc65c9e1b"
+}
+},
+"BLD_Residential_004_Concrete_Gray": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Concrete_Cast"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_004_Concrete_Gray_mesh",
+"mesh": {
+"v": 528,
+"f": 572,
+"co": "2d9b308a05eb0ee3",
+"topo": "d620e243be5000f5",
+"mi": "b8d5d64c3ef0b306",
+"bbox": [
+9.9,
+9.78,
+0.0,
+14.9,
+14.85,
+7.6
+],
+"uv": "550abfa3f4fe2b91"
+}
+},
+"BLD_Residential_004_Corrugated_Metal": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Metal_Galvanized"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_004_Corrugated_Metal_mesh",
+"mesh": {
+"v": 24,
+"f": 26,
+"co": "9e4bde7c5e9cc095",
+"topo": "ef55a141700b8e0a",
+"mi": "3189de1ff1f8afed",
+"bbox": [
+14.3177,
+11.6,
+5.9106,
+14.5823,
+13.2,
+7.0894
+],
+"uv": "1545e1d1c50f620f"
+}
+},
+"BLD_Residential_004_Decals": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Decal_Atlas"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_004_Decals_mesh",
+"mesh": {
+"v": 180,
+"f": 45,
+"co": "ff2429e995d62491",
+"topo": "c9f90b32b70186a8",
+"mi": "c402ea01f458a9df",
+"bbox": [
+9.996,
+10.596,
+0.0,
+14.804,
+14.804,
+6.2
+],
+"uv": "64f881afb39f3593"
+}
+},
+"BLD_Residential_004_Fabric_Blue": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Fabric_Blue"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_004_Fabric_Blue_mesh",
+"mesh": {
+"v": 24,
+"f": 26,
+"co": "4ea9fde545b68b31",
+"topo": "ef55a141700b8e0a",
+"mi": "3189de1ff1f8afed",
+"bbox": [
+11.65,
+9.784,
+3.455,
+12.05,
+9.796,
+3.905
+],
+"uv": "e2ce5781e52f06fe"
+}
+},
+"BLD_Residential_004_Fabric_Yellow": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Fabric_Yellow"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_004_Fabric_Yellow_mesh",
+"mesh": {
+"v": 24,
+"f": 26,
+"co": "2c9454d211bd1b0a",
+"topo": "ef55a141700b8e0a",
+"mi": "3189de1ff1f8afed",
+"bbox": [
+10.95,
+9.784,
+3.345,
+11.45,
+9.796,
+3.895
+],
+"uv": "ce0efe89a92dd892"
+}
+},
+"BLD_Residential_004_Galvanized_Steel": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Metal_Galvanized"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_004_Galvanized_Steel_mesh",
+"mesh": {
+"v": 84,
+"f": 88,
+"co": "d006d96d030b2673",
+"topo": "2aa691c80a442d18",
+"mi": "c1eb90438323ae0a",
+"bbox": [
+10.375,
+10.4975,
+0.0,
+14.5428,
+11.025,
+6.9
+],
+"uv": "1421b37de68635f3"
+}
+},
+"BLD_Residential_004_Glass_Dark": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Glass_Window"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_004_Glass_Dark_mesh",
+"mesh": {
+"v": 120,
+"f": 130,
+"co": "7cc3ebc916ae9665",
+"topo": "15150840c7ca7410",
+"mi": "4f489a3151ae59c9",
+"bbox": [
+10.1,
+10.7,
+1.06,
+14.7,
+13.14,
+4.84
+],
+"uv": "0eab4c7e648dcf15"
+}
+},
+"BLD_Residential_004_Interior_Cards": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Interior_Atlas"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_004_Interior_Cards_mesh",
+"mesh": {
+"v": 108,
+"f": 27,
+"co": "66e5986f60f76df8",
+"topo": "e456eef11e16ea30",
+"mi": "60c6b126049a35e5",
+"bbox": [
+10.2,
+10.755,
+0.4,
+14.645,
+13.55,
+5.3
+],
+"uv": "62b48c5051596d17"
+}
+},
+"BLD_Residential_004_Paint_Blue_Faded": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Paint_BlueFaded"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_004_Paint_Blue_Faded_mesh",
+"mesh": {
+"v": 288,
+"f": 312,
+"co": "de36f5c9c7859efe",
+"topo": "bd2bc5e5d6a73e07",
+"mi": "39d3cc376e0da770",
+"bbox": [
+10.0,
+10.6,
+3.0,
+14.8,
+14.8,
+5.7
+],
+"uv": "778364df38590622"
+}
+},
+"BLD_Residential_004_Plaster_Old_White": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Paint_OffWhite"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_004_Plaster_Old_White_mesh",
+"mesh": {
+"v": 288,
+"f": 312,
+"co": "fa1482d0238b7f36",
+"topo": "bd2bc5e5d6a73e07",
+"mi": "39d3cc376e0da770",
+"bbox": [
+10.0,
+10.6,
+0.0,
+14.8,
+14.8,
+2.8
+],
+"uv": "e45302a19eb57e38"
+}
+},
+"BLD_Residential_004_Plastic_White": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Plastic_OffWhite"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_004_Plastic_White_mesh",
+"mesh": {
+"v": 108,
+"f": 114,
+"co": "847194cb8f49e3bd",
+"topo": "a89357778f3d267c",
+"mi": "b4d351a08ff1ef95",
+"bbox": [
+10.0272,
+10.5,
+1.34,
+13.7433,
+11.6774,
+7.283
+],
+"uv": "0ac08868f97a27b0"
+}
+},
+"BLD_Residential_004_Rust_Metal": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Metal_Rust"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_004_Rust_Metal_mesh",
+"mesh": {
+"v": 1680,
+"f": 1820,
+"co": "c6922be356438335",
+"topo": "ecf6677cabda43d6",
+"mi": "bf5702b923900e87",
+"bbox": [
+9.9375,
+10.5375,
+1.01,
+14.8625,
+14.7708,
+8.48
+],
+"uv": "691a8f38abbc1bb0"
+}
+},
+"BLD_Residential_004_Steel_Door_Blue": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Metal_Painted_Blue"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_004_Steel_Door_Blue_mesh",
+"mesh": {
+"v": 24,
+"f": 26,
+"co": "8f5512d2b4359610",
+"topo": "ef55a141700b8e0a",
+"mi": "3189de1ff1f8afed",
+"bbox": [
+10.62,
+10.685,
+0.01,
+11.48,
+10.735,
+2.19
+],
+"uv": "141f6ffae2d0ac5d"
+}
+},
+"BLD_Residential_004_Window_Sash": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Metal_Painted_Frame"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_004_Window_Sash_mesh",
+"mesh": {
+"v": 600,
+"f": 150,
+"co": "5e10d1293ba8d0d8",
+"topo": "e838da9f4196a0ba",
+"mi": "b89c9e6a775567fb",
+"bbox": [
+10.0755,
+10.6755,
+1.07,
+14.7245,
+13.13,
+4.83
+],
+"uv": "7e7b60bbc704d2c0"
+}
+},
+"BLD_Residential_004_Wood_Weathered": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"03_Residential_Buildings"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Wood_Weathered"
+],
+"mods": [],
+"hide_render": false,
+"data": "BLD_Residential_004_Wood_Weathered_mesh",
+"mesh": {
+"v": 576,
+"f": 624,
+"co": "9e124c97c39b1fa2",
+"topo": "ba6a0ac2f3782896",
+"mi": "4b793bc58a4fbc4b",
+"bbox": [
+10.085,
+10.674,
+1.0,
+14.715,
+13.2,
+5.09
+],
+"uv": "12b4030e024b67d8"
+}
+},
+"BLOCK_Existing_Root": {
+"type": "EMPTY",
+"parent": null,
+"colls": [
+"PROTECTED_Stage1_Block_Root"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": false,
+"data": null
+},
+"CABLE_E2_Service": {
+"type": "CURVE",
+"parent": null,
+"colls": [
+"NEW_Service_Cables"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Cable"
+],
+"mods": [],
+"hide_render": false,
+"data": "CABLE_E2_Service",
+"curve": {
+"splines": 1,
+"pts": "e2e92b09df2d0c0f",
+"bevel": 0.011,
+"dims": "3D"
+}
+},
+"CABLE_Pole_P_0": {
+"type": "CURVE",
+"parent": null,
+"colls": [
+"NEW_Service_Cables"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Cable"
+],
+"mods": [],
+"hide_render": false,
+"data": "CABLE_Pole_P_0",
+"curve": {
+"splines": 1,
+"pts": "410ad5e8247043b6",
+"bevel": 0.011,
+"dims": "3D"
+}
+},
+"CABLE_Pole_P_1": {
+"type": "CURVE",
+"parent": null,
+"colls": [
+"NEW_Service_Cables"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Cable"
+],
+"mods": [],
+"hide_render": false,
+"data": "CABLE_Pole_P_1",
+"curve": {
+"splines": 1,
+"pts": "49461b8eeb5a7161",
+"bevel": 0.011,
+"dims": "3D"
+}
+},
+"CABLE_S1_Service": {
+"type": "CURVE",
+"parent": null,
+"colls": [
+"NEW_Service_Cables"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Cable"
+],
+"mods": [],
+"hide_render": false,
+"data": "CABLE_S1_Service",
+"curve": {
+"splines": 1,
+"pts": "49da8f4ebc77daa5",
+"bevel": 0.011,
+"dims": "3D"
+}
+},
+"CABLE_S2_Service": {
+"type": "CURVE",
+"parent": null,
+"colls": [
+"NEW_Service_Cables"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Cable"
+],
+"mods": [],
+"hide_render": false,
+"data": "CABLE_S2_Service",
+"curve": {
+"splines": 1,
+"pts": "05cef4cd739b67ed",
+"bevel": 0.011,
+"dims": "3D"
+}
+},
+"CABLE_S3_Service": {
+"type": "CURVE",
+"parent": null,
+"colls": [
+"NEW_Service_Cables"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Cable"
+],
+"mods": [],
+"hide_render": false,
+"data": "CABLE_S3_Service",
+"curve": {
+"splines": 1,
+"pts": "79282e5f5372a4df",
+"bevel": 0.011,
+"dims": "3D"
+}
+},
+"CABLE_S4_Service": {
+"type": "CURVE",
+"parent": null,
+"colls": [
+"NEW_Service_Cables"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Cable"
+],
+"mods": [],
+"hide_render": false,
+"data": "CABLE_S4_Service",
+"curve": {
+"splines": 1,
+"pts": "6218a10f31c933a5",
+"bevel": 0.011,
+"dims": "3D"
+}
+},
+"CABLE_W1_Service": {
+"type": "CURVE",
+"parent": null,
+"colls": [
+"NEW_Service_Cables"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Cable"
+],
+"mods": [],
+"hide_render": false,
+"data": "CABLE_W1_Service",
+"curve": {
+"splines": 1,
+"pts": "68888a0cc6e811c8",
+"bevel": 0.011,
+"dims": "3D"
+}
+},
+"CABLE_W2_Service": {
+"type": "CURVE",
+"parent": null,
+"colls": [
+"NEW_Service_Cables"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Cable"
+],
+"mods": [],
+"hide_render": false,
+"data": "CABLE_W2_Service",
+"curve": {
+"splines": 1,
+"pts": "5aa787a562335499",
+"bevel": 0.011,
+"dims": "3D"
+}
+},
+"CAM_01_Aerial_Overview": {
+"type": "CAMERA",
+"parent": null,
+"colls": [
+"CAMERAS_LIGHTS_Composition"
+],
+"mw": [
+0.90125,
+0.28696,
+-0.32465,
+20.0,
+-0.43329,
+0.59688,
+-0.67527,
+-9.0,
+0.0,
+0.74925,
+0.66228,
+27.0,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": false,
+"data": "CAM_01_Aerial_Overview",
+"camera": {
+"lens": 22.0,
+"clip_end": 400.0,
+"type": "PERSP"
+}
+},
+"CAM_02_Street_Home_And_New": {
+"type": "CAMERA",
+"parent": null,
+"colls": [
+"CAMERAS_LIGHTS_Composition"
+],
+"mw": [
+0.40878,
+0.1282,
+0.90358,
+32.6,
+0.91263,
+-0.05742,
+-0.40473,
+8.7,
+-0.0,
+0.99008,
+-0.14047,
+2.10759,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": false,
+"data": "CAM_02_Street_Home_And_New",
+"camera": {
+"lens": 18.0,
+"clip_end": 400.0,
+"type": "PERSP"
+}
+},
+"CAM_03_Street_Attached_Clusters": {
+"type": "CAMERA",
+"parent": null,
+"colls": [
+"CAMERAS_LIGHTS_Composition"
+],
+"mw": [
+-0.47777,
+-0.03624,
+-0.87774,
+12.6,
+-0.87848,
+0.01971,
+0.47737,
+10.2,
+-0.0,
+0.99915,
+-0.04126,
+2.46416,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": false,
+"data": "CAM_03_Street_Attached_Clusters",
+"camera": {
+"lens": 20.0,
+"clip_end": 400.0,
+"type": "PERSP"
+}
+},
+"CAM_04_Rooftop_Level": {
+"type": "CAMERA",
+"parent": null,
+"colls": [
+"CAMERAS_LIGHTS_Composition"
+],
+"mw": [
+0.44721,
+0.23493,
+-0.86302,
+11.0,
+-0.89443,
+0.11746,
+-0.43151,
+1.5,
+-0.0,
+0.96489,
+0.26266,
+10.5,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": false,
+"data": "CAM_04_Rooftop_Level",
+"camera": {
+"lens": 20.0,
+"clip_end": 400.0,
+"type": "PERSP"
+}
+},
+"CAM_05_From_Player_Front_Door": {
+"type": "CAMERA",
+"parent": null,
+"colls": [
+"CAMERAS_LIGHTS_Composition"
+],
+"mw": [
+-0.99785,
+0.00145,
+0.06559,
+25.45,
+0.0656,
+0.02204,
+0.9976,
+17.45,
+0.0,
+0.99976,
+-0.02209,
+4.08,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": false,
+"data": "CAM_05_From_Player_Front_Door",
+"camera": {
+"lens": 20.0,
+"clip_end": 400.0,
+"type": "PERSP"
+}
+},
+"CAM_07_West_Strip_Rua_da_Volta": {
+"type": "CAMERA",
+"parent": null,
+"colls": [
+"CAMERAS_LIGHTS_Composition"
+],
+"mw": [
+0.93703,
+-0.03434,
+-0.34756,
+15.4,
+-0.34926,
+-0.09212,
+-0.93249,
+16.0,
+-0.0,
+0.99516,
+-0.09831,
+2.84029,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": false,
+"data": "CAM_07_West_Strip_Rua_da_Volta",
+"camera": {
+"lens": 20.0,
+"clip_end": 400.0,
+"type": "PERSP"
+}
+},
+"CAM_08_Beco_do_Mercado": {
+"type": "CAMERA",
+"parent": null,
+"colls": [
+"CAMERAS_LIGHTS_Composition"
+],
+"mw": [
+0.93912,
+-0.0272,
+-0.3425,
+38.6,
+-0.34358,
+-0.07435,
+-0.93617,
+18.6,
+-0.0,
+0.99686,
+-0.07917,
+2.70654,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": false,
+"data": "CAM_08_Beco_do_Mercado",
+"camera": {
+"lens": 18.0,
+"clip_end": 400.0,
+"type": "PERSP"
+}
+},
+"CAM_09_Aerial_East_Pocket": {
+"type": "CAMERA",
+"parent": null,
+"colls": [
+"CAMERAS_LIGHTS_Composition"
+],
+"mw": [
+0.61782,
+-0.5512,
+0.56079,
+58.0,
+0.78632,
+0.43308,
+-0.44062,
+12.0,
+0.0,
+0.71318,
+0.70098,
+20.0,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": false,
+"data": "CAM_09_Aerial_East_Pocket",
+"camera": {
+"lens": 26.0,
+"clip_end": 400.0,
+"type": "PERSP"
+}
+},
+"CAM_Block_Overview": {
+"type": "CAMERA",
+"parent": null,
+"colls": [
+"22_Lighting"
+],
+"mw": [
+0.73896,
+0.32167,
+-0.59201,
+-8.0,
+-0.67375,
+0.3528,
+-0.6493,
+-10.0,
+-0.0,
+0.87867,
+0.47743,
+15.0,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": false,
+"data": "CAM_Block_Overview",
+"camera": {
+"lens": 28.0,
+"clip_end": 1000.0,
+"type": "PERSP"
+}
+},
+"CAM_Block_Overview_NE": {
+"type": "CAMERA",
+"parent": null,
+"colls": [
+"22_Lighting"
+],
+"mw": [
+-0.71758,
+-0.30414,
+0.62656,
+24.0,
+0.69648,
+-0.31336,
+0.64554,
+25.0,
+0.0,
+0.89961,
+0.43669,
+14.0,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": false,
+"data": "CAM_Block_Overview_NE",
+"camera": {
+"lens": 28.0,
+"clip_end": 1000.0,
+"type": "PERSP"
+}
+},
+"CAM_Elevated_3Q": {
+"type": "CAMERA",
+"parent": null,
+"colls": [
+"22_Lighting"
+],
+"mw": [
+0.76194,
+0.26928,
+-0.58902,
+-3.5,
+-0.64765,
+0.3168,
+-0.69296,
+-4.0,
+0.0,
+0.90947,
+0.41578,
+9.0,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": false,
+"data": "CAM_Elevated_3Q",
+"camera": {
+"lens": 40.0,
+"clip_end": 1000.0,
+"type": "PERSP"
+}
+},
+"CAM_Eye_Alley_East": {
+"type": "CAMERA",
+"parent": null,
+"colls": [
+"22_Lighting"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+4.6,
+0.0,
+-0.37863,
+-0.92555,
+1.7,
+0.0,
+0.92555,
+-0.37863,
+1.65,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": false,
+"data": "CAM_Eye_Alley_East",
+"camera": {
+"lens": 24.0,
+"clip_end": 1000.0,
+"type": "PERSP"
+}
+},
+"CAM_Eye_Alley_Long": {
+"type": "CAMERA",
+"parent": null,
+"colls": [
+"22_Lighting"
+],
+"mw": [
+0.04407,
+-0.08409,
+-0.99548,
+0.4,
+-0.99903,
+-0.00371,
+-0.04392,
+2.7,
+-0.0,
+0.99645,
+-0.08418,
+1.65,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": false,
+"data": "CAM_Eye_Alley_Long",
+"camera": {
+"lens": 20.0,
+"clip_end": 1000.0,
+"type": "PERSP"
+}
+},
+"CAM_Eye_Alley_West": {
+"type": "CAMERA",
+"parent": null,
+"colls": [
+"22_Lighting"
+],
+"mw": [
+0.48925,
+-0.20724,
+-0.84716,
+0.9,
+-0.87214,
+-0.11626,
+-0.47524,
+1.7,
+-0.0,
+0.97136,
+-0.23762,
+1.65,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": false,
+"data": "CAM_Eye_Alley_West",
+"camera": {
+"lens": 24.0,
+"clip_end": 1000.0,
+"type": "PERSP"
+}
+},
+"CAM_Eye_Back_Passage": {
+"type": "CAMERA",
+"parent": null,
+"colls": [
+"22_Lighting"
+],
+"mw": [
+0.12203,
+0.02422,
+0.99223,
+9.6,
+0.99253,
+-0.00298,
+-0.122,
+10.75,
+-0.0,
+0.9997,
+-0.0244,
+1.65,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": false,
+"data": "CAM_Eye_Back_Passage",
+"camera": {
+"lens": 18.0,
+"clip_end": 1000.0,
+"type": "PERSP"
+}
+},
+"CAM_Eye_House2": {
+"type": "CAMERA",
+"parent": null,
+"colls": [
+"22_Lighting"
+],
+"mw": [
+0.45707,
+-0.20324,
+-0.8659,
+9.2,
+-0.88943,
+-0.10444,
+-0.44498,
+1.75,
+-0.0,
+0.97354,
+-0.2285,
+1.65,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": false,
+"data": "CAM_Eye_House2",
+"camera": {
+"lens": 18.0,
+"clip_end": 1000.0,
+"type": "PERSP"
+}
+},
+"CAM_Eye_House4": {
+"type": "CAMERA",
+"parent": null,
+"colls": [
+"22_Lighting"
+],
+"mw": [
+0.28217,
+-0.38443,
+-0.87898,
+8.6,
+-0.95937,
+-0.11307,
+-0.25852,
+9.6,
+-0.0,
+0.91621,
+-0.40071,
+1.65,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": false,
+"data": "CAM_Eye_House4",
+"camera": {
+"lens": 18.0,
+"clip_end": 1000.0,
+"type": "PERSP"
+}
+},
+"CAM_Eye_Side_Passage": {
+"type": "CAMERA",
+"parent": null,
+"colls": [
+"22_Lighting"
+],
+"mw": [
+0.99998,
+-0.00119,
+-0.00684,
+9.7,
+-0.00694,
+-0.17104,
+-0.98524,
+2.3,
+0.0,
+0.98526,
+-0.17105,
+1.65,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": false,
+"data": "CAM_Eye_Side_Passage",
+"camera": {
+"lens": 18.0,
+"clip_end": 1000.0,
+"type": "PERSP"
+}
+},
+"CAM_Hero_Detail": {
+"type": "CAMERA",
+"parent": null,
+"colls": [
+"22_Lighting"
+],
+"mw": [
+0.95122,
+0.1844,
+0.24733,
+4.3,
+0.3085,
+-0.56856,
+-0.7626,
+1.75,
+0.0,
+0.80171,
+-0.59772,
+2.0,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": false,
+"data": "CAM_Hero_Detail",
+"camera": {
+"lens": 26.0,
+"clip_end": 1000.0,
+"type": "PERSP"
+}
+},
+"CAM_Home_Cut_First": {
+"type": "CAMERA",
+"parent": null,
+"colls": [
+"22_Lighting"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+4.3,
+0.0,
+1.0,
+0.0,
+7.3,
+0.0,
+0.0,
+1.0,
+14.0,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": false,
+"data": "CAM_Home_Cut_First",
+"camera": {
+"lens": 50.0,
+"clip_end": 30.0,
+"type": "ORTHO"
+}
+},
+"CAM_Home_Cut_Ground": {
+"type": "CAMERA",
+"parent": null,
+"colls": [
+"22_Lighting"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+4.3,
+0.0,
+1.0,
+0.0,
+7.3,
+0.0,
+0.0,
+1.0,
+14.0,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": false,
+"data": "CAM_Home_Cut_Ground",
+"camera": {
+"lens": 50.0,
+"clip_end": 30.0,
+"type": "ORTHO"
+}
+},
+"CAM_Home_Entrance": {
+"type": "CAMERA",
+"parent": null,
+"colls": [
+"22_Lighting"
+],
+"mw": [
+0.99995,
+-0.00086,
+0.01013,
+3.45,
+0.01016,
+0.08505,
+-0.99633,
+3.88,
+0.0,
+0.99638,
+0.08505,
+1.62,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": false,
+"data": "CAM_Home_Entrance",
+"camera": {
+"lens": 11.0,
+"clip_end": 1000.0,
+"type": "PERSP"
+}
+},
+"CAM_Home_Section": {
+"type": "CAMERA",
+"parent": null,
+"colls": [
+"22_Lighting"
+],
+"mw": [
+-0.0,
+-0.0,
+-1.0,
+-6.0,
+-1.0,
+0.0,
+0.0,
+7.3,
+0.0,
+1.0,
+-0.0,
+3.1,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": false,
+"data": "CAM_Home_Section",
+"camera": {
+"lens": 50.0,
+"clip_end": 40.0,
+"type": "ORTHO"
+}
+},
+"CAM_Street_Facade": {
+"type": "CAMERA",
+"parent": null,
+"colls": [
+"22_Lighting"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+5.0,
+0.0,
+-0.0,
+-1.0,
+-6.0,
+0.0,
+1.0,
+-0.0,
+4.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": false,
+"data": "CAM_Street_Facade",
+"camera": {
+"lens": 20.0,
+"clip_end": 1000.0,
+"type": "PERSP"
+}
+},
+"CAM_Top_Ortho": {
+"type": "CAMERA",
+"parent": null,
+"colls": [
+"22_Lighting"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+7.5,
+0.0,
+1.0,
+0.0,
+7.5,
+0.0,
+0.0,
+1.0,
+40.0,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": false,
+"data": "CAM_Top_Ortho",
+"camera": {
+"lens": 50.0,
+"clip_end": 1000.0,
+"type": "ORTHO"
+}
+},
+"FIG_Beco_Mercado": {
+"type": "MESH",
+"parent": null,
+"colls": [
+"REF_Human_Scale_175"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+39.7,
+0.0,
+1.0,
+0.0,
+23.4,
+0.0,
+0.0,
+1.0,
+2.13391,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Fig_Pants",
+"NEW_Fig_Shoes",
+"NEW_Fig_Shirt",
+"NEW_Fig_Skin",
+"NEW_Fig_Hair"
+],
+"mods": [],
+"hide_render": false,
+"data": "FIG_Beco_Mercado",
+"mesh": {
+"v": 226,
+"f": 216,
+"co": "b3bccabc88ca8f96",
+"topo": "d90bd4cbb1ad53b1",
+"mi": "13760644395b7ec1",
+"bbox": [
+-0.29,
+-0.11,
+0.0,
+0.29,
+0.12,
+1.75
+]
+}
+},
+"FIG_Escada": {
+"type": "MESH",
+"parent": null,
+"colls": [
+"REF_Human_Scale_175"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+26.9,
+0.0,
+1.0,
+0.0,
+4.5,
+0.0,
+0.0,
+1.0,
+0.08195,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Fig_Pants",
+"NEW_Fig_Shoes",
+"NEW_Fig_Shirt",
+"NEW_Fig_Skin",
+"NEW_Fig_Hair"
+],
+"mods": [],
+"hide_render": false,
+"data": "FIG_Escada",
+"mesh": {
+"v": 226,
+"f": 216,
+"co": "b3bccabc88ca8f96",
+"topo": "d90bd4cbb1ad53b1",
+"mi": "13760644395b7ec1",
+"bbox": [
+-0.29,
+-0.11,
+0.0,
+0.29,
+0.12,
+1.75
+]
+}
+},
+"FIG_FrontDoor": {
+"type": "MESH",
+"parent": null,
+"colls": [
+"REF_Human_Scale_175"
+],
+"mw": [
+-1.0,
+0.0,
+0.0,
+24.3,
+-0.0,
+-1.0,
+0.0,
+17.15,
+0.0,
+0.0,
+1.0,
+2.43,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Fig_Pants",
+"NEW_Fig_Shoes",
+"NEW_Fig_Shirt",
+"NEW_Fig_Skin",
+"NEW_Fig_Hair"
+],
+"mods": [],
+"hide_render": false,
+"data": "FIG_FrontDoor",
+"mesh": {
+"v": 226,
+"f": 216,
+"co": "b3bccabc88ca8f96",
+"topo": "d90bd4cbb1ad53b1",
+"mi": "13760644395b7ec1",
+"bbox": [
+-0.29,
+-0.11,
+0.0,
+0.29,
+0.12,
+1.75
+]
+}
+},
+"FIG_Ring_Road": {
+"type": "MESH",
+"parent": null,
+"colls": [
+"REF_Human_Scale_175"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+51.4,
+0.0,
+1.0,
+0.0,
+24.6,
+0.0,
+0.0,
+1.0,
+1.79598,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Fig_Pants",
+"NEW_Fig_Shoes",
+"NEW_Fig_Shirt",
+"NEW_Fig_Skin",
+"NEW_Fig_Hair"
+],
+"mods": [],
+"hide_render": false,
+"data": "FIG_Ring_Road",
+"mesh": {
+"v": 226,
+"f": 216,
+"co": "b3bccabc88ca8f96",
+"topo": "d90bd4cbb1ad53b1",
+"mi": "13760644395b7ec1",
+"bbox": [
+-0.29,
+-0.11,
+0.0,
+0.29,
+0.12,
+1.75
+]
+}
+},
+"FIG_RuaPrincipal": {
+"type": "MESH",
+"parent": null,
+"colls": [
+"REF_Human_Scale_175"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+27.6,
+0.0,
+1.0,
+0.0,
+11.6,
+0.0,
+0.0,
+1.0,
+1.57558,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Fig_Pants",
+"NEW_Fig_Shoes",
+"NEW_Fig_Shirt",
+"NEW_Fig_Skin",
+"NEW_Fig_Hair"
+],
+"mods": [],
+"hide_render": false,
+"data": "FIG_RuaPrincipal",
+"mesh": {
+"v": 226,
+"f": 216,
+"co": "b3bccabc88ca8f96",
+"topo": "d90bd4cbb1ad53b1",
+"mi": "13760644395b7ec1",
+"bbox": [
+-0.29,
+-0.11,
+0.0,
+0.29,
+0.12,
+1.75
+]
+}
+},
+"FIG_S_Cluster": {
+"type": "MESH",
+"parent": null,
+"colls": [
+"REF_Human_Scale_175"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+18.6,
+0.0,
+1.0,
+0.0,
+8.3,
+0.0,
+0.0,
+1.0,
+0.59795,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Fig_Pants",
+"NEW_Fig_Shoes",
+"NEW_Fig_Shirt",
+"NEW_Fig_Skin",
+"NEW_Fig_Hair"
+],
+"mods": [],
+"hide_render": false,
+"data": "FIG_S_Cluster",
+"mesh": {
+"v": 226,
+"f": 216,
+"co": "b3bccabc88ca8f96",
+"topo": "d90bd4cbb1ad53b1",
+"mi": "13760644395b7ec1",
+"bbox": [
+-0.29,
+-0.11,
+0.0,
+0.29,
+0.12,
+1.75
+]
+}
+},
+"FIG_Terrace_S3": {
+"type": "MESH",
+"parent": null,
+"colls": [
+"REF_Human_Scale_175"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+34.0,
+0.0,
+1.0,
+0.0,
+6.5,
+0.0,
+0.0,
+1.0,
+6.433,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Fig_Pants",
+"NEW_Fig_Shoes",
+"NEW_Fig_Shirt",
+"NEW_Fig_Skin",
+"NEW_Fig_Hair"
+],
+"mods": [],
+"hide_render": false,
+"data": "FIG_Terrace_S3",
+"mesh": {
+"v": 226,
+"f": 216,
+"co": "b3bccabc88ca8f96",
+"topo": "d90bd4cbb1ad53b1",
+"mi": "13760644395b7ec1",
+"bbox": [
+-0.29,
+-0.11,
+0.0,
+0.29,
+0.12,
+1.75
+]
+}
+},
+"FIG_West_Strip": {
+"type": "MESH",
+"parent": null,
+"colls": [
+"REF_Human_Scale_175"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+16.2,
+0.0,
+1.0,
+0.0,
+21.6,
+0.0,
+0.0,
+1.0,
+1.60495,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Fig_Pants",
+"NEW_Fig_Shoes",
+"NEW_Fig_Shirt",
+"NEW_Fig_Skin",
+"NEW_Fig_Hair"
+],
+"mods": [],
+"hide_render": false,
+"data": "FIG_West_Strip",
+"mesh": {
+"v": 226,
+"f": 216,
+"co": "b3bccabc88ca8f96",
+"topo": "d90bd4cbb1ad53b1",
+"mi": "13760644395b7ec1",
+"bbox": [
+-0.29,
+-0.11,
+0.0,
+0.29,
+0.12,
+1.75
+]
+}
+},
+"FX_Haze_PreviewOnly": {
+"type": "MESH",
+"parent": null,
+"colls": [
+"22_Lighting"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"FX_Haze_Volume"
+],
+"mods": [],
+"hide_render": true,
+"data": "FX_Haze_PreviewOnly_mesh",
+"mesh": {
+"v": 24,
+"f": 6,
+"co": "db25a46e4e30492a",
+"topo": "a89c0750ad0f3808",
+"mi": "1681ffc6e046c7af",
+"bbox": [
+-27.5,
+-27.5,
+-1.0,
+42.5,
+42.5,
+25.0
+],
+"uv": "6fb2db80c07f43be"
+}
+},
+"FX_HomeBulb_Bath": {
+"type": "LIGHT",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"22_Lighting"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+29.15,
+0.0,
+1.0,
+0.0,
+19.3,
+0.0,
+0.0,
+1.0,
+4.95,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": true,
+"data": "FX_HomeBulb_Bath",
+"light": {
+"type": "POINT",
+"energy": 45.0,
+"color": [
+1.0,
+1.0,
+1.0
+],
+"angle": 0.0
+}
+},
+"FX_HomeBulb_Corridor": {
+"type": "LIGHT",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"22_Lighting"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+25.5,
+0.0,
+1.0,
+0.0,
+20.8,
+0.0,
+0.0,
+1.0,
+7.95,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": true,
+"data": "FX_HomeBulb_Corridor",
+"light": {
+"type": "POINT",
+"energy": 45.0,
+"color": [
+1.0,
+1.0,
+1.0
+],
+"angle": 0.0
+}
+},
+"FX_HomeBulb_Dining": {
+"type": "LIGHT",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"22_Lighting"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+25.4,
+0.0,
+1.0,
+0.0,
+22.0,
+0.0,
+0.0,
+1.0,
+4.95,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": true,
+"data": "FX_HomeBulb_Dining",
+"light": {
+"type": "POINT",
+"energy": 45.0,
+"color": [
+1.0,
+1.0,
+1.0
+],
+"angle": 0.0
+}
+},
+"FX_HomeBulb_Hall": {
+"type": "LIGHT",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"22_Lighting"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+28.5,
+0.0,
+1.0,
+0.0,
+19.0,
+0.0,
+0.0,
+1.0,
+7.95,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": true,
+"data": "FX_HomeBulb_Hall",
+"light": {
+"type": "POINT",
+"energy": 45.0,
+"color": [
+1.0,
+1.0,
+1.0
+],
+"angle": 0.0
+}
+},
+"FX_HomeBulb_Kitchen": {
+"type": "LIGHT",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"22_Lighting"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+25.2,
+0.0,
+1.0,
+0.0,
+24.1,
+0.0,
+0.0,
+1.0,
+4.95,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": true,
+"data": "FX_HomeBulb_Kitchen",
+"light": {
+"type": "POINT",
+"energy": 45.0,
+"color": [
+1.0,
+1.0,
+1.0
+],
+"angle": 0.0
+}
+},
+"FX_HomeBulb_Living": {
+"type": "LIGHT",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"22_Lighting"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+24.0,
+0.0,
+1.0,
+0.0,
+19.6,
+0.0,
+0.0,
+1.0,
+4.95,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": true,
+"data": "FX_HomeBulb_Living",
+"light": {
+"type": "POINT",
+"energy": 45.0,
+"color": [
+1.0,
+1.0,
+1.0
+],
+"angle": 0.0
+}
+},
+"FX_HomeBulb_Multiuse": {
+"type": "LIGHT",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"22_Lighting"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+24.0,
+0.0,
+1.0,
+0.0,
+23.1,
+0.0,
+0.0,
+1.0,
+7.95,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": true,
+"data": "FX_HomeBulb_Multiuse",
+"light": {
+"type": "POINT",
+"energy": 45.0,
+"color": [
+1.0,
+1.0,
+1.0
+],
+"angle": 0.0
+}
+},
+"FX_HomeBulb_Pantry": {
+"type": "LIGHT",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"22_Lighting"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+29.33,
+0.0,
+1.0,
+0.0,
+21.3,
+0.0,
+0.0,
+1.0,
+4.3,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": true,
+"data": "FX_HomeBulb_Pantry",
+"light": {
+"type": "POINT",
+"energy": 45.0,
+"color": [
+1.0,
+1.0,
+1.0
+],
+"angle": 0.0
+}
+},
+"FX_HomeBulb_Protagonist": {
+"type": "LIGHT",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"22_Lighting"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+24.6,
+0.0,
+1.0,
+0.0,
+19.0,
+0.0,
+0.0,
+1.0,
+7.95,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": true,
+"data": "FX_HomeBulb_Protagonist",
+"light": {
+"type": "POINT",
+"energy": 45.0,
+"color": [
+1.0,
+1.0,
+1.0
+],
+"angle": 0.0
+}
+},
+"FX_HomeBulb_Siblings": {
+"type": "LIGHT",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"22_Lighting"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+27.0,
+0.0,
+1.0,
+0.0,
+23.1,
+0.0,
+0.0,
+1.0,
+7.95,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": true,
+"data": "FX_HomeBulb_Siblings",
+"light": {
+"type": "POINT",
+"energy": 45.0,
+"color": [
+1.0,
+1.0,
+1.0
+],
+"angle": 0.0
+}
+},
+"FX_HomeBulb_Stair": {
+"type": "LIGHT",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"22_Lighting"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+27.9,
+0.0,
+1.0,
+0.0,
+23.9,
+0.0,
+0.0,
+1.0,
+4.95,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": true,
+"data": "FX_HomeBulb_Stair",
+"light": {
+"type": "POINT",
+"energy": 45.0,
+"color": [
+1.0,
+1.0,
+1.0
+],
+"angle": 0.0
+}
+},
+"NEW_E1_Details": {
+"type": "MESH",
+"parent": "NEW_E1_Root",
+"colls": [
+"NEW_E1"
+],
+"mw": [
+-0.0,
+1.0,
+0.0,
+40.8,
+-1.0,
+-0.0,
+0.0,
+25.8,
+0.0,
+0.0,
+1.0,
+2.341,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Concrete",
+"NEW_Tank_Blue",
+"NEW_Meter",
+"NEW_PVC",
+"NEW_Metal_Dark"
+],
+"mods": [],
+"hide_render": false,
+"data": "NEW_E1_Details",
+"mesh": {
+"v": 136,
+"f": 86,
+"co": "890e88ee68d27a22",
+"topo": "23f7e8aec98034f9",
+"mi": "c7ef553afcfaad43",
+"bbox": [
+0.075,
+-0.8,
+-0.1358,
+4.9,
+4.55,
+9.25
+]
+}
+},
+"NEW_E1_Openings": {
+"type": "MESH",
+"parent": "NEW_E1_Root",
+"colls": [
+"NEW_E1"
+],
+"mw": [
+-0.0,
+1.0,
+0.0,
+40.8,
+-1.0,
+-0.0,
+0.0,
+25.8,
+0.0,
+0.0,
+1.0,
+2.341,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Frame_White",
+"NEW_Door_Metal_Green",
+"NEW_Glass",
+"NEW_Grille",
+"NEW_Concrete_Sill",
+"NEW_Frame_Alu",
+"NEW_Concrete",
+"NEW_Door_Metal_Grey"
+],
+"mods": [],
+"hide_render": false,
+"data": "NEW_E1_Openings",
+"mesh": {
+"v": 824,
+"f": 618,
+"co": "989623499ac31aba",
+"topo": "dc011226ef2eba0a",
+"mi": "70ecdfd3f79ac89b",
+"bbox": [
+-0.05,
+-0.05,
+0.0,
+4.65,
+4.05,
+8.0
+]
+}
+},
+"NEW_E1_Roof": {
+"type": "MESH",
+"parent": "NEW_E1_Root",
+"colls": [
+"NEW_E1"
+],
+"mw": [
+-0.0,
+1.0,
+0.0,
+40.8,
+-1.0,
+-0.0,
+0.0,
+25.8,
+0.0,
+0.0,
+1.0,
+2.341,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Brick",
+"NEW_Corrugated"
+],
+"mods": [],
+"hide_render": false,
+"data": "NEW_E1_Roof",
+"mesh": {
+"v": 192,
+"f": 144,
+"co": "1e28636100189a21",
+"topo": "b8d8de54103e32fa",
+"mi": "b81e3e1ca2e4cfcd",
+"bbox": [
+0.0,
+-0.85,
+2.555,
+5.25,
+4.9,
+8.545
+]
+}
+},
+"NEW_E1_Root": {
+"type": "EMPTY",
+"parent": null,
+"colls": [
+"NEW_E1"
+],
+"mw": [
+-0.0,
+1.0,
+0.0,
+40.8,
+-1.0,
+-0.0,
+0.0,
+25.8,
+0.0,
+0.0,
+1.0,
+2.341,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": false,
+"data": null
+},
+"NEW_E1_Structure": {
+"type": "MESH",
+"parent": "NEW_E1_Root",
+"colls": [
+"NEW_E1"
+],
+"mw": [
+-0.0,
+1.0,
+0.0,
+40.8,
+-1.0,
+-0.0,
+0.0,
+25.8,
+0.0,
+0.0,
+1.0,
+2.341,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Plinth",
+"NEW_Concrete"
+],
+"mods": [],
+"hide_render": false,
+"data": "NEW_E1_Structure",
+"mesh": {
+"v": 40,
+"f": 30,
+"co": "da008e19e5b0e78b",
+"topo": "1691d85a5ac58d28",
+"mi": "973e97c288368a58",
+"bbox": [
+-0.02,
+-0.3,
+-1.6282,
+5.12,
+4.82,
+8.3
+]
+}
+},
+"NEW_E1_Walls": {
+"type": "MESH",
+"parent": "NEW_E1_Root",
+"colls": [
+"NEW_E1"
+],
+"mw": [
+-0.0,
+1.0,
+0.0,
+40.8,
+-1.0,
+-0.0,
+0.0,
+25.8,
+0.0,
+0.0,
+1.0,
+2.341,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_PlasterOld_Turq",
+"NEW_Brick",
+"NEW_PlasterInc_Turq",
+"NEW_PlasterInc_Grey"
+],
+"mods": [],
+"hide_render": false,
+"data": "NEW_E1_Walls",
+"mesh": {
+"v": 296,
+"f": 222,
+"co": "c3a489054a737661",
+"topo": "85be7106c75e1095",
+"mi": "15bb0289c7193e75",
+"bbox": [
+0.0,
+0.0,
+0.0,
+5.1,
+4.8,
+8.2
+]
+}
+},
+"NEW_E2_Details": {
+"type": "MESH",
+"parent": "NEW_E2_Root",
+"colls": [
+"NEW_E2"
+],
+"mw": [
+-0.0,
+-1.0,
+0.0,
+50.6,
+1.0,
+-0.0,
+0.0,
+20.7,
+0.0,
+0.0,
+1.0,
+2.036,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Metal_Dark",
+"NEW_Concrete",
+"NEW_Tank_Blue",
+"NEW_Rebar",
+"NEW_Cloth_Red",
+"NEW_Cloth_White",
+"NEW_Cloth_Blue",
+"NEW_Cloth_Yellow",
+"NEW_Meter",
+"NEW_PVC"
+],
+"mods": [],
+"hide_render": false,
+"data": "NEW_E2_Details",
+"mesh": {
+"v": 1288,
+"f": 950,
+"co": "f464660d98473a10",
+"topo": "ff43c240da0ddbcd",
+"mi": "809aefbf2b9360b2",
+"bbox": [
+0.0,
+-0.8,
+0.5958,
+6.25,
+5.9,
+6.85
+]
+}
+},
+"NEW_E2_Openings": {
+"type": "MESH",
+"parent": "NEW_E2_Root",
+"colls": [
+"NEW_E2"
+],
+"mw": [
+-0.0,
+-1.0,
+0.0,
+50.6,
+1.0,
+-0.0,
+0.0,
+20.7,
+0.0,
+0.0,
+1.0,
+2.036,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Frame_Wood",
+"NEW_Door_Metal_Maroon",
+"NEW_Glass",
+"NEW_Grille",
+"NEW_Concrete_Sill",
+"NEW_Frame_Alu",
+"NEW_Door_Metal_Grey",
+"NEW_Concrete"
+],
+"mods": [],
+"hide_render": false,
+"data": "NEW_E2_Openings",
+"mesh": {
+"v": 552,
+"f": 414,
+"co": "f0639809ca20f4d4",
+"topo": "b2912a46bc5d3cf1",
+"mi": "65099425d7733e21",
+"bbox": [
+0.55,
+-0.05,
+0.0,
+5.35,
+4.15,
+5.15
+]
+}
+},
+"NEW_E2_Roof": {
+"type": "MESH",
+"parent": "NEW_E2_Root",
+"colls": [
+"NEW_E2"
+],
+"mw": [
+-0.0,
+-1.0,
+0.0,
+50.6,
+1.0,
+-0.0,
+0.0,
+20.7,
+0.0,
+0.0,
+1.0,
+2.036,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Corrugated"
+],
+"mods": [],
+"hide_render": false,
+"data": "NEW_E2_Roof",
+"mesh": {
+"v": 8,
+"f": 6,
+"co": "9e884474e2934850",
+"topo": "29af4e6b9994e5dd",
+"mi": "1681ffc6e046c7af",
+"bbox": [
+0.35,
+-0.85,
+2.555,
+1.75,
+0.02,
+2.76
+]
+}
+},
+"NEW_E2_Root": {
+"type": "EMPTY",
+"parent": null,
+"colls": [
+"NEW_E2"
+],
+"mw": [
+-0.0,
+-1.0,
+0.0,
+50.6,
+1.0,
+-0.0,
+0.0,
+20.7,
+0.0,
+0.0,
+1.0,
+2.036,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": false,
+"data": null
+},
+"NEW_E2_Structure": {
+"type": "MESH",
+"parent": "NEW_E2_Root",
+"colls": [
+"NEW_E2"
+],
+"mw": [
+-0.0,
+-1.0,
+0.0,
+50.6,
+1.0,
+-0.0,
+0.0,
+20.7,
+0.0,
+0.0,
+1.0,
+2.036,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Plinth",
+"NEW_Concrete"
+],
+"mods": [],
+"hide_render": false,
+"data": "NEW_E2_Structure",
+"mesh": {
+"v": 272,
+"f": 204,
+"co": "b6ab6291ac9059a4",
+"topo": "36d415f3373dbaeb",
+"mi": "021951de64ea740b",
+"bbox": [
+-0.02,
+-0.9,
+-1.3235,
+6.25,
+5.9,
+5.9
+]
+}
+},
+"NEW_E2_Walls": {
+"type": "MESH",
+"parent": "NEW_E2_Root",
+"colls": [
+"NEW_E2"
+],
+"mw": [
+-0.0,
+-1.0,
+0.0,
+50.6,
+1.0,
+-0.0,
+0.0,
+20.7,
+0.0,
+0.0,
+1.0,
+2.036,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_PlasterInc_Pink",
+"NEW_Brick"
+],
+"mods": [],
+"hide_render": false,
+"data": "NEW_E2_Walls",
+"mesh": {
+"v": 208,
+"f": 156,
+"co": "1d41ab728df01a0f",
+"topo": "71cefa2c5040fca2",
+"mi": "a5d7dcc55443a5ea",
+"bbox": [
+0.0,
+0.0,
+0.0,
+5.3,
+5.0,
+5.45
+]
+}
+},
+"NEW_S1_Details": {
+"type": "MESH",
+"parent": "NEW_S1_Root",
+"colls": [
+"NEW_S1"
+],
+"mw": [
+-1.0,
+0.0,
+0.0,
+25.1,
+-0.0,
+-1.0,
+0.0,
+7.0,
+0.0,
+0.0,
+1.0,
+0.629,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Metal_Dark",
+"NEW_Concrete",
+"NEW_Tank_Blue",
+"NEW_Cloth_Red",
+"NEW_Cloth_White",
+"NEW_Cloth_Blue",
+"NEW_Cloth_Yellow",
+"NEW_Meter",
+"NEW_PVC"
+],
+"mods": [],
+"hide_render": false,
+"data": "NEW_S1_Details",
+"mesh": {
+"v": 592,
+"f": 428,
+"co": "827d0a8409ffe600",
+"topo": "76a2ad50fc54325c",
+"mi": "1207a3ba47a55701",
+"bbox": [
+0.075,
+-0.7,
+-0.243,
+5.4,
+6.2,
+8.15
+]
+}
+},
+"NEW_S1_Openings": {
+"type": "MESH",
+"parent": "NEW_S1_Root",
+"colls": [
+"NEW_S1"
+],
+"mw": [
+-1.0,
+0.0,
+0.0,
+25.1,
+-0.0,
+-1.0,
+0.0,
+7.0,
+0.0,
+0.0,
+1.0,
+0.629,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Frame_White",
+"NEW_Door_Metal_Blue",
+"NEW_Glass",
+"NEW_Grille",
+"NEW_Concrete_Sill",
+"NEW_Frame_Alu",
+"NEW_Concrete"
+],
+"mods": [],
+"hide_render": false,
+"data": "NEW_S1_Openings",
+"mesh": {
+"v": 1152,
+"f": 864,
+"co": "94919be50d8e378b",
+"topo": "e44e00c8a292bfc3",
+"mi": "cd1f415845d4b0f7",
+"bbox": [
+-0.05,
+-0.05,
+0.0,
+5.35,
+6.45,
+5.15
+]
+}
+},
+"NEW_S1_Roof": {
+"type": "MESH",
+"parent": "NEW_S1_Root",
+"colls": [
+"NEW_S1"
+],
+"mw": [
+-1.0,
+0.0,
+0.0,
+25.1,
+-0.0,
+-1.0,
+0.0,
+7.0,
+0.0,
+0.0,
+1.0,
+0.629,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Brick",
+"NEW_Corrugated"
+],
+"mods": [],
+"hide_render": false,
+"data": "NEW_S1_Roof",
+"mesh": {
+"v": 104,
+"f": 78,
+"co": "042d78c8ee4ebf66",
+"topo": "7fb9a91870e6a03a",
+"mi": "50781e8b5212600d",
+"bbox": [
+0.0,
+0.0,
+5.9,
+5.7,
+6.4,
+8.22
+]
+}
+},
+"NEW_S1_Root": {
+"type": "EMPTY",
+"parent": null,
+"colls": [
+"NEW_S1"
+],
+"mw": [
+-1.0,
+0.0,
+0.0,
+25.1,
+-0.0,
+-1.0,
+0.0,
+7.0,
+0.0,
+0.0,
+1.0,
+0.629,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": false,
+"data": null
+},
+"NEW_S1_Structure": {
+"type": "MESH",
+"parent": "NEW_S1_Root",
+"colls": [
+"NEW_S1"
+],
+"mw": [
+-1.0,
+0.0,
+0.0,
+25.1,
+-0.0,
+-1.0,
+0.0,
+7.0,
+0.0,
+0.0,
+1.0,
+0.629,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Plinth",
+"NEW_Concrete"
+],
+"mods": [],
+"hide_render": false,
+"data": "NEW_S1_Structure",
+"mesh": {
+"v": 56,
+"f": 42,
+"co": "6b3672e7d0354acd",
+"topo": "1dcb51c86214180f",
+"mi": "d4693a850cec7ef7",
+"bbox": [
+-0.02,
+-0.7,
+-1.158,
+5.72,
+6.42,
+6.12
+]
+}
+},
+"NEW_S1_Walls": {
+"type": "MESH",
+"parent": "NEW_S1_Root",
+"colls": [
+"NEW_S1"
+],
+"mw": [
+-1.0,
+0.0,
+0.0,
+25.1,
+-0.0,
+-1.0,
+0.0,
+7.0,
+0.0,
+0.0,
+1.0,
+0.629,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_PlasterInc_Coral",
+"NEW_Brick",
+"NEW_PlasterOld_Coral"
+],
+"mods": [],
+"hide_render": false,
+"data": "NEW_S1_Walls",
+"mesh": {
+"v": 360,
+"f": 270,
+"co": "1bfaeb8737c428ff",
+"topo": "7f58fc66c4f45676",
+"mi": "f7cf3663161f1048",
+"bbox": [
+0.0,
+0.0,
+0.0,
+5.7,
+6.4,
+5.75
+]
+}
+},
+"NEW_S2_Details": {
+"type": "MESH",
+"parent": "NEW_S2_Root",
+"colls": [
+"NEW_S2"
+],
+"mw": [
+-1.0,
+0.0,
+0.0,
+19.4,
+-0.0,
+-1.0,
+0.0,
+7.6,
+0.0,
+0.0,
+1.0,
+0.772,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Concrete",
+"NEW_Tank_Blue",
+"NEW_Rebar",
+"NEW_Metal_Dark",
+"NEW_Cloth_Red",
+"NEW_Cloth_White",
+"NEW_Cloth_Blue",
+"NEW_Cloth_Yellow",
+"NEW_Meter",
+"NEW_PVC",
+"NEW_Sign_Board"
+],
+"mods": [],
+"hide_render": false,
+"data": "NEW_S2_Details",
+"mesh": {
+"v": 632,
+"f": 458,
+"co": "327175f0aead4601",
+"topo": "42872b8841b545a9",
+"mi": "d89f75d7f9e4342b",
+"bbox": [
+0.037,
+-0.1,
+-0.1313,
+6.3,
+6.463,
+4.75
+]
+}
+},
+"NEW_S2_Openings": {
+"type": "MESH",
+"parent": "NEW_S2_Root",
+"colls": [
+"NEW_S2"
+],
+"mw": [
+-1.0,
+0.0,
+0.0,
+19.4,
+-0.0,
+-1.0,
+0.0,
+7.6,
+0.0,
+0.0,
+1.0,
+0.772,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Frame_White",
+"NEW_Shutter_Steel",
+"NEW_Door_Wood",
+"NEW_Grille",
+"NEW_Glass",
+"NEW_Concrete_Sill"
+],
+"mods": [],
+"hide_render": false,
+"data": "NEW_S2_Openings",
+"mesh": {
+"v": 624,
+"f": 468,
+"co": "2948b90078e81b96",
+"topo": "ab413cc291a8c227",
+"mi": "b65492f2abb01840",
+"bbox": [
+0.4,
+-0.12,
+0.0,
+5.45,
+6.55,
+2.52
+]
+}
+},
+"NEW_S2_Roof": {
+"type": "MESH",
+"parent": "NEW_S2_Root",
+"colls": [
+"NEW_S2"
+],
+"mw": [
+-1.0,
+0.0,
+0.0,
+19.4,
+-0.0,
+-1.0,
+0.0,
+7.6,
+0.0,
+0.0,
+1.0,
+0.772,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Brick"
+],
+"mods": [],
+"hide_render": false,
+"data": "NEW_S2_Roof",
+"mesh": {
+"v": 104,
+"f": 78,
+"co": "93c656f88b19ddb1",
+"topo": "7fb9a91870e6a03a",
+"mi": "8b12b848f1cc13d4",
+"bbox": [
+0.0,
+0.0,
+2.95,
+5.4,
+6.5,
+3.5
+]
+}
+},
+"NEW_S2_Root": {
+"type": "EMPTY",
+"parent": null,
+"colls": [
+"NEW_S2"
+],
+"mw": [
+-1.0,
+0.0,
+0.0,
+19.4,
+-0.0,
+-1.0,
+0.0,
+7.6,
+0.0,
+0.0,
+1.0,
+0.772,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": false,
+"data": null
+},
+"NEW_S2_Sign_PTBR": {
+"type": "FONT",
+"parent": "NEW_S2_Root",
+"colls": [
+"NEW_S2"
+],
+"mw": [
+-1.0,
+-0.0,
+-0.0,
+17.82,
+-0.0,
+0.0,
+1.0,
+7.69,
+0.0,
+1.0,
+-0.0,
+3.392,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Sign_Text"
+],
+"mods": [],
+"hide_render": false,
+"data": "SIGN_S2",
+"text": {
+"body": "BAR DA TIA",
+"size": 0.26,
+"extrude": 0.01
+}
+},
+"NEW_S2_Structure": {
+"type": "MESH",
+"parent": "NEW_S2_Root",
+"colls": [
+"NEW_S2"
+],
+"mw": [
+-1.0,
+0.0,
+0.0,
+19.4,
+-0.0,
+-1.0,
+0.0,
+7.6,
+0.0,
+0.0,
+1.0,
+0.772,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Plinth",
+"NEW_Concrete"
+],
+"mods": [],
+"hide_render": false,
+"data": "NEW_S2_Structure",
+"mesh": {
+"v": 224,
+"f": 168,
+"co": "163956c7f4c4b362",
+"topo": "9b3dbcde39fc5f60",
+"mi": "d8cbbeafecb67c7c",
+"bbox": [
+-0.02,
+-0.3,
+-1.0896,
+6.3,
+6.52,
+3.3
+]
+}
+},
+"NEW_S2_Walls": {
+"type": "MESH",
+"parent": "NEW_S2_Root",
+"colls": [
+"NEW_S2"
+],
+"mw": [
+-1.0,
+0.0,
+0.0,
+19.4,
+-0.0,
+-1.0,
+0.0,
+7.6,
+0.0,
+0.0,
+1.0,
+0.772,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_PlasterOld_White",
+"NEW_Brick",
+"NEW_PlasterInc_Grey"
+],
+"mods": [],
+"hide_render": false,
+"data": "NEW_S2_Walls",
+"mesh": {
+"v": 136,
+"f": 102,
+"co": "d132363e4925f782",
+"topo": "44dc8a08a4cb303e",
+"mi": "46c94e96074115de",
+"bbox": [
+0.0,
+0.0,
+0.0,
+5.4,
+6.5,
+2.8
+]
+}
+},
+"NEW_S3_Details": {
+"type": "MESH",
+"parent": "NEW_S3_Root",
+"colls": [
+"NEW_S3"
+],
+"mw": [
+-1.0,
+0.0,
+0.0,
+35.0,
+-0.0,
+-1.0,
+0.0,
+7.7,
+0.0,
+0.0,
+1.0,
+0.533,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Concrete",
+"NEW_Tank_Blue",
+"NEW_Rebar",
+"NEW_Metal_Dark",
+"NEW_Cloth_Red",
+"NEW_Cloth_White",
+"NEW_Cloth_Blue",
+"NEW_Cloth_Yellow",
+"NEW_Meter",
+"NEW_PVC"
+],
+"mods": [],
+"hide_render": false,
+"data": "NEW_S3_Details",
+"mesh": {
+"v": 696,
+"f": 506,
+"co": "0a5c37d1aa2e8e63",
+"topo": "5a7874fe7d575e0b",
+"mi": "04803f76bb84375b",
+"bbox": [
+-0.95,
+-0.8,
+-0.1315,
+6.163,
+6.463,
+9.8
+]
+}
+},
+"NEW_S3_Openings": {
+"type": "MESH",
+"parent": "NEW_S3_Root",
+"colls": [
+"NEW_S3"
+],
+"mw": [
+-1.0,
+0.0,
+0.0,
+35.0,
+-0.0,
+-1.0,
+0.0,
+7.7,
+0.0,
+0.0,
+1.0,
+0.533,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Frame_Wood",
+"NEW_Door_Wood",
+"NEW_Grille",
+"NEW_Glass",
+"NEW_Concrete_Sill",
+"NEW_Frame_Alu",
+"NEW_Concrete",
+"NEW_Door_Metal_Maroon",
+"NEW_Door_Metal_Grey"
+],
+"mods": [],
+"hide_render": false,
+"data": "NEW_S3_Openings",
+"mesh": {
+"v": 1544,
+"f": 1158,
+"co": "58a3fe21f1d5458c",
+"topo": "764ed9d31e69e370",
+"mi": "df54c86f76b343ae",
+"bbox": [
+-0.05,
+-0.05,
+0.0,
+6.25,
+6.55,
+8.1
+]
+}
+},
+"NEW_S3_Roof": {
+"type": "MESH",
+"parent": "NEW_S3_Root",
+"colls": [
+"NEW_S3"
+],
+"mw": [
+-1.0,
+0.0,
+0.0,
+35.0,
+-0.0,
+-1.0,
+0.0,
+7.7,
+0.0,
+0.0,
+1.0,
+0.533,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Brick",
+"NEW_Corrugated"
+],
+"mods": [],
+"hide_render": false,
+"data": "NEW_S3_Roof",
+"mesh": {
+"v": 64,
+"f": 48,
+"co": "5c520e33e439441a",
+"topo": "c94bf5aed046ddd8",
+"mi": "1c01e4beb7f4976c",
+"bbox": [
+0.0,
+-0.85,
+2.555,
+6.2,
+3.0,
+6.8
+]
+}
+},
+"NEW_S3_Root": {
+"type": "EMPTY",
+"parent": null,
+"colls": [
+"NEW_S3"
+],
+"mw": [
+-1.0,
+0.0,
+0.0,
+35.0,
+-0.0,
+-1.0,
+0.0,
+7.7,
+0.0,
+0.0,
+1.0,
+0.533,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": false,
+"data": null
+},
+"NEW_S3_Structure": {
+"type": "MESH",
+"parent": "NEW_S3_Root",
+"colls": [
+"NEW_S3"
+],
+"mw": [
+-1.0,
+0.0,
+0.0,
+35.0,
+-0.0,
+-1.0,
+0.0,
+7.7,
+0.0,
+0.0,
+1.0,
+0.533,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Plinth",
+"NEW_Concrete"
+],
+"mods": [],
+"hide_render": false,
+"data": "NEW_S3_Structure",
+"mesh": {
+"v": 288,
+"f": 216,
+"co": "30bf066c75c4db79",
+"topo": "af077f48bd3dbe43",
+"mi": "0fb5d51718983154",
+"bbox": [
+-0.95,
+-0.3,
+-1.1188,
+6.22,
+6.52,
+8.85
+]
+}
+},
+"NEW_S3_Walls": {
+"type": "MESH",
+"parent": "NEW_S3_Root",
+"colls": [
+"NEW_S3"
+],
+"mw": [
+-1.0,
+0.0,
+0.0,
+35.0,
+-0.0,
+-1.0,
+0.0,
+7.7,
+0.0,
+0.0,
+1.0,
+0.533,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_PlasterOld_Blue",
+"NEW_PlasterInc_Blue",
+"NEW_Brick"
+],
+"mods": [],
+"hide_render": false,
+"data": "NEW_S3_Walls",
+"mesh": {
+"v": 520,
+"f": 390,
+"co": "a10a8d2968e61fe4",
+"topo": "44cf720105ee44df",
+"mi": "3353dcdc1fcd6912",
+"bbox": [
+0.0,
+0.0,
+0.0,
+6.2,
+6.5,
+8.4
+]
+}
+},
+"NEW_S4_Details": {
+"type": "MESH",
+"parent": "NEW_S4_Root",
+"colls": [
+"NEW_S4"
+],
+"mw": [
+-1.0,
+0.0,
+0.0,
+41.45,
+-0.0,
+-1.0,
+0.0,
+6.9,
+0.0,
+0.0,
+1.0,
+0.518,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Meter",
+"NEW_PVC",
+"NEW_Metal_Dark",
+"NEW_Concrete",
+"NEW_Tank_Blue"
+],
+"mods": [],
+"hide_render": false,
+"data": "NEW_S4_Details",
+"mesh": {
+"v": 184,
+"f": 122,
+"co": "cc49f8b6b51b7c3f",
+"topo": "8cf28fd0901c7cd5",
+"mi": "0239426e47978fa9",
+"bbox": [
+-1.55,
+-0.8,
+-0.7529,
+5.1,
+5.2,
+4.4
+]
+}
+},
+"NEW_S4_Openings": {
+"type": "MESH",
+"parent": "NEW_S4_Root",
+"colls": [
+"NEW_S4"
+],
+"mw": [
+-1.0,
+0.0,
+0.0,
+41.45,
+-0.0,
+-1.0,
+0.0,
+6.9,
+0.0,
+0.0,
+1.0,
+0.518,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Frame_Wood",
+"NEW_Door_Metal_Green",
+"NEW_Glass",
+"NEW_Grille",
+"NEW_Concrete_Sill",
+"NEW_Frame_Alu",
+"NEW_Concrete"
+],
+"mods": [],
+"hide_render": false,
+"data": "NEW_S4_Openings",
+"mesh": {
+"v": 976,
+"f": 732,
+"co": "7dd1e5e6639eb25a",
+"topo": "571d0d2e47f426b8",
+"mi": "0bc493be45140153",
+"bbox": [
+-0.05,
+-0.05,
+0.0,
+4.45,
+5.65,
+5.15
+]
+}
+},
+"NEW_S4_Roof": {
+"type": "MESH",
+"parent": "NEW_S4_Root",
+"colls": [
+"NEW_S4"
+],
+"mw": [
+-1.0,
+0.0,
+0.0,
+41.45,
+-0.0,
+-1.0,
+0.0,
+6.9,
+0.0,
+0.0,
+1.0,
+0.518,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Wood",
+"NEW_Corrugated"
+],
+"mods": [],
+"hide_render": false,
+"data": "NEW_S4_Roof",
+"mesh": {
+"v": 344,
+"f": 258,
+"co": "a17790aeade427a2",
+"topo": "57e19f0a4872f18f",
+"mi": "91ec256e286ea39e",
+"bbox": [
+-0.12,
+-0.85,
+2.555,
+5.52,
+5.85,
+6.2464
+]
+}
+},
+"NEW_S4_Root": {
+"type": "EMPTY",
+"parent": null,
+"colls": [
+"NEW_S4"
+],
+"mw": [
+-1.0,
+0.0,
+0.0,
+41.45,
+-0.0,
+-1.0,
+0.0,
+6.9,
+0.0,
+0.0,
+1.0,
+0.518,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": false,
+"data": null
+},
+"NEW_S4_Structure": {
+"type": "MESH",
+"parent": "NEW_S4_Root",
+"colls": [
+"NEW_S4"
+],
+"mw": [
+-1.0,
+0.0,
+0.0,
+41.45,
+-0.0,
+-1.0,
+0.0,
+6.9,
+0.0,
+0.0,
+1.0,
+0.518,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Plinth",
+"NEW_Concrete"
+],
+"mods": [],
+"hide_render": false,
+"data": "NEW_S4_Structure",
+"mesh": {
+"v": 24,
+"f": 18,
+"co": "c3e2e73790db9036",
+"topo": "a2e6da6648930d85",
+"mi": "6d8c350c4e851cdd",
+"bbox": [
+-0.02,
+-0.3,
+-1.076,
+5.42,
+5.62,
+2.95
+]
+}
+},
+"NEW_S4_Walls": {
+"type": "MESH",
+"parent": "NEW_S4_Root",
+"colls": [
+"NEW_S4"
+],
+"mw": [
+-1.0,
+0.0,
+0.0,
+41.45,
+-0.0,
+-1.0,
+0.0,
+6.9,
+0.0,
+0.0,
+1.0,
+0.518,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_PlasterOld_White",
+"NEW_Brick",
+"NEW_PlasterInc_Grey"
+],
+"mods": [],
+"hide_render": false,
+"data": "NEW_S4_Walls",
+"mesh": {
+"v": 316,
+"f": 238,
+"co": "c91488cdf11cbebf",
+"topo": "a1c5c120c618ab55",
+"mi": "1ffb43b26a61b134",
+"bbox": [
+0.0,
+0.0,
+0.0,
+5.4,
+5.6,
+6.15
+]
+}
+},
+"NEW_W1_Details": {
+"type": "MESH",
+"parent": "NEW_W1_Root",
+"colls": [
+"NEW_W1"
+],
+"mw": [
+-0.0,
+1.0,
+0.0,
+16.9,
+-1.0,
+-0.0,
+0.0,
+25.0,
+0.0,
+0.0,
+1.0,
+1.997,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Metal_Dark",
+"NEW_Concrete",
+"NEW_Tank_Blue",
+"NEW_Cloth_Red",
+"NEW_Cloth_White",
+"NEW_Cloth_Blue",
+"NEW_Cloth_Yellow",
+"NEW_Meter",
+"NEW_PVC"
+],
+"mods": [],
+"hide_render": false,
+"data": "NEW_W1_Details",
+"mesh": {
+"v": 296,
+"f": 206,
+"co": "4ac01cde2c34d024",
+"topo": "2028f0d709fd5a10",
+"mi": "942daeb673524291",
+"bbox": [
+0.22,
+-0.8,
+-0.5709,
+5.925,
+3.52,
+7.7
+]
+}
+},
+"NEW_W1_Openings": {
+"type": "MESH",
+"parent": "NEW_W1_Root",
+"colls": [
+"NEW_W1"
+],
+"mw": [
+-0.0,
+1.0,
+0.0,
+16.9,
+-1.0,
+-0.0,
+0.0,
+25.0,
+0.0,
+0.0,
+1.0,
+1.997,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Frame_Alu",
+"NEW_Door_Metal_Green",
+"NEW_Glass",
+"NEW_Grille",
+"NEW_Concrete_Sill",
+"NEW_Concrete"
+],
+"mods": [],
+"hide_render": false,
+"data": "NEW_W1_Openings",
+"mesh": {
+"v": 1000,
+"f": 750,
+"co": "c898969ec19e1b18",
+"topo": "923371a1a99e7502",
+"mi": "6141da066975dade",
+"bbox": [
+0.4,
+-0.05,
+0.0,
+6.05,
+4.35,
+5.15
+]
+}
+},
+"NEW_W1_Roof": {
+"type": "MESH",
+"parent": "NEW_W1_Root",
+"colls": [
+"NEW_W1"
+],
+"mw": [
+-0.0,
+1.0,
+0.0,
+16.9,
+-1.0,
+-0.0,
+0.0,
+25.0,
+0.0,
+0.0,
+1.0,
+1.997,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Brick",
+"NEW_Corrugated"
+],
+"mods": [],
+"hide_render": false,
+"data": "NEW_W1_Roof",
+"mesh": {
+"v": 96,
+"f": 72,
+"co": "10809624d693c708",
+"topo": "0691048af27e8f8a",
+"mi": "1e4b0fd5e61dce4f",
+"bbox": [
+0.0,
+-0.85,
+2.555,
+6.0,
+4.3,
+6.85
+]
+}
+},
+"NEW_W1_Root": {
+"type": "EMPTY",
+"parent": null,
+"colls": [
+"NEW_W1"
+],
+"mw": [
+-0.0,
+1.0,
+0.0,
+16.9,
+-1.0,
+-0.0,
+0.0,
+25.0,
+0.0,
+0.0,
+1.0,
+1.997,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": false,
+"data": null
+},
+"NEW_W1_Structure": {
+"type": "MESH",
+"parent": "NEW_W1_Root",
+"colls": [
+"NEW_W1"
+],
+"mw": [
+-0.0,
+1.0,
+0.0,
+16.9,
+-1.0,
+-0.0,
+0.0,
+25.0,
+0.0,
+0.0,
+1.0,
+1.997,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Plinth",
+"NEW_Concrete"
+],
+"mods": [],
+"hide_render": false,
+"data": "NEW_W1_Structure",
+"mesh": {
+"v": 48,
+"f": 36,
+"co": "2080147ba2b52ad5",
+"topo": "c3d636452638467c",
+"mi": "092a71f63d66b9dd",
+"bbox": [
+-0.02,
+-0.6,
+-0.8755,
+6.02,
+4.32,
+6.12
+]
+}
+},
+"NEW_W1_Walls": {
+"type": "MESH",
+"parent": "NEW_W1_Root",
+"colls": [
+"NEW_W1"
+],
+"mw": [
+-0.0,
+1.0,
+0.0,
+16.9,
+-1.0,
+-0.0,
+0.0,
+25.0,
+0.0,
+0.0,
+1.0,
+1.997,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_PlasterInc_Sage",
+"NEW_Brick"
+],
+"mods": [],
+"hide_render": false,
+"data": "NEW_W1_Walls",
+"mesh": {
+"v": 320,
+"f": 240,
+"co": "10f9a52b936b5141",
+"topo": "46985a0a233d91d0",
+"mi": "bd024d479e0f5086",
+"bbox": [
+0.0,
+0.0,
+0.0,
+6.0,
+4.3,
+5.75
+]
+}
+},
+"NEW_W2_Details": {
+"type": "MESH",
+"parent": "NEW_W2_Root",
+"colls": [
+"NEW_W2"
+],
+"mw": [
+-0.0,
+1.0,
+0.0,
+16.8,
+-1.0,
+-0.0,
+0.0,
+31.0,
+0.0,
+0.0,
+1.0,
+2.502,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Metal_Dark",
+"NEW_Concrete",
+"NEW_Tank_Blue",
+"NEW_Meter",
+"NEW_PVC"
+],
+"mods": [],
+"hide_render": false,
+"data": "NEW_W2_Details",
+"mesh": {
+"v": 456,
+"f": 326,
+"co": "1abd853ac90d47f6",
+"topo": "57fb7abd786e144f",
+"mi": "9374ce3b23b8e1bf",
+"bbox": [
+0.075,
+-0.8,
+-0.1276,
+3.6,
+4.006,
+9.25
+]
+}
+},
+"NEW_W2_Openings": {
+"type": "MESH",
+"parent": "NEW_W2_Root",
+"colls": [
+"NEW_W2"
+],
+"mw": [
+-0.0,
+1.0,
+0.0,
+16.8,
+-1.0,
+-0.0,
+0.0,
+31.0,
+0.0,
+0.0,
+1.0,
+2.502,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Frame_Wood",
+"NEW_Door_Wood",
+"NEW_Grille",
+"NEW_Glass",
+"NEW_Concrete_Sill",
+"NEW_Door_Metal_Grey",
+"NEW_Frame_Alu"
+],
+"mods": [],
+"hide_render": false,
+"data": "NEW_W2_Openings",
+"mesh": {
+"v": 976,
+"f": 732,
+"co": "d390e42e342af03e",
+"topo": "571d0d2e47f426b8",
+"mi": "0e3be6b2855524f7",
+"bbox": [
+-0.05,
+-0.05,
+0.0,
+5.05,
+4.45,
+8.0
+]
+}
+},
+"NEW_W2_Roof": {
+"type": "MESH",
+"parent": "NEW_W2_Root",
+"colls": [
+"NEW_W2"
+],
+"mw": [
+-0.0,
+1.0,
+0.0,
+16.8,
+-1.0,
+-0.0,
+0.0,
+31.0,
+0.0,
+0.0,
+1.0,
+2.502,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_PlasterInc_Ochre",
+"NEW_Concrete_Sill",
+"NEW_Corrugated"
+],
+"mods": [],
+"hide_render": false,
+"data": "NEW_W2_Roof",
+"mesh": {
+"v": 168,
+"f": 126,
+"co": "b7ecc861cce1bb33",
+"topo": "cc5d702bb500e9cd",
+"mi": "07320fb61341492d",
+"bbox": [
+-0.15,
+-0.025,
+5.9,
+6.025,
+4.5,
+8.545
+]
+}
+},
+"NEW_W2_Root": {
+"type": "EMPTY",
+"parent": null,
+"colls": [
+"NEW_W2"
+],
+"mw": [
+-0.0,
+1.0,
+0.0,
+16.8,
+-1.0,
+-0.0,
+0.0,
+31.0,
+0.0,
+0.0,
+1.0,
+2.502,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": false,
+"data": null
+},
+"NEW_W2_Structure": {
+"type": "MESH",
+"parent": "NEW_W2_Root",
+"colls": [
+"NEW_W2"
+],
+"mw": [
+-0.0,
+1.0,
+0.0,
+16.8,
+-1.0,
+-0.0,
+0.0,
+31.0,
+0.0,
+0.0,
+1.0,
+2.502,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_Plinth",
+"NEW_Concrete"
+],
+"mods": [],
+"hide_render": false,
+"data": "NEW_W2_Structure",
+"mesh": {
+"v": 56,
+"f": 42,
+"co": "15934ac22b833fa8",
+"topo": "1dcb51c86214180f",
+"mi": "d4693a850cec7ef7",
+"bbox": [
+-0.02,
+-0.8,
+-0.9169,
+6.02,
+4.42,
+8.3
+]
+}
+},
+"NEW_W2_Walls": {
+"type": "MESH",
+"parent": "NEW_W2_Root",
+"colls": [
+"NEW_W2"
+],
+"mw": [
+-0.0,
+1.0,
+0.0,
+16.8,
+-1.0,
+-0.0,
+0.0,
+31.0,
+0.0,
+0.0,
+1.0,
+2.502,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"NEW_PlasterOld_Ochre",
+"NEW_PlasterInc_Ochre",
+"NEW_Brick"
+],
+"mods": [],
+"hide_render": false,
+"data": "NEW_W2_Walls",
+"mesh": {
+"v": 352,
+"f": 264,
+"co": "9c8ae296e0ce332e",
+"topo": "c8f4c33bafac3c39",
+"mi": "8affad9226445a37",
+"bbox": [
+0.0,
+0.0,
+0.0,
+6.0,
+4.4,
+8.2
+]
+}
+},
+"PROP_Electrical_Cable_Black": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"17_Electrical_Network"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Cable_Black"
+],
+"mods": [],
+"hide_render": false,
+"data": "PROP_Electrical_Cable_Black_mesh",
+"mesh": {
+"v": 5640,
+"f": 5828,
+"co": "06d911100df376c8",
+"topo": "151b18624e8403d4",
+"mi": "9de88049f07359fc",
+"bbox": [
+0.5931,
+1.1891,
+2.6166,
+14.5112,
+11.9985,
+6.3602
+],
+"uv": "810d6e947aca0466"
+}
+},
+"PROP_Passage_Cable_Black": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"16_Street_Props"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Cable_Black"
+],
+"mods": [],
+"hide_render": false,
+"data": "PROP_Passage_Cable_Black_mesh",
+"mesh": {
+"v": 360,
+"f": 372,
+"co": "bab07317917f8a05",
+"topo": "89f640142d89e8a2",
+"mi": "5721b26329541355",
+"bbox": [
+7.9996,
+8.7946,
+5.2143,
+10.4004,
+8.8054,
+5.3055
+],
+"uv": "277344f94a9b794f"
+}
+},
+"PROP_Passage_Concrete_Gray": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"16_Street_Props"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Concrete_Cast"
+],
+"mods": [],
+"hide_render": false,
+"data": "PROP_Passage_Concrete_Gray_mesh",
+"mesh": {
+"v": 96,
+"f": 104,
+"co": "f4aa953dcc5361fe",
+"topo": "47f176ccc5407000",
+"mi": "c7ea739796f77dea",
+"bbox": [
+3.005,
+11.045,
+0.005,
+3.815,
+11.235,
+0.395
+],
+"uv": "4ee8f2aa829928b6"
+}
+},
+"PROP_Passage_Fabric_Blue": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"16_Street_Props"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Fabric_Blue"
+],
+"mods": [],
+"hide_render": false,
+"data": "PROP_Passage_Fabric_Blue_mesh",
+"mesh": {
+"v": 24,
+"f": 26,
+"co": "f31f598fd971f131",
+"topo": "ef55a141700b8e0a",
+"mi": "3189de1ff1f8afed",
+"bbox": [
+9.7,
+8.794,
+4.59,
+10.1,
+8.806,
+5.24
+],
+"uv": "3b5cec0d7c581e6e"
+}
+},
+"PROP_Passage_Fabric_Red": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"16_Street_Props"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Fabric_Red"
+],
+"mods": [],
+"hide_render": false,
+"data": "PROP_Passage_Fabric_Red_mesh",
+"mesh": {
+"v": 24,
+"f": 26,
+"co": "d91c9a23e33a037b",
+"topo": "ef55a141700b8e0a",
+"mi": "3189de1ff1f8afed",
+"bbox": [
+8.475,
+8.794,
+4.64,
+8.925,
+8.806,
+5.24
+],
+"uv": "825a696edf808efd"
+}
+},
+"PROP_Passage_Galvanized_Steel": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"16_Street_Props"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Metal_Galvanized"
+],
+"mods": [],
+"hide_render": false,
+"data": "PROP_Passage_Galvanized_Steel_mesh",
+"mesh": {
+"v": 60,
+"f": 62,
+"co": "c848148f414beb41",
+"topo": "cb0531574d014488",
+"mi": "2f2c09c2e2f5d902",
+"bbox": [
+12.2437,
+9.3433,
+0.6,
+12.3563,
+9.4567,
+0.7
+],
+"uv": "797832e50526b6c0"
+}
+},
+"PROP_Passage_Plastic_Blue": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"16_Street_Props"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Plastic_Blue"
+],
+"mods": [],
+"hide_render": false,
+"data": "PROP_Passage_Plastic_Blue_mesh",
+"mesh": {
+"v": 60,
+"f": 62,
+"co": "8a682966c3353ed9",
+"topo": "cb0531574d014488",
+"mi": "2f2c09c2e2f5d902",
+"bbox": [
+2.3202,
+11.5771,
+0.0,
+2.6798,
+11.9501,
+0.32
+],
+"uv": "3bab823a2a6d62f1"
+}
+},
+"PROP_Passage_Plastic_White": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"16_Street_Props"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Plastic_OffWhite"
+],
+"mods": [],
+"hide_render": false,
+"data": "PROP_Passage_Plastic_White_mesh",
+"mesh": {
+"v": 84,
+"f": 88,
+"co": "e80f681278eae85c",
+"topo": "2aa691c80a442d18",
+"mi": "c1eb90438323ae0a",
+"bbox": [
+2.77,
+8.794,
+0.0,
+9.55,
+11.9949,
+5.24
+],
+"uv": "efa5836c43a93b04"
+}
+},
+"PROP_Passage_Rust_Metal": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"16_Street_Props"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Metal_Rust"
+],
+"mods": [],
+"hide_render": false,
+"data": "PROP_Passage_Rust_Metal_mesh",
+"mesh": {
+"v": 60,
+"f": 62,
+"co": "0776bd829ea34589",
+"topo": "cb0531574d014488",
+"mi": "2f2c09c2e2f5d902",
+"bbox": [
+12.1478,
+9.2425,
+0.0,
+12.4522,
+9.5575,
+0.6
+],
+"uv": "9c9519590b0cf96f"
+}
+},
+"PROP_Passage_Wood_Weathered": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"16_Street_Props"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Wood_Weathered"
+],
+"mods": [],
+"hide_render": false,
+"data": "PROP_Passage_Wood_Weathered_mesh",
+"mesh": {
+"v": 24,
+"f": 26,
+"co": "956dfeb8e9ddda3a",
+"topo": "ef55a141700b8e0a",
+"mi": "3189de1ff1f8afed",
+"bbox": [
+13.9798,
+9.247,
+0.0,
+14.6202,
+9.753,
+0.4
+],
+"uv": "f5947306ec002797"
+}
+},
+"PROP_Plaza_TreeBench": {
+"type": "MESH",
+"parent": null,
+"colls": [
+"PROTECTED_StageA_v3_Layout"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"BO_TreeTrunk",
+"BO_TreeLeaf",
+"BO_Wood",
+"BO_Column"
+],
+"mods": [],
+"hide_render": false,
+"data": "PROP_Plaza_TreeBench",
+"mesh": {
+"v": 132,
+"f": 48,
+"co": "13c796b0a250e5f3",
+"topo": "67a2c198b9fe2c82",
+"mi": "4542b173cfffc930",
+"bbox": [
+26.2111,
+30.2987,
+2.6539,
+33.4,
+33.7013,
+9.0539
+]
+}
+},
+"PROP_Street_Brick_Red": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"16_Street_Props"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Brick_Ceramic"
+],
+"mods": [],
+"hide_render": false,
+"data": "PROP_Street_Brick_Red_mesh",
+"mesh": {
+"v": 72,
+"f": 78,
+"co": "7dda7c66da019c5c",
+"topo": "2ba97028a376350c",
+"mi": "8b12b848f1cc13d4",
+"bbox": [
+9.285,
+1.9346,
+0.0,
+9.8238,
+2.155,
+0.14
+],
+"uv": "c5c0aa9917c280d2"
+}
+},
+"PROP_Street_Chair_Plastic_Red": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"16_Street_Props"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Plastic_Red"
+],
+"mods": [],
+"hide_render": false,
+"data": "PROP_Street_Chair_Plastic_Red_mesh",
+"mesh": {
+"v": 144,
+"f": 156,
+"co": "d9548eb79512b3f4",
+"topo": "9731b1c91a008984",
+"mi": "e0e2d4e5fd76889a",
+"bbox": [
+14.39,
+3.035,
+0.0,
+14.81,
+3.46,
+0.88
+],
+"uv": "503a4ab22f76985c"
+}
+},
+"PROP_Street_Concrete_Gray": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"16_Street_Props"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Concrete_Cast"
+],
+"mods": [],
+"hide_render": false,
+"data": "PROP_Street_Concrete_Gray_mesh",
+"mesh": {
+"v": 120,
+"f": 130,
+"co": "a493b496b62a38ef",
+"topo": "15150840c7ca7410",
+"mi": "4f489a3151ae59c9",
+"bbox": [
+0.0,
+1.14,
+0.0,
+15.0,
+3.35,
+7.2
+],
+"uv": "f08e6c42d36f7b46"
+}
+},
+"PROP_Street_Plastic_White": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"16_Street_Props"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Plastic_OffWhite"
+],
+"mods": [],
+"hide_render": false,
+"data": "PROP_Street_Plastic_White_mesh",
+"mesh": {
+"v": 60,
+"f": 62,
+"co": "084e5b40a5addb0f",
+"topo": "cb0531574d014488",
+"mi": "2f2c09c2e2f5d902",
+"bbox": [
+10.5201,
+3.1633,
+0.0,
+10.8799,
+3.5367,
+0.3
+],
+"uv": "79de08d0138cf0fc"
+}
+},
+"PROP_Street_Rust_Metal": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"16_Street_Props"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Metal_Rust"
+],
+"mods": [],
+"hide_render": false,
+"data": "PROP_Street_Rust_Metal_mesh",
+"mesh": {
+"v": 60,
+"f": 62,
+"co": "d93c5303475423b4",
+"topo": "cb0531574d014488",
+"mi": "2f2c09c2e2f5d902",
+"bbox": [
+2.2337,
+2.8225,
+0.0,
+2.7663,
+3.3775,
+0.9
+],
+"uv": "439e4990f94086a6"
+}
+},
+"PROP_Street_Tire_Rubber": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"16_Street_Props"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Rubber_Black"
+],
+"mods": [],
+"hide_render": false,
+"data": "PROP_Street_Tire_Rubber_mesh",
+"mesh": {
+"v": 180,
+"f": 186,
+"co": "dd35539918047e7b",
+"topo": "8d1ca62f17279293",
+"mi": "809457c05fe696f5",
+"bbox": [
+12.6862,
+1.6725,
+0.0,
+13.3138,
+2.3275,
+0.6
+],
+"uv": "a41b41a52551ceb4"
+}
+},
+"PROP_Street_Wood_Weathered": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"16_Street_Props"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Wood_Weathered"
+],
+"mods": [],
+"hide_render": false,
+"data": "PROP_Street_Wood_Weathered_mesh",
+"mesh": {
+"v": 48,
+"f": 52,
+"co": "3786ef0074d2f5b0",
+"topo": "676ab685c9122403",
+"mi": "905a0b9a5456ee96",
+"bbox": [
+1.95,
+2.95,
+0.0,
+2.5915,
+3.4656,
+0.79
+],
+"uv": "078399bf85f7abf2"
+}
+},
+"SIGN_M1_AguaGelada": {
+"type": "MESH",
+"parent": null,
+"colls": [
+"PROTECTED_StageA_v3_Layout"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+41.1,
+0.0,
+-0.0,
+-1.0,
+12.28,
+0.0,
+1.0,
+-0.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"BO_SignText"
+],
+"mods": [],
+"hide_render": false,
+"data": "SIGN_M1_AguaGelada",
+"mesh": {
+"v": 5144,
+"f": 3854,
+"co": "fc1b3efcdb6a1d9d",
+"topo": "256cb69d4798e8c3",
+"mi": "fabc7187d0678982",
+"bbox": [
+-0.5267,
+-0.1166,
+-0.03,
+0.5232,
+0.1263,
+0.03
+],
+"uv": "44e000a6a926a18f"
+}
+},
+"SIGN_M1_Mercadinho": {
+"type": "MESH",
+"parent": null,
+"colls": [
+"PROTECTED_StageA_v3_Layout"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+42.9,
+0.0,
+-0.0,
+-1.0,
+12.27,
+0.0,
+1.0,
+-0.0,
+4.25,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"BO_SignText"
+],
+"mods": [],
+"hide_render": false,
+"data": "SIGN_M1_Mercadinho",
+"mesh": {
+"v": 1624,
+"f": 1194,
+"co": "5b92e30c60874c97",
+"topo": "2c1ba8ea93a1b88f",
+"mi": "3d1e82c7bcce8ae0",
+"bbox": [
+-1.7729,
+-0.17,
+-0.03,
+1.7883,
+0.2151,
+0.03
+],
+"uv": "bb8fd99e7072edc3"
+}
+},
+"SIGN_PTBR_Armarinho": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"19_Signage_PTBR"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+33.5608,
+0.0,
+-0.0,
+-1.0,
+17.555,
+0.0,
+1.0,
+-0.0,
+4.8905,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Sign_Text_Cream"
+],
+"mods": [],
+"hide_render": false,
+"data": "SIGN_PTBR_Armarinho_curve",
+"mesh": {
+"v": 2656,
+"f": 1964,
+"co": "4e610aee4befff28",
+"topo": "735940e6dab82829",
+"mi": "fa0f5474c7d70003",
+"bbox": [
+0.0,
+-0.0018,
+-0.004,
+0.8784,
+0.1372,
+0.004
+],
+"uv": "98c1f1bda850fb25"
+}
+},
+"SIGN_PTBR_Entrada": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"19_Signage_PTBR"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+25.23986,
+0.0,
+-0.0,
+-1.0,
+17.555,
+0.0,
+1.0,
+-0.0,
+4.82163,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Sign_Text_Cream"
+],
+"mods": [],
+"hide_render": false,
+"data": "SIGN_PTBR_Entrada_curve",
+"mesh": {
+"v": 2432,
+"f": 1808,
+"co": "ded192454c94a9ff",
+"topo": "6a22adacd9cb0f29",
+"mi": "e87efddcfe932a5a",
+"bbox": [
+0.0105,
+-0.0013,
+-0.004,
+0.4308,
+0.0955,
+0.004
+],
+"uv": "34d8512b3f704ac4"
+}
+},
+"SIGN_PTBR_Fechado": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"19_Signage_PTBR"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+33.80422,
+0.0,
+-0.0,
+-1.0,
+17.64,
+0.0,
+1.0,
+-0.0,
+3.85854,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Sign_Text_Dark"
+],
+"mods": [],
+"hide_render": false,
+"data": "SIGN_PTBR_Fechado_curve",
+"mesh": {
+"v": 2448,
+"f": 1824,
+"co": "c6745087d6e38636",
+"topo": "1d882d0bcfcc608f",
+"mi": "482e6e677021c38d",
+"bbox": [
+0.0091,
+-0.0011,
+-0.004,
+0.4007,
+0.0818,
+0.004
+],
+"uv": "9080f451052eaa41"
+}
+},
+"SIGN_PTBR_Vende_se_gelo": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"19_Signage_PTBR"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+24.73093,
+0.0,
+-0.0,
+-1.0,
+25.98765,
+0.0,
+1.0,
+-0.0,
+4.68072,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Sign_Text_Cream"
+],
+"mods": [],
+"hide_render": false,
+"data": "SIGN_PTBR_Vende_se_gelo_curve",
+"mesh": {
+"v": 4128,
+"f": 3080,
+"co": "42bc109220e8856d",
+"topo": "7159622776af0dab",
+"mi": "cc5ba95dcce0893b",
+"bbox": [
+0.0,
+-0.0299,
+-0.004,
+0.7381,
+0.0887,
+0.004
+],
+"uv": "b821eead07f54793"
+}
+},
+"STAIR_District_Platforms": {
+"type": "MESH",
+"parent": null,
+"colls": [
+"PROTECTED_StageA_v3_Layout"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"BO_Stair"
+],
+"mods": [],
+"hide_render": false,
+"data": "STAIR_District_Platforms",
+"mesh": {
+"v": 984,
+"f": 246,
+"co": "3f44b07732b89a84",
+"topo": "5a17263296f83281",
+"mi": "e7ed02038dd444f7",
+"bbox": [
+5.7259,
+17.4,
+0.6196,
+52.9,
+57.3033,
+6.1938
+]
+}
+},
+"SUN_Composition_North": {
+"type": "LIGHT",
+"parent": null,
+"colls": [
+"CAMERAS_LIGHTS_Composition"
+],
+"mw": [
+-0.82792,
+0.37083,
+-0.42076,
+0.0,
+-0.56085,
+-0.54741,
+0.62112,
+0.0,
+0.0,
+0.75022,
+0.66119,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": false,
+"data": "SUN_Composition_North",
+"light": {
+"type": "SUN",
+"energy": 4.2,
+"color": [
+1.0,
+0.93,
+0.84
+],
+"angle": 0.02618
+}
+},
+"SUN_Neutral": {
+"type": "LIGHT",
+"parent": null,
+"colls": [
+"22_Lighting"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": true,
+"data": "SUN_Neutral",
+"light": {
+"type": "SUN",
+"energy": 3.4,
+"color": [
+1.0,
+1.0,
+1.0
+],
+"angle": 0.03491
+}
+},
+"SUN_Warm": {
+"type": "LIGHT",
+"parent": null,
+"colls": [
+"22_Lighting"
+],
+"mw": [
+0.57358,
+0.34619,
+-0.7424,
+0.0,
+-0.81915,
+0.2424,
+-0.51984,
+0.0,
+0.0,
+0.90631,
+0.42262,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [],
+"mods": [],
+"hide_render": true,
+"data": "SUN_Warm",
+"light": {
+"type": "SUN",
+"energy": 3.6,
+"color": [
+1.0,
+1.0,
+1.0
+],
+"angle": 0.03491
+}
+},
+"TERRAIN_District_Zones": {
+"type": "MESH",
+"parent": null,
+"colls": [
+"PROTECTED_StageA_v3_Layout"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"BO_Ground_dirt",
+"BO_Lane_sidewalk",
+"BO_Lane_road",
+"BO_Lane_path",
+"BO_Lane_largo",
+"BO_Wall_Concrete"
+],
+"mods": [],
+"hide_render": false,
+"data": "TERRAIN_District_Heightfield",
+"mesh": {
+"v": 162401,
+"f": 161601,
+"co": "a0493af6cbbffdf5",
+"topo": "0cd358065f6361e0",
+"mi": "88e63d30d11d2016",
+"bbox": [
+0.0,
+0.0,
+-2.6,
+60.0,
+60.0,
+6.5918
+]
+}
+},
+"TERRAIN_Stage1_Concrete_Gray": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"00_Terrain"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Concrete_Cast"
+],
+"mods": [],
+"hide_render": false,
+"data": "TERRAIN_Stage1_Concrete_Gray_mesh",
+"mesh": {
+"v": 72,
+"f": 78,
+"co": "b16e098c5a1ae6cb",
+"topo": "2ba97028a376350c",
+"mi": "8b12b848f1cc13d4",
+"bbox": [
+0.0,
+0.78,
+0.0,
+15.0,
+10.6,
+1.5
+],
+"uv": "c62779e36bd67324"
+}
+},
+"TERRAIN_Stage1_Dirt_Ground": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"00_Terrain"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Dirt_Ground"
+],
+"mods": [],
+"hide_render": false,
+"data": "TERRAIN_Stage1_Dirt_Ground_mesh",
+"mesh": {
+"v": 24,
+"f": 26,
+"co": "f40ec0a4f7141644",
+"topo": "ef55a141700b8e0a",
+"mi": "3189de1ff1f8afed",
+"bbox": [
+0.0,
+0.0,
+-0.2,
+15.0,
+15.0,
+0.0
+],
+"uv": "88a57c49eca28954"
+}
+},
+"TERRAIN_Stage1_Pavement_Worn": {
+"type": "MESH",
+"parent": "BLOCK_Existing_Root",
+"colls": [
+"00_Terrain"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+22.0,
+0.0,
+1.0,
+0.0,
+14.0,
+0.0,
+0.0,
+1.0,
+2.4,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"M_Concrete_Ground"
+],
+"mods": [],
+"hide_render": false,
+"data": "TERRAIN_Stage1_Pavement_Worn_mesh",
+"mesh": {
+"v": 96,
+"f": 104,
+"co": "b32e7f1abfb8b80c",
+"topo": "47f176ccc5407000",
+"mi": "c7ea739796f77dea",
+"bbox": [
+0.0,
+1.6,
+0.0,
+15.0,
+12.0272,
+0.03
+],
+"uv": "3bb2fb23d195085b"
+}
+},
+"UTIL_District_Poles": {
+"type": "MESH",
+"parent": null,
+"colls": [
+"PROTECTED_StageA_v3_Layout"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"BO_Pole"
+],
+"mods": [],
+"hide_render": false,
+"data": "UTIL_District_Poles",
+"mesh": {
+"v": 432,
+"f": 96,
+"co": "d8c08d5bfd59ad8e",
+"topo": "cf299efd4eb74017",
+"mi": "0fe8b6ff202a2b82",
+"bbox": [
+12.1152,
+6.9044,
+0.4255,
+57.9867,
+28.0311,
+9.0319
+]
+}
+},
+"WALL_District_Retaining_Rails": {
+"type": "MESH",
+"parent": null,
+"colls": [
+"PROTECTED_StageA_v3_Layout"
+],
+"mw": [
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"mats": [
+"BO_Wall_Concrete"
+],
+"mods": [],
+"hide_render": false,
+"data": "WALL_District_Retaining_Rails",
+"mesh": {
+"v": 984,
+"f": 246,
+"co": "c43450f06ff7f9ec",
+"topo": "5a17263296f83281",
+"mi": "e7ed02038dd444f7",
+"bbox": [
+-0.4962,
+31.1006,
+3.5205,
+60.245,
+60.2337,
+7.3825
+]
+}
+}
+},
+"materials": {
+"BO_Column": {
+"users": 1,
+"nodes": "416c5773e792d11b",
+"diffuse": [
+0.4397,
+0.4072,
+0.3467,
+1.0
+]
+},
+"BO_Door": {
+"users": 1,
+"nodes": "6828d841219ac95b",
+"diffuse": [
+0.1441,
+0.0561,
+0.0262,
+1.0
+]
+},
+"BO_Floor": {
+"users": 1,
+"nodes": "fa8028ff8640a7d1",
+"diffuse": [
+0.521,
+0.4735,
+0.3813,
+1.0
+]
+},
+"BO_Foundation": {
+"users": 1,
+"nodes": "f1d971274757947b",
+"diffuse": [
+0.2086,
+0.1878,
+0.1559,
+1.0
+]
+},
+"BO_Furniture": {
+"users": 1,
+"nodes": "49c94bd4d52ba49d",
+"diffuse": [
+0.2623,
+0.147,
+0.0648,
+1.0
+]
+},
+"BO_Ground_dirt": {
+"users": 1,
+"nodes": "d9bd8ec2f6521396",
+"diffuse": [
+0.2542,
+0.1878,
+0.117,
+1.0
+]
+},
+"BO_Lane_largo": {
+"users": 1,
+"nodes": "19490ddca63642df",
+"diffuse": [
+0.3968,
+0.4621,
+0.2747,
+1.0
+]
+},
+"BO_Lane_path": {
+"users": 1,
+"nodes": "13f40799cd6e1ced",
+"diffuse": [
+0.624,
+0.5647,
+0.4508,
+1.0
+]
+},
+"BO_Lane_road": {
+"users": 1,
+"nodes": "cbd658bdd2bd38c2",
+"diffuse": [
+0.0908,
+0.0823,
+0.0742,
+1.0
+]
+},
+"BO_Lane_sidewalk": {
+"users": 1,
+"nodes": "da435de84edcdda1",
+"diffuse": [
+0.5395,
+0.491,
+0.402,
+1.0
+]
+},
+"BO_Pole": {
+"users": 1,
+"nodes": "b8697ba7352c51ee",
+"diffuse": [
+0.147,
+0.1221,
+0.0976,
+1.0
+]
+},
+"BO_Roof_Slab": {
+"users": 1,
+"nodes": "9ff27e4d92ef181c",
+"diffuse": [
+0.3916,
+0.3467,
+0.2874,
+1.0
+]
+},
+"BO_Shutter": {
+"users": 1,
+"nodes": "27152c07cfb6c293",
+"diffuse": [
+0.2122,
+0.227,
+0.2384,
+1.0
+]
+},
+"BO_SignText": {
+"users": 2,
+"nodes": "1106aaddccf9d198",
+"diffuse": [
+0.0232,
+0.0176,
+0.0144,
+1.0
+]
+},
+"BO_Stair": {
+"users": 1,
+"nodes": "69c1c33db8d5f1cd",
+"diffuse": [
+0.5089,
+0.4621,
+0.3813,
+1.0
+]
+},
+"BO_TreeLeaf": {
+"users": 1,
+"nodes": "c875aca0f4b8443f",
+"diffuse": [
+0.107,
+0.2122,
+0.0595,
+1.0
+]
+},
+"BO_TreeTrunk": {
+"users": 1,
+"nodes": "0a17556c0701417d",
+"diffuse": [
+0.1119,
+0.0612,
+0.0296,
+1.0
+]
+},
+"BO_Wall_Concrete": {
+"users": 2,
+"nodes": "871ab333975751d5",
+"diffuse": [
+0.3278,
+0.2961,
+0.2462,
+1.0
+]
+},
+"BO_Wall_ochre": {
+"users": 1,
+"nodes": "60bbae8cb5c99f92",
+"diffuse": [
+0.5972,
+0.4125,
+0.1812,
+1.0
+]
+},
+"BO_Wood": {
+"users": 1,
+"nodes": "79f1f63db2c50d0a",
+"diffuse": [
+0.1981,
+0.1046,
+0.0482,
+1.0
+]
+},
+"FX_Haze_Volume": {
+"users": 1,
+"nodes": "c72a218d21adf62d",
+"diffuse": [
+0.8,
+0.8,
+0.8,
+1.0
+]
+},
+"M_Brick_Ceramic": {
+"users": 5,
+"nodes": "80fc4abb8e103194",
+"diffuse": [
+0.8,
+0.8,
+0.8,
+1.0
+]
+},
+"M_Cable_Black": {
+"users": 2,
+"nodes": "dee4d5ce241276d2",
+"diffuse": [
+0.8,
+0.8,
+0.8,
+1.0
+]
+},
+"M_Concrete_Cast": {
+"users": 9,
+"nodes": "a2c211ac8dfc9366",
+"diffuse": [
+0.8,
+0.8,
+0.8,
+1.0
+]
+},
+"M_Concrete_Ground": {
+"users": 1,
+"nodes": "c5fe1bdae65a1044",
+"diffuse": [
+0.8,
+0.8,
+0.8,
+1.0
+]
+},
+"M_Decal_Atlas": {
+"users": 6,
+"nodes": "d2211b85aa22cbd1",
+"diffuse": [
+0.8,
+0.8,
+0.8,
+1.0
+]
+},
+"M_Dirt_Ground": {
+"users": 1,
+"nodes": "958720c0298e4335",
+"diffuse": [
+0.8,
+0.8,
+0.8,
+1.0
+]
+},
+"M_Fabric_Blue": {
+"users": 3,
+"nodes": "263d2160cef917b8",
+"diffuse": [
+0.8,
+0.8,
+0.8,
+1.0
+]
+},
+"M_Fabric_Red": {
+"users": 2,
+"nodes": "0fe8356ce17637a7",
+"diffuse": [
+0.8,
+0.8,
+0.8,
+1.0
+]
+},
+"M_Fabric_Yellow": {
+"users": 1,
+"nodes": "d2a5e136e535e4ed",
+"diffuse": [
+0.8,
+0.8,
+0.8,
+1.0
+]
+},
+"M_Glass_Window": {
+"users": 4,
+"nodes": "fb42d9daaea8602b",
+"diffuse": [
+0.8,
+0.8,
+0.8,
+1.0
+]
+},
+"M_Interior_Atlas": {
+"users": 3,
+"nodes": "4d3d5a17331ac1c5",
+"diffuse": [
+0.8,
+0.8,
+0.8,
+1.0
+]
+},
+"M_Metal_Galvanized": {
+"users": 9,
+"nodes": "d6113ba37aa600a9",
+"diffuse": [
+0.8,
+0.8,
+0.8,
+1.0
+]
+},
+"M_Metal_Painted_Blue": {
+"users": 5,
+"nodes": "69bca37e33d2d11b",
+"diffuse": [
+0.8,
+0.8,
+0.8,
+1.0
+]
+},
+"M_Metal_Painted_Frame": {
+"users": 6,
+"nodes": "273c0f8f5c8296e1",
+"diffuse": [
+0.8,
+0.8,
+0.8,
+1.0
+]
+},
+"M_Metal_Painted_Red": {
+"users": 1,
+"nodes": "6ec6acd23ec84795",
+"diffuse": [
+0.8,
+0.8,
+0.8,
+1.0
+]
+},
+"M_Metal_Rust": {
+"users": 6,
+"nodes": "2c95bcc63f5f7a56",
+"diffuse": [
+0.8,
+0.8,
+0.8,
+1.0
+]
+},
+"M_Paint_BlueFaded": {
+"users": 1,
+"nodes": "eb84939f91b587f7",
+"diffuse": [
+0.8,
+0.8,
+0.8,
+1.0
+]
+},
+"M_Paint_Coral": {
+"users": 1,
+"nodes": "0a1f6857bfb7405f",
+"diffuse": [
+0.8,
+0.8,
+0.8,
+1.0
+]
+},
+"M_Paint_Interior": {
+"users": 2,
+"nodes": "2fbef8a959b45134",
+"diffuse": [
+0.8,
+0.8,
+0.8,
+1.0
+]
+},
+"M_Paint_Ochre": {
+"users": 1,
+"nodes": "282fe7eaac86dbc8",
+"diffuse": [
+0.8,
+0.8,
+0.8,
+1.0
+]
+},
+"M_Paint_OffWhite": {
+"users": 3,
+"nodes": "fdab19d5c4050fc0",
+"diffuse": [
+0.8,
+0.8,
+0.8,
+1.0
+]
+},
+"M_Paint_Turquoise": {
+"users": 1,
+"nodes": "df9aaa9ccffe52c2",
+"diffuse": [
+0.8,
+0.8,
+0.8,
+1.0
+]
+},
+"M_Plastic_Blue": {
+"users": 2,
+"nodes": "ffa6ebb70a91bda6",
+"diffuse": [
+0.8,
+0.8,
+0.8,
+1.0
+]
+},
+"M_Plastic_OffWhite": {
+"users": 6,
+"nodes": "03faf28a4a629ae8",
+"diffuse": [
+0.8,
+0.8,
+0.8,
+1.0
+]
+},
+"M_Plastic_Red": {
+"users": 1,
+"nodes": "a27bac3422300af3",
+"diffuse": [
+0.8,
+0.8,
+0.8,
+1.0
+]
+},
+"M_Rubber_Black": {
+"users": 2,
+"nodes": "77b15e3ed2ea6fba",
+"diffuse": [
+0.8,
+0.8,
+0.8,
+1.0
+]
+},
+"M_Sign_Text_Cream": {
+"users": 3,
+"nodes": "78351df7d243ec90",
+"diffuse": [
+0.8,
+0.8,
+0.8,
+1.0
+]
+},
+"M_Sign_Text_Dark": {
+"users": 1,
+"nodes": "61319cf81f467b20",
+"diffuse": [
+0.8,
+0.8,
+0.8,
+1.0
+]
+},
+"M_Wood_Weathered": {
+"users": 5,
+"nodes": "edbb51897bdf01f6",
+"diffuse": [
+0.8,
+0.8,
+0.8,
+1.0
+]
+},
+"NEW_Brick": {
+"users": 13,
+"nodes": "93a472d795b1907c",
+"diffuse": [
+0.47,
+0.21,
+0.12,
+1.0
+]
+},
+"NEW_Cable": {
+"users": 9,
+"nodes": "58e0a44a83116011",
+"diffuse": [
+0.03,
+0.03,
+0.03,
+1.0
+]
+},
+"NEW_Cloth_Blue": {
+"users": 5,
+"nodes": "f6b03e1776ba0ffc",
+"diffuse": [
+0.14,
+0.24,
+0.5,
+1.0
+]
+},
+"NEW_Cloth_Red": {
+"users": 5,
+"nodes": "055f3e91fed93fd7",
+"diffuse": [
+0.62,
+0.12,
+0.1,
+1.0
+]
+},
+"NEW_Cloth_White": {
+"users": 5,
+"nodes": "b1cdcfb9958d5398",
+"diffuse": [
+0.8,
+0.8,
+0.77,
+1.0
+]
+},
+"NEW_Cloth_Yellow": {
+"users": 5,
+"nodes": "2a43794bd4261332",
+"diffuse": [
+0.8,
+0.66,
+0.2,
+1.0
+]
+},
+"NEW_Concrete": {
+"users": 22,
+"nodes": "d727b1013703c625",
+"diffuse": [
+0.52,
+0.51,
+0.49,
+1.0
+]
+},
+"NEW_Concrete_Sill": {
+"users": 9,
+"nodes": "ed28a6b55dcb4864",
+"diffuse": [
+0.6,
+0.59,
+0.56,
+1.0
+]
+},
+"NEW_Corrugated": {
+"users": 7,
+"nodes": "e1139475d97b5200",
+"diffuse": [
+0.52,
+0.5,
+0.47,
+1.0
+]
+},
+"NEW_Door_Metal_Blue": {
+"users": 1,
+"nodes": "527137779e5ba3ff",
+"diffuse": [
+0.2,
+0.3,
+0.42,
+1.0
+]
+},
+"NEW_Door_Metal_Green": {
+"users": 3,
+"nodes": "c0eb9666bf10c7bb",
+"diffuse": [
+0.22,
+0.33,
+0.27,
+1.0
+]
+},
+"NEW_Door_Metal_Grey": {
+"users": 4,
+"nodes": "ad426a527254d630",
+"diffuse": [
+0.4,
+0.41,
+0.42,
+1.0
+]
+},
+"NEW_Door_Metal_Maroon": {
+"users": 2,
+"nodes": "264f9b2a3d21bf00",
+"diffuse": [
+0.36,
+0.15,
+0.13,
+1.0
+]
+},
+"NEW_Door_Wood": {
+"users": 3,
+"nodes": "8f3fdfc297973efb",
+"diffuse": [
+0.34,
+0.22,
+0.13,
+1.0
+]
+},
+"NEW_Fig_Hair": {
+"users": 8,
+"nodes": "e45e5842bcb6e454",
+"diffuse": [
+0.04,
+0.03,
+0.03,
+1.0
+]
+},
+"NEW_Fig_Pants": {
+"users": 8,
+"nodes": "e33ee554ffa6bd34",
+"diffuse": [
+0.13,
+0.17,
+0.28,
+1.0
+]
+},
+"NEW_Fig_Shirt": {
+"users": 8,
+"nodes": "c6bad333b5f106d6",
+"diffuse": [
+0.8,
+0.25,
+0.12,
+1.0
+]
+},
+"NEW_Fig_Shoes": {
+"users": 8,
+"nodes": "d9094500024374da",
+"diffuse": [
+0.05,
+0.05,
+0.05,
+1.0
+]
+},
+"NEW_Fig_Skin": {
+"users": 8,
+"nodes": "c0b875e1fa9f51a3",
+"diffuse": [
+0.55,
+0.36,
+0.25,
+1.0
+]
+},
+"NEW_Frame_Alu": {
+"users": 7,
+"nodes": "419320100d0c4529",
+"diffuse": [
+0.62,
+0.63,
+0.63,
+1.0
+]
+},
+"NEW_Frame_White": {
+"users": 3,
+"nodes": "426d24912849db6e",
+"diffuse": [
+0.74,
+0.73,
+0.7,
+1.0
+]
+},
+"NEW_Frame_Wood": {
+"users": 4,
+"nodes": "66b15a27347981bd",
+"diffuse": [
+0.3,
+0.2,
+0.12,
+1.0
+]
+},
+"NEW_Glass": {
+"users": 8,
+"nodes": "5b279c4ec7012c38",
+"diffuse": [
+0.06,
+0.07,
+0.08,
+1.0
+]
+},
+"NEW_Grille": {
+"users": 8,
+"nodes": "f22ce76cdc09f0f5",
+"diffuse": [
+0.08,
+0.08,
+0.08,
+1.0
+]
+},
+"NEW_Metal_Dark": {
+"users": 8,
+"nodes": "5f5a738eec0a7c45",
+"diffuse": [
+0.1,
+0.1,
+0.1,
+1.0
+]
+},
+"NEW_Meter": {
+"users": 8,
+"nodes": "2f389430336dac17",
+"diffuse": [
+0.55,
+0.56,
+0.55,
+1.0
+]
+},
+"NEW_PlasterInc_Blue": {
+"users": 1,
+"nodes": "7dfc959f5e8d8311",
+"diffuse": [
+0.52,
+0.6,
+0.66,
+1.0
+]
+},
+"NEW_PlasterInc_Coral": {
+"users": 1,
+"nodes": "6ca60dd766966151",
+"diffuse": [
+0.7,
+0.47,
+0.4,
+1.0
+]
+},
+"NEW_PlasterInc_Grey": {
+"users": 3,
+"nodes": "382383cf40a79baf",
+"diffuse": [
+0.62,
+0.62,
+0.6,
+1.0
+]
+},
+"NEW_PlasterInc_Ochre": {
+"users": 2,
+"nodes": "63364f8fe349eb33",
+"diffuse": [
+0.74,
+0.6,
+0.38,
+1.0
+]
+},
+"NEW_PlasterInc_Pink": {
+"users": 1,
+"nodes": "9904afde9ec2f8eb",
+"diffuse": [
+0.7,
+0.56,
+0.56,
+1.0
+]
+},
+"NEW_PlasterInc_Sage": {
+"users": 1,
+"nodes": "3877ac19a23b96ca",
+"diffuse": [
+0.58,
+0.62,
+0.5,
+1.0
+]
+},
+"NEW_PlasterInc_Turq": {
+"users": 1,
+"nodes": "ab8c007f0f65f19d",
+"diffuse": [
+0.45,
+0.6,
+0.57,
+1.0
+]
+},
+"NEW_PlasterOld_Blue": {
+"users": 1,
+"nodes": "8f8104b82341e755",
+"diffuse": [
+0.52,
+0.6,
+0.66,
+1.0
+]
+},
+"NEW_PlasterOld_Coral": {
+"users": 1,
+"nodes": "3d5e3ae78149f330",
+"diffuse": [
+0.7,
+0.47,
+0.4,
+1.0
+]
+},
+"NEW_PlasterOld_Ochre": {
+"users": 1,
+"nodes": "c3da953ab4bdb0b2",
+"diffuse": [
+0.74,
+0.6,
+0.38,
+1.0
+]
+},
+"NEW_PlasterOld_Turq": {
+"users": 1,
+"nodes": "5ae4704667d3d07d",
+"diffuse": [
+0.45,
+0.6,
+0.57,
+1.0
+]
+},
+"NEW_PlasterOld_White": {
+"users": 2,
+"nodes": "44e7472750b15256",
+"diffuse": [
+0.76,
+0.74,
+0.68,
+1.0
+]
+},
+"NEW_Plinth": {
+"users": 8,
+"nodes": "8cbf640df83d3384",
+"diffuse": [
+0.3,
+0.29,
+0.27,
+1.0
+]
+},
+"NEW_PVC": {
+"users": 8,
+"nodes": "292ef6e25050cecf",
+"diffuse": [
+0.7,
+0.7,
+0.68,
+1.0
+]
+},
+"NEW_Rebar": {
+"users": 3,
+"nodes": "55419501a81db3b6",
+"diffuse": [
+0.28,
+0.14,
+0.07,
+1.0
+]
+},
+"NEW_Shutter_Steel": {
+"users": 1,
+"nodes": "fc91287a127f53b1",
+"diffuse": [
+0.46,
+0.46,
+0.45,
+1.0
+]
+},
+"NEW_Sign_Board": {
+"users": 1,
+"nodes": "83b7bb206f81d2cb",
+"diffuse": [
+0.82,
+0.7,
+0.22,
+1.0
+]
+},
+"NEW_Sign_Text": {
+"users": 1,
+"nodes": "63b337318b47b132",
+"diffuse": [
+0.12,
+0.1,
+0.09,
+1.0
+]
+},
+"NEW_Tank_Blue": {
+"users": 8,
+"nodes": "a65411cb400e3989",
+"diffuse": [
+0.12,
+0.28,
+0.52,
+1.0
+]
+},
+"NEW_Wood": {
+"users": 1,
+"nodes": "e61c02782cf2a272",
+"diffuse": [
+0.32,
+0.22,
+0.14,
+1.0
+]
+}
+},
+"worlds": {
+"WORLD_Composition_Daylight": "3ef52ebb24d5542e",
+"WORLD_Neutral": "1835d74b1883b6b9",
+"WORLD_Warm": "ceec7e7e125593ed"
+}
+}

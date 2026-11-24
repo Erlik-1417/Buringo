@@ -1,0 +1,562 @@
+{
+  "building": "BLD_Residential_001",
+  "frame": "local block coordinates; world = local + (22, 14, 2.4)",
+  "floors": {
+    "G": [
+      0.0,
+      2.9
+    ],
+    "F": [
+      3.1,
+      5.9
+    ]
+  },
+  "rooms": [
+    {
+      "id": "SALA",
+      "floor": "G",
+      "name": "Sala + cozinha / living room + kitchen",
+      "rects": [
+        [
+          2.22,
+          3.82,
+          6.06,
+          6.58
+        ],
+        [
+          4.74,
+          6.58,
+          7.78,
+          9.78
+        ],
+        [
+          6.06,
+          5.54,
+          7.78,
+          6.58
+        ]
+      ],
+      "kind": "living"
+    },
+    {
+      "id": "PAIS",
+      "floor": "G",
+      "name": "Quarto dos pais / parents' bedroom",
+      "rects": [
+        [
+          2.22,
+          6.7,
+          4.62,
+          9.78
+        ]
+      ],
+      "kind": "bedroom"
+    },
+    {
+      "id": "BANHO",
+      "floor": "G",
+      "name": "Banheiro / shared bathroom",
+      "rects": [
+        [
+          6.18,
+          3.82,
+          7.78,
+          5.42
+        ]
+      ],
+      "kind": "bath"
+    },
+    {
+      "id": "HALL",
+      "floor": "F",
+      "name": "Corredor + saída da varanda / landing",
+      "rects": [
+        [
+          5.32,
+          3.82,
+          7.78,
+          6.7
+        ]
+      ],
+      "kind": "circulation"
+    },
+    {
+      "id": "IRMAOS",
+      "floor": "F",
+      "name": "Quarto dos irmãos / siblings' shared bedroom",
+      "rects": [
+        [
+          2.22,
+          3.82,
+          5.2,
+          8.1
+        ]
+      ],
+      "kind": "bedroom"
+    },
+    {
+      "id": "JOGADOR",
+      "floor": "F",
+      "name": "Quarto do protagonista / protagonist's bedroom",
+      "rects": [
+        [
+          5.32,
+          6.82,
+          7.78,
+          9.78
+        ]
+      ],
+      "kind": "bedroom"
+    },
+    {
+      "id": "DEPOSITO",
+      "floor": "F",
+      "name": "Quartinho de guardados / storage",
+      "rects": [
+        [
+          2.22,
+          8.22,
+          5.2,
+          9.78
+        ]
+      ],
+      "kind": "storage"
+    }
+  ],
+  "kitchen_zone": [
+    4.74,
+    7.6,
+    7.78,
+    9.78
+  ],
+  "interior_doors": [
+    [
+      "D1",
+      "G",
+      [
+        "SALA",
+        "PAIS"
+      ],
+      "y",
+      6.64,
+      3.75,
+      4.45
+    ],
+    [
+      "D2",
+      "G",
+      [
+        "SALA",
+        "BANHO"
+      ],
+      "x",
+      6.12,
+      4.62,
+      5.32
+    ],
+    [
+      "D3",
+      "F",
+      [
+        "HALL",
+        "IRMAOS"
+      ],
+      "x",
+      5.26,
+      5.6,
+      6.4
+    ],
+    [
+      "D4",
+      "F",
+      [
+        "HALL",
+        "JOGADOR"
+      ],
+      "y",
+      6.76,
+      6.5,
+      7.3
+    ],
+    [
+      "D5",
+      "F",
+      [
+        "IRMAOS",
+        "DEPOSITO"
+      ],
+      "y",
+      8.16,
+      3.0,
+      3.7
+    ]
+  ],
+  "exterior_stair": {
+    "x": [
+      8.1,
+      9.0
+    ],
+    "flight_y": [
+      5.64,
+      10.4
+    ],
+    "landing_y": [
+      5.0,
+      5.68
+    ],
+    "risers": 17,
+    "riser_h": 0.1823529411764706,
+    "tread": 0.28
+  },
+  "balcony": [
+    5.2,
+    2.7,
+    7.6,
+    3.6
+  ],
+  "check": {
+    "errors": [],
+    "warnings": [
+      "F win y=3.6 u 5.4-6.5: clear height 1.80 m < 2.1 m (player 1.8 m) -> listed as a required change",
+      "F door x=8.0 u 5.1-5.9: clear height 1.80 m < 2.1 m (player 1.8 m) -> listed as a required change"
+    ],
+    "rooms": {
+      "SALA": {
+        "floor": "G",
+        "name": "Sala + cozinha / living room + kitchen",
+        "kind": "living",
+        "area_m2": 22.12,
+        "clear_height_m": 2.9
+      },
+      "PAIS": {
+        "floor": "G",
+        "name": "Quarto dos pais / parents' bedroom",
+        "kind": "bedroom",
+        "area_m2": 7.39,
+        "clear_height_m": 2.9
+      },
+      "BANHO": {
+        "floor": "G",
+        "name": "Banheiro / shared bathroom",
+        "kind": "bath",
+        "area_m2": 2.56,
+        "clear_height_m": 2.9
+      },
+      "HALL": {
+        "floor": "F",
+        "name": "Corredor + saída da varanda / landing",
+        "kind": "circulation",
+        "area_m2": 7.08,
+        "clear_height_m": 2.8
+      },
+      "IRMAOS": {
+        "floor": "F",
+        "name": "Quarto dos irmãos / siblings' shared bedroom",
+        "kind": "bedroom",
+        "area_m2": 12.75,
+        "clear_height_m": 2.8
+      },
+      "JOGADOR": {
+        "floor": "F",
+        "name": "Quarto do protagonista / protagonist's bedroom",
+        "kind": "bedroom",
+        "area_m2": 7.28,
+        "clear_height_m": 2.8
+      },
+      "DEPOSITO": {
+        "floor": "F",
+        "name": "Quartinho de guardados / storage",
+        "kind": "storage",
+        "area_m2": 4.65,
+        "clear_height_m": 2.8
+      }
+    },
+    "openings": [
+      {
+        "floor": "G",
+        "wall": "y=3.6",
+        "kind": "door",
+        "u": [
+          3.0,
+          3.9
+        ],
+        "z": [
+          0.0,
+          2.25
+        ],
+        "room": "SALA",
+        "height_m": 2.25
+      },
+      {
+        "floor": "G",
+        "wall": "y=3.6",
+        "kind": "win",
+        "u": [
+          4.5,
+          5.5
+        ],
+        "z": [
+          1.0,
+          2.1
+        ],
+        "room": "SALA",
+        "height_m": 1.1
+      },
+      {
+        "floor": "G",
+        "wall": "y=3.6",
+        "kind": "win",
+        "u": [
+          6.6,
+          7.0
+        ],
+        "z": [
+          2.2,
+          2.55
+        ],
+        "room": "BANHO",
+        "height_m": 0.35
+      },
+      {
+        "floor": "G",
+        "wall": "y=10.0",
+        "kind": "win",
+        "u": [
+          3.0,
+          3.6
+        ],
+        "z": [
+          1.2,
+          1.9
+        ],
+        "room": "PAIS",
+        "height_m": 0.7
+      },
+      {
+        "floor": "G",
+        "wall": "x=2.0",
+        "kind": "win",
+        "u": [
+          7.0,
+          7.4
+        ],
+        "z": [
+          1.5,
+          1.9
+        ],
+        "room": "PAIS",
+        "height_m": 0.4
+      },
+      {
+        "floor": "F",
+        "wall": "y=3.6",
+        "kind": "win",
+        "u": [
+          2.5,
+          3.5
+        ],
+        "z": [
+          3.9,
+          4.9
+        ],
+        "room": "IRMAOS",
+        "height_m": 1.0
+      },
+      {
+        "floor": "F",
+        "wall": "y=3.6",
+        "kind": "win",
+        "u": [
+          5.4,
+          6.5
+        ],
+        "z": [
+          3.1,
+          4.9
+        ],
+        "room": "HALL",
+        "height_m": 1.8
+      },
+      {
+        "floor": "F",
+        "wall": "y=10.0",
+        "kind": "win",
+        "u": [
+          6.0,
+          6.6
+        ],
+        "z": [
+          4.0,
+          4.7
+        ],
+        "room": "JOGADOR",
+        "height_m": 0.7
+      },
+      {
+        "floor": "F",
+        "wall": "x=2.0",
+        "kind": "win",
+        "u": [
+          7.0,
+          8.0
+        ],
+        "z": [
+          3.9,
+          4.9
+        ],
+        "room": "IRMAOS",
+        "height_m": 1.0
+      },
+      {
+        "floor": "F",
+        "wall": "x=8.0",
+        "kind": "door",
+        "u": [
+          5.1,
+          5.9
+        ],
+        "z": [
+          3.1,
+          4.9
+        ],
+        "room": "HALL",
+        "height_m": 1.8
+      },
+      {
+        "floor": "F",
+        "wall": "x=8.0",
+        "kind": "win",
+        "u": [
+          8.4,
+          9.4
+        ],
+        "z": [
+          3.9,
+          4.9
+        ],
+        "room": "JOGADOR",
+        "height_m": 1.0
+      }
+    ],
+    "doors": [
+      {
+        "id": "D1",
+        "floor": "G",
+        "between": [
+          "SALA",
+          "PAIS"
+        ],
+        "clear_width_m": 0.7,
+        "valid": true
+      },
+      {
+        "id": "D2",
+        "floor": "G",
+        "between": [
+          "SALA",
+          "BANHO"
+        ],
+        "clear_width_m": 0.7,
+        "valid": true
+      },
+      {
+        "id": "D3",
+        "floor": "F",
+        "between": [
+          "HALL",
+          "IRMAOS"
+        ],
+        "clear_width_m": 0.8,
+        "valid": true
+      },
+      {
+        "id": "D4",
+        "floor": "F",
+        "between": [
+          "HALL",
+          "JOGADOR"
+        ],
+        "clear_width_m": 0.8,
+        "valid": true
+      },
+      {
+        "id": "D5",
+        "floor": "F",
+        "between": [
+          "IRMAOS",
+          "DEPOSITO"
+        ],
+        "clear_width_m": 0.7,
+        "valid": true
+      }
+    ],
+    "required_changes": [
+      {
+        "id": "C1",
+        "floor": "G",
+        "what": "new kitchen window in the back wall",
+        "opening": [
+          "y",
+          10.0,
+          6.3,
+          7.1,
+          1.2,
+          2.0
+        ]
+      },
+      {
+        "id": "C2",
+        "floor": "F",
+        "what": "raise the east entrance door from 1.80 m to 2.10 m clear (z 3.1-5.2)",
+        "opening": [
+          "x",
+          8.0,
+          5.1,
+          5.9,
+          3.1,
+          5.2
+        ]
+      },
+      {
+        "id": "C3",
+        "floor": "F",
+        "what": "turn the balcony window into a door, 2.10 m clear (z 3.1-5.2), bars become a gate",
+        "opening": [
+          "y",
+          3.6,
+          5.4,
+          6.5,
+          3.1,
+          5.2
+        ]
+      },
+      {
+        "id": "C4",
+        "floor": "G",
+        "what": "front door becomes an openable hinged door (currently a closed slab)",
+        "opening": [
+          "y",
+          3.6,
+          3.0,
+          3.9,
+          0.0,
+          2.25
+        ]
+      }
+    ],
+    "inner_shell": {
+      "G": [
+        2.22,
+        3.82,
+        7.78,
+        9.78
+      ],
+      "F": [
+        2.22,
+        3.82,
+        7.78,
+        9.78
+      ]
+    }
+  }
+}

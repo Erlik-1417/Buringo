@@ -1,0 +1,13 @@
+{
+  "stage": "stage1",
+  "blend_file": "C:\\Users\\erlik\\Desktop\\favela\\favela_stage1_v3_passA.blend",
+  "mesh_count": 83,
+  "polygon_count": 44992,
+  "material_count": 41,
+  "named_building_objects": 56,
+  "failures": [],
+  "warnings": [],
+  "passed_structural_checks": true,
+  "art_quality_approved": false,
+  "unity_import_verified": false
+}

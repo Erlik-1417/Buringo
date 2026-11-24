@@ -1,0 +1,1299 @@
+{
+ "version": "street_edge_prototype_r1",
+ "section_rect": [
+  8.4,
+  24.0,
+  21.0,
+  39.0
+ ],
+ "method": "Smooth street-edge terrain surface (Stage A milestone 2 prototype).",
+ "units": {
+  "W1": {
+   "label": "Two-storey attached house facing Rua da Volta; rough brick upper floor, roof hatch, laundry + tank on a steel stand",
+   "logic": "D-type, rougher: plaster only on the ground floor, mismatched window sizes, uneven unfinished parapet; the roof is a working laundry terrace reached by a hatch (no stair room)",
+   "family": "D_row",
+   "use": "home",
+   "width_m": 6.0,
+   "depth_m": 4.3,
+   "storeys": 2,
+   "ground_floor_m2": 25.8,
+   "gross_floor_m2": 51.6,
+   "ffl_world_m": 1.997,
+   "roof_top_m": 5.9,
+   "party_sides": [
+    "left"
+   ],
+   "floor_rects": [
+    [
+     0.0,
+     0.0,
+     6.0,
+     4.3
+    ],
+    [
+     0.0,
+     0.0,
+     6.0,
+     4.3
+    ]
+   ],
+   "ext_stair": null,
+   "door_steps": [
+    {
+     "door": "door",
+     "risers": 2,
+     "riser_m": 0.096,
+     "depth_m": 0.6
+    }
+   ],
+   "openings": 11,
+   "ext_stair_world": null
+  },
+  "W2": {
+   "label": "Two-storey older house at the bend: front balcony, corner stair room, corrugated laundry roof",
+   "logic": "v1's three-storey version was too tall for a 4.4 m deep plot; now two full storeys of an older, more finished house (plastered, capped parapet) with a small corner stair room",
+   "family": "Old_plastered",
+   "use": "home",
+   "width_m": 6.0,
+   "depth_m": 4.4,
+   "storeys": 2,
+   "ground_floor_m2": 26.4,
+   "gross_floor_m2": 52.8,
+   "ffl_world_m": 2.502,
+   "roof_top_m": 5.9,
+   "party_sides": [
+    "right"
+   ],
+   "floor_rects": [
+    [
+     0.0,
+     0.0,
+     6.0,
+     4.4
+    ],
+    [
+     0.0,
+     0.0,
+     6.0,
+     4.4
+    ]
+   ],
+   "ext_stair": null,
+   "door_steps": [
+    {
+     "door": "door",
+     "risers": 2,
+     "riser_m": 0.104,
+     "depth_m": 0.6
+    }
+   ],
+   "openings": 12,
+   "ext_stair_world": null
+  },
+  "S1": {
+   "label": "Two-storey house by the Escada Sul: raw brick upper floor, small balcony, laundry roof with hatch and tank stand",
+   "logic": "D-type rougher: the stair room of v1 replaced by a roof hatch; the corrugated lean-to is the only roof structure",
+   "family": "D_row",
+   "use": "home",
+   "width_m": 5.7,
+   "depth_m": 6.4,
+   "storeys": 2,
+   "ground_floor_m2": 36.5,
+   "gross_floor_m2": 73.0,
+   "ffl_world_m": 0.629,
+   "roof_top_m": 5.9,
+   "party_sides": [
+    "right"
+   ],
+   "floor_rects": [
+    [
+     0.0,
+     0.0,
+     5.7,
+     6.4
+    ],
+    [
+     0.0,
+     0.0,
+     5.7,
+     6.4
+    ]
+   ],
+   "ext_stair": null,
+   "door_steps": [
+    {
+     "door": "door",
+     "risers": 2,
+     "riser_m": 0.101,
+     "depth_m": 0.6
+    }
+   ],
+   "openings": 13,
+   "ext_stair_world": null
+  },
+  "S2": {
+   "label": "Single-storey bar + home with an unfinished roof terrace (starter columns), side stair, laundry",
+   "logic": "Unchanged role from v1 (approved): the low unit that keeps the street front varied; rougher parapet and a laundry line added",
+   "family": "D_low",
+   "use": "home",
+   "width_m": 5.4,
+   "depth_m": 6.5,
+   "storeys": 1,
+   "ground_floor_m2": 35.1,
+   "gross_floor_m2": 35.1,
+   "ffl_world_m": 0.772,
+   "roof_top_m": 2.95,
+   "party_sides": [
+    "left"
+   ],
+   "floor_rects": [
+    [
+     0.0,
+     0.0,
+     5.4,
+     6.5
+    ]
+   ],
+   "ext_stair": {
+    "side": "right",
+    "risers": 18,
+    "riser_m": 0.181,
+    "tread_m": 0.27,
+    "width_m": 0.85,
+    "foot_y_local": 0.31
+   },
+   "door_steps": [
+    {
+     "door": "roll",
+     "risers": 1,
+     "riser_m": 0.169,
+     "depth_m": 0.3
+    },
+    {
+     "door": "door",
+     "risers": 1,
+     "riser_m": 0.129,
+     "depth_m": 0.3
+    }
+   ],
+   "openings": 5,
+   "ext_stair_world": [
+    [
+     13.95,
+     7.29
+    ],
+    [
+     13.099999999999998,
+     7.29
+    ],
+    [
+     13.099999999999998,
+     1.2500000000000009
+    ],
+    [
+     13.95,
+     1.2500000000000009
+    ]
+   ]
+  },
+  "S3": {
+   "label": "Three-storey expanded house (approved archetype C logic): separate upper flat by external stair, rear frame + brick third floor, front terrace",
+   "logic": "Kept from v1 as the C reference; rougher terrace parapet, door awning, laundry on the terrace",
+   "family": "C_expand",
+   "use": "home",
+   "width_m": 6.2,
+   "depth_m": 6.5,
+   "storeys": 3,
+   "ground_floor_m2": 40.3,
+   "gross_floor_m2": 102.3,
+   "ffl_world_m": 0.533,
+   "roof_top_m": 8.85,
+   "party_sides": [],
+   "floor_rects": [
+    [
+     0.0,
+     0.0,
+     6.2,
+     6.5
+    ],
+    [
+     0.0,
+     0.0,
+     6.2,
+     6.5
+    ],
+    [
+     0.0,
+     3.0,
+     6.2,
+     6.5
+    ]
+   ],
+   "ext_stair": {
+    "side": "left",
+    "risers": 19,
+    "riser_m": 0.176,
+    "tread_m": 0.27,
+    "width_m": 0.9,
+    "foot_y_local": -0.26
+   },
+   "door_steps": [
+    {
+     "door": "door",
+     "risers": 1,
+     "riser_m": 0.117,
+     "depth_m": 0.3
+    }
+   ],
+   "openings": 18,
+   "ext_stair_world": [
+    [
+     35.95,
+     7.960000000000001
+    ],
+    [
+     35.05,
+     7.960000000000001
+    ],
+    [
+     35.05,
+     1.2999999999999998
+    ],
+    [
+     35.95,
+     1.2999999999999998
+    ]
+   ]
+  },
+  "S4": {
+   "label": "Two-storey house: plastered ground floor, newest brick room upstairs under corrugated sheet, water tank on a steel tower",
+   "logic": "Cheap first stage before a laje: upper room roofed with corrugated sheet, so the tank stands on its own steel tower beside the house",
+   "family": "D_sheet",
+   "use": "home",
+   "width_m": 5.4,
+   "depth_m": 5.6,
+   "storeys": 2,
+   "ground_floor_m2": 30.2,
+   "gross_floor_m2": 60.5,
+   "ffl_world_m": 0.518,
+   "roof_top_m": 5.9,
+   "party_sides": [
+    "right"
+   ],
+   "floor_rects": [
+    [
+     0.0,
+     0.0,
+     5.4,
+     5.6
+    ],
+    [
+     0.0,
+     0.0,
+     5.4,
+     5.6
+    ]
+   ],
+   "ext_stair": null,
+   "door_steps": [
+    {
+     "door": "door",
+     "risers": 1,
+     "riser_m": 0.118,
+     "depth_m": 0.3
+    }
+   ],
+   "openings": 10,
+   "ext_stair_world": null
+  },
+  "E1": {
+   "label": "Two-storey house on Beco do Mercado: patched plaster, small stair/laundry room on the roof",
+   "logic": "D-type attached unit back-to-back with E2; varied window sizes, rough parapet, stair room kept small in the party corner",
+   "family": "D_row",
+   "use": "home",
+   "width_m": 5.1,
+   "depth_m": 4.8,
+   "storeys": 2,
+   "ground_floor_m2": 24.5,
+   "gross_floor_m2": 49.0,
+   "ffl_world_m": 2.341,
+   "roof_top_m": 5.9,
+   "party_sides": [
+    "right",
+    "back"
+   ],
+   "floor_rects": [
+    [
+     0.0,
+     0.0,
+     5.1,
+     4.8
+    ],
+    [
+     0.0,
+     0.0,
+     5.1,
+     4.8
+    ]
+   ],
+   "ext_stair": null,
+   "door_steps": [
+    {
+     "door": "door",
+     "risers": 1,
+     "riser_m": 0.174,
+     "depth_m": 0.3
+    }
+   ],
+   "openings": 9,
+   "ext_stair_world": null
+  },
+  "E2": {
+   "label": "Expanded house facing the ring road: rear brick room upstairs, front terrace with laundry, external stair",
+   "logic": "Archetype C at small scale (kept from v1); laundry and awning added",
+   "family": "C_expand",
+   "use": "home",
+   "width_m": 5.3,
+   "depth_m": 5.0,
+   "storeys": 2,
+   "ground_floor_m2": 26.5,
+   "gross_floor_m2": 42.4,
+   "ffl_world_m": 2.036,
+   "roof_top_m": 5.9,
+   "party_sides": [
+    "left",
+    "back"
+   ],
+   "floor_rects": [
+    [
+     0.0,
+     0.0,
+     5.3,
+     5.0
+    ],
+    [
+     0.0,
+     2.0,
+     5.3,
+     5.0
+    ]
+   ],
+   "ext_stair": {
+    "side": "right",
+    "risers": 16,
+    "riser_m": 0.181,
+    "tread_m": 0.27,
+    "width_m": 0.9,
+    "foot_y_local": 5.9
+   },
+   "door_steps": [
+    {
+     "door": "door",
+     "risers": 3,
+     "riser_m": 0.172,
+     "depth_m": 0.9
+    }
+   ],
+   "openings": 6,
+   "ext_stair_world": [
+    [
+     50.35,
+     26.049999999999997
+    ],
+    [
+     50.35,
+     26.95
+    ],
+    [
+     44.7,
+     26.95
+    ],
+    [
+     44.7,
+     26.049999999999997
+    ]
+   ]
+  }
+ },
+ "checks": [
+  {
+   "name": "v3 grid vertices keep their v3 height (<= 1 mm)",
+   "ok": true,
+   "value": 0.0
+  },
+  {
+   "name": "new edge vertices lie on the original v3 surface (<= 1 mm)",
+   "ok": true,
+   "value": 1e-05
+  },
+  {
+   "name": "surface identical to v3 away from the new edges (<= 1 mm)",
+   "ok": true,
+   "value": 1e-05
+  },
+  {
+   "name": "surface vs v3 next to the new edges (plan tolerance 1 mm; deviations reported, not hidden)",
+   "ok": true,
+   "value": 2e-05,
+   "note": "edge cells get extra vertices exactly on ground_z, so they follow the true terrain more closely than the v3 0.15 m facets"
+  },
+  {
+   "name": "no holes: every sample hits the patch",
+   "ok": true,
+   "value": 0
+  },
+  {
+   "name": "new street edge within 2 cm of the exact v3 street definition",
+   "ok": true,
+   "value": 0.0159
+  },
+  {
+   "name": "road width within 2 cm of the exact v3 width (away from junctions)",
+   "ok": true,
+   "value": {
+    "n": 32,
+    "max": 0.01,
+    "mean": 0.0031,
+    "p95": 0.007
+   }
+  },
+  {
+   "name": "stair ends meet the patch at the v3 height (<= 1 mm)",
+   "ok": true,
+   "value": {
+    "bottom": {
+     "stair_end_z": 2.617,
+     "v3_surface_z": 2.617,
+     "new_surface_z": 2.617,
+     "diff_new_v3_m": 0.0,
+     "material_v3": "BO_Lane_path",
+     "material_new": "BO_Lane_path"
+    },
+    "top": {
+     "stair_end_z": 4.262,
+     "v3_surface_z": 4.2617,
+     "new_surface_z": 4.2617,
+     "diff_new_v3_m": 0.0,
+     "material_v3": "BO_Lane_path",
+     "material_new": "BO_Lane_path"
+    }
+   }
+  },
+  {
+   "name": "retaining walls stand on terrain, never on the street surface, bottoms buried (no floating)",
+   "ok": true,
+   "value": {
+    "on_street": 0,
+    "min_buried": 0.2
+   }
+  },
+  {
+   "name": "all key points (both streets, stair ends, W2 door) on one connected street network (new), as in v3",
+   "ok": true,
+   "value": {
+    "v3": true,
+    "new": true
+   }
+  },
+  {
+   "name": "patch is one closed surface: no open edges inside, no non-manifold edges",
+   "ok": true,
+   "value": {
+    "open": 0,
+    "nonmanifold": 0
+   }
+  },
+  {
+   "name": "seam to the untouched v3 terrain: height step <= 1 mm (no crack, no lip)",
+   "ok": true,
+   "value": 0.00021
+  },
+  {
+   "name": "original v3 terrain object unchanged",
+   "ok": true,
+   "value": "mesh/material/transform signature"
+  }
+ ],
+ "tolerances": {
+  "edge_m": 0.02,
+  "height_m": 0.001,
+  "width_m": 0.02
+ },
+ "v3_layout_objects": {
+  "TERRAIN_District_Zones": {
+   "type": "MESH",
+   "mesh": "4ce46a011394ac6322115162c81981ba",
+   "data": "TERRAIN_District_Heightfield",
+   "mats": [
+    "BO_Ground_dirt",
+    "BO_Lane_sidewalk",
+    "BO_Lane_road",
+    "BO_Lane_path",
+    "BO_Lane_largo",
+    "BO_Wall_Concrete"
+   ],
+   "mw": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "STAIR_District_Platforms": {
+   "type": "MESH",
+   "mesh": "94170bffd6725b9d11a4e15dfe334e43",
+   "data": "STAIR_District_Platforms",
+   "mats": [
+    "BO_Stair"
+   ],
+   "mw": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "WALL_District_Retaining_Rails": {
+   "type": "MESH",
+   "mesh": "8d581e862ce748584627d2dca10f72d3",
+   "data": "WALL_District_Retaining_Rails",
+   "mats": [
+    "BO_Wall_Concrete"
+   ],
+   "mw": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "BLD_M1_Mercadinho_Shell": {
+   "type": "MESH",
+   "mesh": "b894d4f59313d80300e2685a3fd23570",
+   "data": "BLD_M1_Mercadinho_Shell",
+   "mats": [
+    "BO_Foundation",
+    "BO_Floor",
+    "BO_Wall_ochre",
+    "BO_Shutter",
+    "BO_Roof_Slab",
+    "BO_Furniture",
+    "BO_Door"
+   ],
+   "mw": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "SIGN_M1_AguaGelada": {
+   "type": "MESH",
+   "mesh": "edd588a419e42ae3b5fcd17a218d4eab",
+   "data": "SIGN_M1_AguaGelada",
+   "mats": [
+    "BO_SignText"
+   ],
+   "mw": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "SIGN_M1_Mercadinho": {
+   "type": "MESH",
+   "mesh": "b007aed9c4ab77a472d3bf09a54f917d",
+   "data": "SIGN_M1_Mercadinho",
+   "mats": [
+    "BO_SignText"
+   ],
+   "mw": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "PROP_Plaza_TreeBench": {
+   "type": "MESH",
+   "mesh": "664e3e54b33cec0a56d958d693622371",
+   "data": "PROP_Plaza_TreeBench",
+   "mats": [
+    "BO_TreeTrunk",
+    "BO_TreeLeaf",
+    "BO_Wood",
+    "BO_Column"
+   ],
+   "mw": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "UTIL_District_Poles": {
+   "type": "MESH",
+   "mesh": "7c5d13554b1057d575811f872ee87a03",
+   "data": "UTIL_District_Poles",
+   "mats": [
+    "BO_Pole"
+   ],
+   "mw": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  }
+ },
+ "section": {
+  "vertices": 9536,
+  "triangles": 18694,
+  "boundary_lines": 4,
+  "boundary_points": 233,
+  "v3_grid_vertices_dropped_near_lines": 0,
+  "v3_cells_retriangulated": 631,
+  "v3_cells_reproduced_exactly": 7769,
+  "materials": {
+   "BO_Ground_dirt": 12269,
+   "BO_Lane_path": 6425
+  }
+ },
+ "elevation": {
+  "surface_vs_v3_surface_m": {
+   "n": 10355,
+   "max": 0.0,
+   "mean": 0.0,
+   "p95": 0.0
+  },
+  "worst_sample": [
+   1.52587890625e-05,
+   11.13,
+   37.91
+  ],
+  "samples_over_1mm": 0,
+  "away_from_edges_m": {
+   "n": 8945,
+   "max": 0.0,
+   "mean": 0.0,
+   "p95": 0.0
+  },
+  "within_25cm_of_new_edges_m": {
+   "n": 1410,
+   "max": 0.0,
+   "mean": 0.0,
+   "p95": 0.0
+  },
+  "samples": 10355,
+  "samples_without_surface": 0,
+  "interior_vertices_vs_ground_z_m": {
+   "n": 8585,
+   "max": 0.0,
+   "mean": 0.0,
+   "p95": 0.0
+  },
+  "new_edge_vertices_vs_v3_surface_m": {
+   "n": 951,
+   "max": 0.0,
+   "mean": 0.0,
+   "p95": 0.0
+  }
+ },
+ "edge_position": {
+  "new_boundary_vs_exact_m": {
+   "n": 458,
+   "max": 0.0159,
+   "mean": 0.0017,
+   "p95": 0.0057
+  },
+  "v3_boundary_vs_exact_m": {
+   "n": 453,
+   "max": 0.0731,
+   "mean": 0.0283,
+   "p95": 0.0621
+  },
+  "v3_edge_to_new_edge_shift_m": {
+   "n": 151,
+   "max": 0.0718,
+   "mean": 0.0284,
+   "p95": 0.0612
+  }
+ },
+ "road_width": {
+  "samples": 32,
+  "by_street": [
+   "S1",
+   "S11",
+   "S2"
+  ],
+  "new_vs_exact_abs_m": {
+   "n": 32,
+   "max": 0.01,
+   "mean": 0.0031,
+   "p95": 0.007
+  },
+  "v3_vs_exact_abs_m": {
+   "n": 32,
+   "max": 0.138,
+   "mean": 0.0505,
+   "p95": 0.086
+  },
+  "exact_vs_design_abs_m": {
+   "n": 32,
+   "max": 0.037,
+   "mean": 0.0047,
+   "p95": 0.031
+  },
+  "new_centreline_offset_m": {
+   "n": 32,
+   "max": 0.004,
+   "mean": 0.0012,
+   "p95": 0.003
+  },
+  "rows": [
+   {
+    "street": "S1",
+    "s": 17.8,
+    "design": 2.544,
+    "exact": 2.544,
+    "new": 2.542,
+    "v3": 2.565,
+    "new_centre_offset": 0.001
+   },
+   {
+    "street": "S1",
+    "s": 18.0,
+    "design": 2.544,
+    "exact": 2.556,
+    "new": 2.556,
+    "v3": 2.565,
+    "new_centre_offset": 0.001
+   },
+   {
+    "street": "S1",
+    "s": 18.2,
+    "design": 2.573,
+    "exact": 2.573,
+    "new": 2.575,
+    "v3": 2.435,
+    "new_centre_offset": 0.002
+   },
+   {
+    "street": "S1",
+    "s": 18.5,
+    "design": 2.573,
+    "exact": 2.582,
+    "new": 2.584,
+    "v3": 2.59,
+    "new_centre_offset": 0.003
+   },
+   {
+    "street": "S1",
+    "s": 18.8,
+    "design": 2.597,
+    "exact": 2.597,
+    "new": 2.598,
+    "v3": 2.62,
+    "new_centre_offset": 0.002
+   },
+   {
+    "street": "S1",
+    "s": 19.0,
+    "design": 2.597,
+    "exact": 2.601,
+    "new": 2.606,
+    "v3": 2.64,
+    "new_centre_offset": 0.003
+   },
+   {
+    "street": "S1",
+    "s": 19.2,
+    "design": 2.617,
+    "exact": 2.617,
+    "new": 2.617,
+    "v3": 2.66,
+    "new_centre_offset": 0.001
+   },
+   {
+    "street": "S1",
+    "s": 19.5,
+    "design": 2.617,
+    "exact": 2.617,
+    "new": 2.621,
+    "v3": 2.66,
+    "new_centre_offset": 0.002
+   },
+   {
+    "street": "S1",
+    "s": 19.8,
+    "design": 2.631,
+    "exact": 2.631,
+    "new": 2.631,
+    "v3": 2.675,
+    "new_centre_offset": 0.0
+   },
+   {
+    "street": "S1",
+    "s": 20.0,
+    "design": 2.631,
+    "exact": 2.631,
+    "new": 2.633,
+    "v3": 2.55,
+    "new_centre_offset": 0.001
+   },
+   {
+    "street": "S1",
+    "s": 20.2,
+    "design": 2.639,
+    "exact": 2.639,
+    "new": 2.636,
+    "v3": 2.76,
+    "new_centre_offset": 0.002
+   },
+   {
+    "street": "S1",
+    "s": 27.0,
+    "design": 2.271,
+    "exact": 2.308,
+    "new": 2.302,
+    "v3": 2.25,
+    "new_centre_offset": 0.001
+   },
+   {
+    "street": "S1",
+    "s": 27.2,
+    "design": 2.271,
+    "exact": 2.271,
+    "new": 2.27,
+    "v3": 2.25,
+    "new_centre_offset": 0.0
+   },
+   {
+    "street": "S1",
+    "s": 27.5,
+    "design": 2.271,
+    "exact": 2.271,
+    "new": 2.264,
+    "v3": 2.32,
+    "new_centre_offset": 0.001
+   },
+   {
+    "street": "S1",
+    "s": 27.8,
+    "design": 2.236,
+    "exact": 2.236,
+    "new": 2.236,
+    "v3": 2.29,
+    "new_centre_offset": 0.0
+   },
+   {
+    "street": "S1",
+    "s": 28.0,
+    "design": 2.236,
+    "exact": 2.236,
+    "new": 2.231,
+    "v3": 2.195,
+    "new_centre_offset": 0.001
+   },
+   {
+    "street": "S1",
+    "s": 28.2,
+    "design": 2.207,
+    "exact": 2.208,
+    "new": 2.21,
+    "v3": 2.13,
+    "new_centre_offset": 0.001
+   },
+   {
+    "street": "S1",
+    "s": 28.5,
+    "design": 2.207,
+    "exact": 2.207,
+    "new": 2.203,
+    "v3": 2.29,
+    "new_centre_offset": 0.0
+   },
+   {
+    "street": "S2",
+    "s": 3.2,
+    "design": 2.055,
+    "exact": 2.068,
+    "new": 2.07,
+    "v3": 2.005,
+    "new_centre_offset": 0.0
+   },
+   {
+    "street": "S2",
+    "s": 3.5,
+    "design": 2.055,
+    "exact": 2.055,
+    "new": 2.057,
+    "v3": 2.065,
+    "new_centre_offset": 0.001
+   },
+   {
+    "street": "S2",
+    "s": 3.8,
+    "design": 2.055,
+    "exact": 2.055,
+    "new": 2.045,
+    "v3": 2.065,
+    "new_centre_offset": 0.001
+   },
+   {
+    "street": "S2",
+    "s": 4.0,
+    "design": 2.031,
+    "exact": 2.031,
+    "new": 2.034,
+    "v3": 2.005,
+    "new_centre_offset": 0.001
+   },
+   {
+    "street": "S2",
+    "s": 4.2,
+    "design": 2.031,
+    "exact": 2.031,
+    "new": 2.029,
+    "v3": 2.075,
+    "new_centre_offset": 0.001
+   },
+   {
+    "street": "S2",
+    "s": 4.5,
+    "design": 2.002,
+    "exact": 2.013,
+    "new": 2.015,
+    "v3": 2.075,
+    "new_centre_offset": 0.001
+   },
+   {
+    "street": "S2",
+    "s": 4.8,
+    "design": 2.002,
+    "exact": 2.002,
+    "new": 2.005,
+    "v3": 2.005,
+    "new_centre_offset": 0.002
+   },
+   {
+    "street": "S2",
+    "s": 5.0,
+    "design": 1.969,
+    "exact": 2.0,
+    "new": 1.999,
+    "v3": 2.085,
+    "new_centre_offset": 0.0
+   },
+   {
+    "street": "S11",
+    "s": 3.5,
+    "design": 1.414,
+    "exact": 1.414,
+    "new": 1.412,
+    "v3": 1.5,
+    "new_centre_offset": 0.001
+   },
+   {
+    "street": "S11",
+    "s": 3.8,
+    "design": 1.379,
+    "exact": 1.379,
+    "new": 1.384,
+    "v3": 1.315,
+    "new_centre_offset": 0.001
+   },
+   {
+    "street": "S11",
+    "s": 4.0,
+    "design": 1.379,
+    "exact": 1.379,
+    "new": 1.374,
+    "v3": 1.345,
+    "new_centre_offset": 0.001
+   },
+   {
+    "street": "S11",
+    "s": 4.2,
+    "design": 1.346,
+    "exact": 1.377,
+    "new": 1.369,
+    "v3": 1.455,
+    "new_centre_offset": 0.004
+   },
+   {
+    "street": "S11",
+    "s": 4.5,
+    "design": 1.346,
+    "exact": 1.346,
+    "new": 1.344,
+    "v3": 1.295,
+    "new_centre_offset": 0.0
+   },
+   {
+    "street": "S11",
+    "s": 4.8,
+    "design": 1.346,
+    "exact": 1.346,
+    "new": 1.34,
+    "v3": 1.3,
+    "new_centre_offset": 0.002
+   }
+  ]
+ },
+ "stairs": {
+  "stair": "S2_PLT_A (v3, unchanged)",
+  "tread_points": 50,
+  "on_street_surface_new": 50,
+  "on_street_surface_v3": 41,
+  "tread_points_outside_street_edge": 0,
+  "max_tread_overhang_beyond_street_edge_m": 0.0,
+  "joints": {
+   "bottom": {
+    "stair_end_z": 2.617,
+    "v3_surface_z": 2.617,
+    "new_surface_z": 2.617,
+    "diff_new_v3_m": 0.0,
+    "material_v3": "BO_Lane_path",
+    "material_new": "BO_Lane_path"
+   },
+   "top": {
+    "stair_end_z": 4.262,
+    "v3_surface_z": 4.2617,
+    "new_surface_z": 4.2617,
+    "diff_new_v3_m": 0.0,
+    "material_v3": "BO_Lane_path",
+    "material_new": "BO_Lane_path"
+   }
+  },
+  "note": "v3 stair width 1.99 m vs path width; any overhang is a property of the v3 stair, identical before/after"
+ },
+ "retaining_walls": {
+  "footprint_points": 12,
+  "wall_pieces": 3,
+  "on_street_surface_new": 0,
+  "on_street_surface_v3": 0,
+  "min_distance_to_street_edge_m": 1.445,
+  "wall_bottom_below_surface_m": {
+   "n": 12,
+   "max": 0.3537,
+   "mean": 0.2577,
+   "p95": 0.3405
+  }
+ },
+ "connectivity": {
+  "key_points": {
+   "S1_first": [
+    14.41,
+    24.47
+   ],
+   "S1_last": [
+    20.54,
+    35.97
+   ],
+   "S2_first": [
+    15.8,
+    33.2
+   ],
+   "S2_last": [
+    8.88,
+    38.55
+   ],
+   "stair_bottom": [
+    14.8,
+    33.95
+   ],
+   "stair_top": [
+    12.31,
+    35.8
+   ],
+   "W2_front_door_apron": [
+    16.4,
+    30.05
+   ]
+  },
+  "component_and_distance": {
+   "v3": {
+    "S1_first": [
+     1,
+     0.1
+    ],
+    "S1_last": [
+     1,
+     0.08
+    ],
+    "S2_first": [
+     1,
+     0.14
+    ],
+    "S2_last": [
+     1,
+     0.05
+    ],
+    "stair_bottom": [
+     1,
+     0.11
+    ],
+    "stair_top": [
+     1,
+     0.1
+    ],
+    "W2_front_door_apron": [
+     1,
+     0.74
+    ]
+   },
+   "new": {
+    "S1_first": [
+     1,
+     0.1
+    ],
+    "S1_last": [
+     1,
+     0.08
+    ],
+    "S2_first": [
+     1,
+     0.14
+    ],
+    "S2_last": [
+     1,
+     0.05
+    ],
+    "stair_bottom": [
+     1,
+     0.11
+    ],
+    "stair_top": [
+     1,
+     0.1
+    ],
+    "W2_front_door_apron": [
+     1,
+     0.74
+    ]
+   }
+  },
+  "single_network": {
+   "v3": true,
+   "new": true
+  }
+ },
+ "mesh": {
+  "open_edges_inside_section": 0,
+  "non_manifold_edges": 0,
+  "min_triangle_angle_deg": 0.15,
+  "triangles_with_angle_below_5deg": 267,
+  "seam_to_v3_terrain_dz_m": {
+   "n": 1596,
+   "max": 0.0002,
+   "mean": 0.0,
+   "p95": 0.0002
+  }
+ },
+ "passed": true,
+ "cameras": [
+  "CAM_SE_01_Edge_Closeup",
+  "CAM_SE_02_Street_Eye",
+  "CAM_SE_03_Overhead",
+  "CAM_SE_04_Stair_Wall",
+  "CAM_SE_05_From_Platform"
+ ]
+}

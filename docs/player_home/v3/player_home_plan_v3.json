@@ -1,0 +1,361 @@
+{
+ "old": {
+  "G": {
+   "SALA": 17.17,
+   "PAIS": 7.39,
+   "BANHO": 3.18,
+   "ESCADA": 3.91
+  },
+  "F": {
+   "HALL": 6.58,
+   "IRMAOS": 12.01,
+   "JOGADOR": 5.85,
+   "DEPOSITO": 3.71,
+   "ESCADA": 3.27
+  }
+ },
+ "new": {
+  "G": {
+   "SALA_JANTAR": 18.25,
+   "COZINHA": 7.83,
+   "PAIS": 8.16,
+   "BANHO": 3.33,
+   "ESCADA": 4.19
+  },
+  "F": {
+   "HALL": 12.39,
+   "IRMAOS": 13.0,
+   "DEPOSITO": 4.32,
+   "JOGADOR": 6.84,
+   "ESCADA": 3.51
+  }
+ },
+ "inscribed_diameter_m": {
+  "old": {
+   "G": {
+    "SALA": 2.8,
+    "PAIS": 2.4,
+    "BANHO": 1.6,
+    "ESCADA": 1.0
+   },
+   "F": {
+    "HALL": 2.2,
+    "IRMAOS": 3.0,
+    "JOGADOR": 2.1,
+    "DEPOSITO": 1.6,
+    "ESCADA": 0.9
+   }
+  },
+  "new": {
+   "G": {
+    "SALA_JANTAR": 3.5,
+    "COZINHA": 2.6,
+    "PAIS": 2.8,
+    "BANHO": 1.6,
+    "ESCADA": 1.1
+   },
+   "F": {
+    "HALL": 2.5,
+    "IRMAOS": 3.5,
+    "DEPOSITO": 1.5,
+    "JOGADOR": 2.3,
+    "ESCADA": 0.9
+   }
+  }
+ },
+ "connectivity": {
+  "old_G_r0.3": {
+   "all_connected": true,
+   "components": [
+    [
+     "entrada",
+     1
+    ],
+    [
+     "banho",
+     1
+    ],
+    [
+     "pais",
+     1
+    ],
+    [
+     "cozinha",
+     1
+    ],
+    [
+     "pe_escada",
+     1
+    ]
+   ]
+  },
+  "old_G_r0.4": {
+   "all_connected": false,
+   "components": [
+    [
+     "entrada",
+     0
+    ],
+    [
+     "banho",
+     2
+    ],
+    [
+     "pais",
+     0
+    ],
+    [
+     "cozinha",
+     1
+    ],
+    [
+     "pe_escada",
+     1
+    ]
+   ]
+  },
+  "old_F_r0.3": {
+   "all_connected": true,
+   "components": [
+    [
+     "patamar",
+     1
+    ],
+    [
+     "irmaos",
+     1
+    ],
+    [
+     "storage",
+     1
+    ],
+    [
+     "jogador",
+     1
+    ]
+   ]
+  },
+  "old_F_r0.4": {
+   "all_connected": false,
+   "components": [
+    [
+     "patamar",
+     2
+    ],
+    [
+     "irmaos",
+     1
+    ],
+    [
+     "storage",
+     4
+    ],
+    [
+     "jogador",
+     3
+    ]
+   ]
+  },
+  "new_G_r0.3": {
+   "all_connected": true,
+   "components": [
+    [
+     "entrada",
+     1
+    ],
+    [
+     "sofa",
+     1
+    ],
+    [
+     "mesa",
+     1
+    ],
+    [
+     "banho",
+     1
+    ],
+    [
+     "pais",
+     1
+    ],
+    [
+     "pais_dentro",
+     1
+    ],
+    [
+     "cozinha",
+     1
+    ],
+    [
+     "pe_escada",
+     1
+    ],
+    [
+     "alcova",
+     1
+    ]
+   ]
+  },
+  "new_G_r0.4": {
+   "all_connected": false,
+   "components": [
+    [
+     "entrada",
+     0
+    ],
+    [
+     "sofa",
+     0
+    ],
+    [
+     "mesa",
+     1
+    ],
+    [
+     "banho",
+     0
+    ],
+    [
+     "pais",
+     1
+    ],
+    [
+     "pais_dentro",
+     4
+    ],
+    [
+     "cozinha",
+     1
+    ],
+    [
+     "pe_escada",
+     1
+    ],
+    [
+     "alcova",
+     1
+    ]
+   ]
+  },
+  "new_F_r0.3": {
+   "all_connected": true,
+   "components": [
+    [
+     "patamar",
+     1
+    ],
+    [
+     "irmaos",
+     1
+    ],
+    [
+     "storage",
+     1
+    ],
+    [
+     "jogador",
+     1
+    ],
+    [
+     "corredor",
+     1
+    ],
+    [
+     "balcao",
+     1
+    ]
+   ]
+  },
+  "new_F_r0.4": {
+   "all_connected": false,
+   "components": [
+    [
+     "patamar",
+     2
+    ],
+    [
+     "irmaos",
+     0
+    ],
+    [
+     "storage",
+     3
+    ],
+    [
+     "jogador",
+     4
+    ],
+    [
+     "corredor",
+     2
+    ],
+    [
+     "balcao",
+     0
+    ]
+   ]
+  }
+ },
+ "passage_clear_width_new_with_furniture_m": {
+  "porta_entrada -> mesa": 0.7,
+  "porta_entrada -> porta_pais": 0.7,
+  "sala -> cozinha": 0.7,
+  "cozinha -> pe da escada": 0.8,
+  "sala -> banho": 0.6,
+  "patamar -> quarto irmaos": 0.6,
+  "patamar -> deposito": 0.7,
+  "patamar -> jogador": 0.7
+ },
+ "passage_clear_width_old_no_furniture_m": {
+  "porta_entrada -> porta_pais": 0.0,
+  "sala -> cozinha": 0.7,
+  "cozinha -> pe da escada": 0.9
+ },
+ "camera_free_fraction": {
+  "old_G_1.3m": 0.427,
+  "old_G_2.0m": 0.224,
+  "old_F_1.3m": 0.409,
+  "old_F_2.0m": 0.206,
+  "new_G_1.3m": 0.541,
+  "new_G_2.0m": 0.378,
+  "new_F_1.3m": 0.398,
+  "new_F_2.0m": 0.237
+ },
+ "footprint": {
+  "old_outer": [
+   6.0,
+   6.4
+  ],
+  "new_outer": [
+   6.8,
+   7.0
+  ],
+  "old_inner_m2": 33.1,
+  "new_inner_m2": 41.7
+ },
+ "neighbours_world": {
+  "house_old": [
+   24.0,
+   17.6,
+   30.0,
+   24.0
+  ],
+  "house_new": [
+   23.2,
+   17.6,
+   30.0,
+   24.6
+  ],
+  "west R07 east wall x=22.0": {
+   "gap_old": 2.0,
+   "gap_new": 1.2
+  },
+  "north H3 south wall y=25.6": {
+   "gap_old": 1.6,
+   "gap_new": 1.0
+  },
+  "south alley A1 (y 15.6-17.6)": "unchanged",
+  "east passage A3 / exterior stair": "unchanged"
+ }
+}

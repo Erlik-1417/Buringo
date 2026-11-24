@@ -1,0 +1,1110 @@
+{
+ "version": "composition_test_v1",
+ "source_home": "C:\\Users\\erlik\\Desktop\\favela\\favela_stage1_v10_home.blend",
+ "source_home_md5": "e4e82b802c729d761a9648562bb64483",
+ "source_layout": "C:\\Users\\erlik\\Desktop\\favela\\favela_neighborhood_60x60_stageA_v3.blend",
+ "test_area_xy": [
+  13.0,
+  0.0,
+  53.0,
+  37.0
+ ],
+ "units": {
+  "W1": {
+   "label": "Two-storey house facing Rua da Volta, rooftop stair room",
+   "logic": "B-type two storeys on the narrow strip; upper floor raw brick (later phase); roof reached by a corner stair room",
+   "width_m": 6.0,
+   "depth_m": 4.3,
+   "storeys": 2,
+   "ground_floor_m2": 25.8,
+   "gross_floor_m2": 51.6,
+   "ffl_world_m": 1.997,
+   "roof_top_m": 5.9,
+   "approx_max_height_above_ffl_m": 9.6,
+   "party_sides": [
+    "left"
+   ],
+   "floor_rects": [
+    [
+     0.0,
+     0.0,
+     6.0,
+     4.3
+    ],
+    [
+     0.0,
+     0.0,
+     6.0,
+     4.3
+    ]
+   ],
+   "ext_stair": null,
+   "door_steps": [
+    {
+     "door": "door",
+     "risers": 2,
+     "riser_m": 0.1,
+     "depth_m": 0.6
+    }
+   ],
+   "openings": 12,
+   "ext_stair_world": null
+  },
+  "W2": {
+   "label": "Three-storey expanded corner house, front balcony, partial third floor with terrace",
+   "logic": "Archetype C logic vertically: plastered phase 1, half-plastered phase 2, phase 3 concrete frame + brick over the north 3.6 m only, rest is a terrace",
+   "width_m": 6.0,
+   "depth_m": 4.4,
+   "storeys": 3,
+   "ground_floor_m2": 26.4,
+   "gross_floor_m2": 68.6,
+   "ffl_world_m": 2.502,
+   "roof_top_m": 8.85,
+   "approx_max_height_above_ffl_m": 9.8,
+   "party_sides": [
+    "right"
+   ],
+   "floor_rects": [
+    [
+     0.0,
+     0.0,
+     6.0,
+     4.4
+    ],
+    [
+     0.0,
+     0.0,
+     6.0,
+     4.4
+    ],
+    [
+     0.0,
+     0.0,
+     3.6,
+     4.4
+    ]
+   ],
+   "ext_stair": null,
+   "door_steps": [
+    {
+     "door": "door",
+     "risers": 2,
+     "riser_m": 0.104,
+     "depth_m": 0.6
+    }
+   ],
+   "openings": 15,
+   "ext_stair_world": null
+  },
+  "S1": {
+   "label": "Two-storey house on Rua Principal by the Escada Sul, small balcony, stair room + laundry lean-to",
+   "logic": "B-type attached house next to the public stair; plaster only where finished; roof terrace with stair room and corrugated laundry roof",
+   "width_m": 5.7,
+   "depth_m": 6.4,
+   "storeys": 2,
+   "ground_floor_m2": 36.5,
+   "gross_floor_m2": 73.0,
+   "ffl_world_m": 0.629,
+   "roof_top_m": 5.9,
+   "approx_max_height_above_ffl_m": 9.6,
+   "party_sides": [
+    "right"
+   ],
+   "floor_rects": [
+    [
+     0.0,
+     0.0,
+     5.7,
+     6.4
+    ],
+    [
+     0.0,
+     0.0,
+     5.7,
+     6.4
+    ]
+   ],
+   "ext_stair": null,
+   "door_steps": [
+    {
+     "door": "door",
+     "risers": 2,
+     "riser_m": 0.101,
+     "depth_m": 0.6
+    }
+   ],
+   "openings": 12,
+   "ext_stair_world": null
+  },
+  "S2": {
+   "label": "Single-storey bar + home, unfinished roof terrace with starter bars and side stair",
+   "logic": "D-type modest low unit between taller neighbours: steel roll-up bar front, laje used as terrace, starter bars waiting for a second floor",
+   "width_m": 5.4,
+   "depth_m": 6.5,
+   "storeys": 1,
+   "ground_floor_m2": 35.1,
+   "gross_floor_m2": 35.1,
+   "ffl_world_m": 0.772,
+   "roof_top_m": 2.95,
+   "approx_max_height_above_ffl_m": 3.9,
+   "party_sides": [
+    "left"
+   ],
+   "floor_rects": [
+    [
+     0.0,
+     0.0,
+     5.4,
+     6.5
+    ]
+   ],
+   "ext_stair": {
+    "side": "right",
+    "risers": 18,
+    "riser_m": 0.181,
+    "tread_m": 0.27,
+    "width_m": 0.85,
+    "foot_y_local": 0.31
+   },
+   "door_steps": [
+    {
+     "door": "roll",
+     "risers": 1,
+     "riser_m": 0.169,
+     "depth_m": 0.3
+    },
+    {
+     "door": "door",
+     "risers": 1,
+     "riser_m": 0.129,
+     "depth_m": 0.3
+    }
+   ],
+   "openings": 5,
+   "ext_stair_world": [
+    [
+     13.95,
+     7.29
+    ],
+    [
+     13.099999999999998,
+     7.29
+    ],
+    [
+     13.099999999999998,
+     1.2500000000000009
+    ],
+    [
+     13.95,
+     1.2500000000000009
+    ]
+   ]
+  },
+  "S3": {
+   "label": "Three-storey expanded house: ground + separate upper flat by external stair + partial third floor",
+   "logic": "Closest to approved archetype C: phase 1 plastered, phase 2 a second household reached by an external concrete stair, phase 3 frame + brick over the rear 3.5 m with a front terrace",
+   "width_m": 6.2,
+   "depth_m": 6.5,
+   "storeys": 3,
+   "ground_floor_m2": 40.3,
+   "gross_floor_m2": 102.3,
+   "ffl_world_m": 0.533,
+   "roof_top_m": 8.85,
+   "approx_max_height_above_ffl_m": 8.85,
+   "party_sides": [],
+   "floor_rects": [
+    [
+     0.0,
+     0.0,
+     6.2,
+     6.5
+    ],
+    [
+     0.0,
+     0.0,
+     6.2,
+     6.5
+    ],
+    [
+     0.0,
+     3.0,
+     6.2,
+     6.5
+    ]
+   ],
+   "ext_stair": {
+    "side": "left",
+    "risers": 19,
+    "riser_m": 0.176,
+    "tread_m": 0.27,
+    "width_m": 0.9,
+    "foot_y_local": -0.26
+   },
+   "door_steps": [
+    {
+     "door": "door",
+     "risers": 1,
+     "riser_m": 0.117,
+     "depth_m": 0.3
+    }
+   ],
+   "openings": 18,
+   "ext_stair_world": [
+    [
+     35.95,
+     7.960000000000001
+    ],
+    [
+     35.05,
+     7.960000000000001
+    ],
+    [
+     35.05,
+     1.2999999999999998
+    ],
+    [
+     35.95,
+     1.2999999999999998
+    ]
+   ]
+  },
+  "S4": {
+   "label": "Two-storey house: plastered ground floor, newest brick room upstairs under a corrugated metal roof",
+   "logic": "Modest D-type unit closing the south street front; the latest upper room is still roofed with corrugated sheet (no slab yet) - the cheap first stage before a laje",
+   "width_m": 5.4,
+   "depth_m": 5.6,
+   "storeys": 2,
+   "ground_floor_m2": 30.2,
+   "gross_floor_m2": 60.5,
+   "ffl_world_m": 0.518,
+   "roof_top_m": 5.9,
+   "approx_max_height_above_ffl_m": 5.9,
+   "party_sides": [
+    "right"
+   ],
+   "floor_rects": [
+    [
+     0.0,
+     0.0,
+     5.4,
+     5.6
+    ],
+    [
+     0.0,
+     0.0,
+     5.4,
+     5.6
+    ]
+   ],
+   "ext_stair": null,
+   "door_steps": [
+    {
+     "door": "door",
+     "risers": 1,
+     "riser_m": 0.118,
+     "depth_m": 0.3
+    }
+   ],
+   "openings": 10,
+   "ext_stair_world": null
+  },
+  "E1": {
+   "label": "Two-storey house on Beco do Mercado, rooftop stair/laundry room",
+   "logic": "D-type attached unit back-to-back with E2; plaster on the ground floor only; small functional roof room in the corner",
+   "width_m": 5.1,
+   "depth_m": 4.8,
+   "storeys": 2,
+   "ground_floor_m2": 24.5,
+   "gross_floor_m2": 49.0,
+   "ffl_world_m": 2.341,
+   "roof_top_m": 5.9,
+   "approx_max_height_above_ffl_m": 9.6,
+   "party_sides": [
+    "right",
+    "back"
+   ],
+   "floor_rects": [
+    [
+     0.0,
+     0.0,
+     5.1,
+     4.8
+    ],
+    [
+     0.0,
+     0.0,
+     5.1,
+     4.8
+    ]
+   ],
+   "ext_stair": null,
+   "door_steps": [
+    {
+     "door": "door",
+     "risers": 1,
+     "riser_m": 0.174,
+     "depth_m": 0.3
+    }
+   ],
+   "openings": 9,
+   "ext_stair_world": null
+  },
+  "E2": {
+   "label": "Expanded house facing the ring road: plaster-patched ground floor, rear brick upper floor, terrace + external stair",
+   "logic": "Archetype C at small scale: phase-2 frame + brick room over the rear 3.0 m, front terrace reached by an external concrete stair along the open north side",
+   "width_m": 5.3,
+   "depth_m": 5.0,
+   "storeys": 2,
+   "ground_floor_m2": 26.5,
+   "gross_floor_m2": 42.4,
+   "ffl_world_m": 2.036,
+   "roof_top_m": 5.9,
+   "approx_max_height_above_ffl_m": 5.9,
+   "party_sides": [
+    "left",
+    "back"
+   ],
+   "floor_rects": [
+    [
+     0.0,
+     0.0,
+     5.3,
+     5.0
+    ],
+    [
+     0.0,
+     2.0,
+     5.3,
+     5.0
+    ]
+   ],
+   "ext_stair": {
+    "side": "right",
+    "risers": 16,
+    "riser_m": 0.181,
+    "tread_m": 0.27,
+    "width_m": 0.9,
+    "foot_y_local": 5.9
+   },
+   "door_steps": [
+    {
+     "door": "door",
+     "risers": 3,
+     "riser_m": 0.172,
+     "depth_m": 0.9
+    }
+   ],
+   "openings": 6,
+   "ext_stair_world": [
+    [
+     50.35,
+     26.049999999999997
+    ],
+    [
+     50.35,
+     26.95
+    ],
+    [
+     44.7,
+     26.95
+    ],
+    [
+     44.7,
+     26.049999999999997
+    ]
+   ]
+  }
+ },
+ "checks": [
+  {
+   "name": "protected Stage-1 meshes identical to V10.1 source (mesh, materials, transform relative to block root)",
+   "ok": true,
+   "value": "94/94",
+   "diffs": []
+  },
+  {
+   "name": "player home objects present and identical",
+   "ok": true,
+   "value": 22
+  },
+  {
+   "name": "W1 footprint clear of streets (>=0.2 m), stairs/plaza/block keep-out, platform edges",
+   "ok": true,
+   "value": {
+    "street": 0,
+    "obs": 0,
+    "edge": 0
+   }
+  },
+  {
+   "name": "W2 footprint clear of streets (>=0.2 m), stairs/plaza/block keep-out, platform edges",
+   "ok": true,
+   "value": {
+    "street": 0,
+    "obs": 0,
+    "edge": 0
+   }
+  },
+  {
+   "name": "S1 footprint clear of streets (>=0.2 m), stairs/plaza/block keep-out, platform edges",
+   "ok": true,
+   "value": {
+    "street": 0,
+    "obs": 0,
+    "edge": 0
+   }
+  },
+  {
+   "name": "S2 footprint clear of streets (>=0.2 m), stairs/plaza/block keep-out, platform edges",
+   "ok": true,
+   "value": {
+    "street": 0,
+    "obs": 0,
+    "edge": 0
+   }
+  },
+  {
+   "name": "S2 external stair clear of streets and protected cells",
+   "ok": true,
+   "value": {
+    "street": 0,
+    "obs": 0,
+    "edge": 0
+   }
+  },
+  {
+   "name": "S3 footprint clear of streets (>=0.2 m), stairs/plaza/block keep-out, platform edges",
+   "ok": true,
+   "value": {
+    "street": 0,
+    "obs": 0,
+    "edge": 0
+   }
+  },
+  {
+   "name": "S3 external stair clear of streets and protected cells",
+   "ok": true,
+   "value": {
+    "street": 0,
+    "obs": 0,
+    "edge": 0
+   }
+  },
+  {
+   "name": "S4 footprint clear of streets (>=0.2 m), stairs/plaza/block keep-out, platform edges",
+   "ok": true,
+   "value": {
+    "street": 0,
+    "obs": 0,
+    "edge": 0
+   }
+  },
+  {
+   "name": "E1 footprint clear of streets (>=0.2 m), stairs/plaza/block keep-out, platform edges",
+   "ok": true,
+   "value": {
+    "street": 0,
+    "obs": 0,
+    "edge": 0
+   }
+  },
+  {
+   "name": "E2 footprint clear of streets (>=0.2 m), stairs/plaza/block keep-out, platform edges",
+   "ok": true,
+   "value": {
+    "street": 0,
+    "obs": 0,
+    "edge": 0
+   }
+  },
+  {
+   "name": "E2 external stair clear of streets and protected cells",
+   "ok": true,
+   "value": {
+    "street": 0,
+    "obs": 0,
+    "edge": 0
+   }
+  },
+  {
+   "name": "new units do not overlap each other",
+   "ok": true,
+   "value": []
+  },
+  {
+   "name": "H1 keeps >= 1.0 m clearance to every new unit",
+   "ok": true,
+   "value": []
+  },
+  {
+   "name": "H2 keeps >= 1.0 m clearance to every new unit",
+   "ok": true,
+   "value": []
+  },
+  {
+   "name": "H3 keeps >= 1.0 m clearance to every new unit",
+   "ok": true,
+   "value": []
+  },
+  {
+   "name": "H4 keeps >= 1.0 m clearance to every new unit",
+   "ok": true,
+   "value": []
+  },
+  {
+   "name": "market keeps >= 0.6 m clearance to new units",
+   "ok": true,
+   "value": {
+    "E1": 0.7,
+    "E2": 0.7
+   }
+  },
+  {
+   "name": "existing entrances (H1 player home, H2) not obstructed (>= 2 m to new units)",
+   "ok": true,
+   "value": [
+    [
+     "H1",
+     4.88
+    ],
+    [
+     "H2",
+     8.15
+    ]
+   ]
+  },
+  {
+   "name": "W1 no wedding-cake massing (upper floors keep >= 3 ground-floor wall lines, <= 1 setback)",
+   "ok": true,
+   "value": {
+    "kept_lines": [
+     4
+    ],
+    "setbacks": 0
+   }
+  },
+  {
+   "name": "W1 credible dimensions (min side >= 4.3 m, ground floor >= 24 m2)",
+   "ok": true,
+   "value": [
+    6.0,
+    4.3
+   ]
+  },
+  {
+   "name": "W1 door steps risers <= 0.18 m, depth <= front apron",
+   "ok": true,
+   "value": {
+    "door": "door",
+    "risers": 2,
+    "riser_m": 0.1,
+    "depth_m": 0.6
+   }
+  },
+  {
+   "name": "W1 roof stair room is functional-size, on two outer walls (supported), <= 25 % of roof",
+   "ok": true,
+   "value": {
+    "touch": 2,
+    "share": 0.17
+   }
+  },
+  {
+   "name": "W2 no wedding-cake massing (upper floors keep >= 3 ground-floor wall lines, <= 1 setback)",
+   "ok": true,
+   "value": {
+    "kept_lines": [
+     4,
+     3
+    ],
+    "setbacks": 1
+   }
+  },
+  {
+   "name": "W2 credible dimensions (min side >= 4.3 m, ground floor >= 24 m2)",
+   "ok": true,
+   "value": [
+    6.0,
+    4.4
+   ]
+  },
+  {
+   "name": "W2 door steps risers <= 0.18 m, depth <= front apron",
+   "ok": true,
+   "value": {
+    "door": "door",
+    "risers": 2,
+    "riser_m": 0.104,
+    "depth_m": 0.6
+   }
+  },
+  {
+   "name": "S1 no wedding-cake massing (upper floors keep >= 3 ground-floor wall lines, <= 1 setback)",
+   "ok": true,
+   "value": {
+    "kept_lines": [
+     4
+    ],
+    "setbacks": 0
+   }
+  },
+  {
+   "name": "S1 credible dimensions (min side >= 4.3 m, ground floor >= 24 m2)",
+   "ok": true,
+   "value": [
+    5.7,
+    6.4
+   ]
+  },
+  {
+   "name": "S1 door steps risers <= 0.18 m, depth <= front apron",
+   "ok": true,
+   "value": {
+    "door": "door",
+    "risers": 2,
+    "riser_m": 0.101,
+    "depth_m": 0.6
+   }
+  },
+  {
+   "name": "S1 roof stair room is functional-size, on two outer walls (supported), <= 25 % of roof",
+   "ok": true,
+   "value": {
+    "touch": 2,
+    "share": 0.12
+   }
+  },
+  {
+   "name": "S2 no wedding-cake massing (upper floors keep >= 3 ground-floor wall lines, <= 1 setback)",
+   "ok": true,
+   "value": {
+    "kept_lines": [],
+    "setbacks": 0
+   }
+  },
+  {
+   "name": "S2 credible dimensions (min side >= 4.3 m, ground floor >= 24 m2)",
+   "ok": true,
+   "value": [
+    5.4,
+    6.5
+   ]
+  },
+  {
+   "name": "S2 external stair risers <= 0.19 m",
+   "ok": true,
+   "value": {
+    "side": "right",
+    "risers": 18,
+    "riser_m": 0.181,
+    "tread_m": 0.27,
+    "width_m": 0.85,
+    "foot_y_local": 0.31
+   }
+  },
+  {
+   "name": "S2 door steps risers <= 0.18 m, depth <= front apron",
+   "ok": true,
+   "value": {
+    "door": "roll",
+    "risers": 1,
+    "riser_m": 0.169,
+    "depth_m": 0.3
+   }
+  },
+  {
+   "name": "S2 door steps risers <= 0.18 m, depth <= front apron",
+   "ok": true,
+   "value": {
+    "door": "door",
+    "risers": 1,
+    "riser_m": 0.129,
+    "depth_m": 0.3
+   }
+  },
+  {
+   "name": "S3 no wedding-cake massing (upper floors keep >= 3 ground-floor wall lines, <= 1 setback)",
+   "ok": true,
+   "value": {
+    "kept_lines": [
+     4,
+     3
+    ],
+    "setbacks": 1
+   }
+  },
+  {
+   "name": "S3 credible dimensions (min side >= 4.3 m, ground floor >= 24 m2)",
+   "ok": true,
+   "value": [
+    6.2,
+    6.5
+   ]
+  },
+  {
+   "name": "S3 external stair risers <= 0.19 m",
+   "ok": true,
+   "value": {
+    "side": "left",
+    "risers": 19,
+    "riser_m": 0.176,
+    "tread_m": 0.27,
+    "width_m": 0.9,
+    "foot_y_local": -0.26
+   }
+  },
+  {
+   "name": "S3 door steps risers <= 0.18 m, depth <= front apron",
+   "ok": true,
+   "value": {
+    "door": "door",
+    "risers": 1,
+    "riser_m": 0.117,
+    "depth_m": 0.3
+   }
+  },
+  {
+   "name": "S4 no wedding-cake massing (upper floors keep >= 3 ground-floor wall lines, <= 1 setback)",
+   "ok": true,
+   "value": {
+    "kept_lines": [
+     4
+    ],
+    "setbacks": 0
+   }
+  },
+  {
+   "name": "S4 credible dimensions (min side >= 4.3 m, ground floor >= 24 m2)",
+   "ok": true,
+   "value": [
+    5.4,
+    5.6
+   ]
+  },
+  {
+   "name": "S4 door steps risers <= 0.18 m, depth <= front apron",
+   "ok": true,
+   "value": {
+    "door": "door",
+    "risers": 1,
+    "riser_m": 0.118,
+    "depth_m": 0.3
+   }
+  },
+  {
+   "name": "E1 no wedding-cake massing (upper floors keep >= 3 ground-floor wall lines, <= 1 setback)",
+   "ok": true,
+   "value": {
+    "kept_lines": [
+     4
+    ],
+    "setbacks": 0
+   }
+  },
+  {
+   "name": "E1 credible dimensions (min side >= 4.3 m, ground floor >= 24 m2)",
+   "ok": true,
+   "value": [
+    5.1,
+    4.8
+   ]
+  },
+  {
+   "name": "E1 door steps risers <= 0.18 m, depth <= front apron",
+   "ok": true,
+   "value": {
+    "door": "door",
+    "risers": 1,
+    "riser_m": 0.174,
+    "depth_m": 0.3
+   }
+  },
+  {
+   "name": "E1 roof stair room is functional-size, on two outer walls (supported), <= 25 % of roof",
+   "ok": true,
+   "value": {
+    "touch": 2,
+    "share": 0.17
+   }
+  },
+  {
+   "name": "E2 no wedding-cake massing (upper floors keep >= 3 ground-floor wall lines, <= 1 setback)",
+   "ok": true,
+   "value": {
+    "kept_lines": [
+     3
+    ],
+    "setbacks": 1
+   }
+  },
+  {
+   "name": "E2 credible dimensions (min side >= 4.3 m, ground floor >= 24 m2)",
+   "ok": true,
+   "value": [
+    5.3,
+    5.0
+   ]
+  },
+  {
+   "name": "E2 external stair risers <= 0.19 m",
+   "ok": true,
+   "value": {
+    "side": "right",
+    "risers": 16,
+    "riser_m": 0.181,
+    "tread_m": 0.27,
+    "width_m": 0.9,
+    "foot_y_local": 5.9
+   }
+  },
+  {
+   "name": "E2 door steps risers <= 0.18 m, depth <= front apron",
+   "ok": true,
+   "value": {
+    "door": "door",
+    "risers": 3,
+    "riser_m": 0.172,
+    "depth_m": 0.9
+   }
+  }
+ ],
+ "v3_layout_objects": {
+  "TERRAIN_District_Zones": {
+   "type": "MESH",
+   "mesh": "4ce46a011394ac6322115162c81981ba",
+   "data": "TERRAIN_District_Heightfield",
+   "mats": [
+    "BO_Ground_dirt",
+    "BO_Lane_sidewalk",
+    "BO_Lane_road",
+    "BO_Lane_path",
+    "BO_Lane_largo",
+    "BO_Wall_Concrete"
+   ],
+   "mw": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "STAIR_District_Platforms": {
+   "type": "MESH",
+   "mesh": "94170bffd6725b9d11a4e15dfe334e43",
+   "data": "STAIR_District_Platforms",
+   "mats": [
+    "BO_Stair"
+   ],
+   "mw": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "WALL_District_Retaining_Rails": {
+   "type": "MESH",
+   "mesh": "8d581e862ce748584627d2dca10f72d3",
+   "data": "WALL_District_Retaining_Rails",
+   "mats": [
+    "BO_Wall_Concrete"
+   ],
+   "mw": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "BLD_M1_Mercadinho_Shell": {
+   "type": "MESH",
+   "mesh": "b894d4f59313d80300e2685a3fd23570",
+   "data": "BLD_M1_Mercadinho_Shell",
+   "mats": [
+    "BO_Foundation",
+    "BO_Floor",
+    "BO_Wall_ochre",
+    "BO_Shutter",
+    "BO_Roof_Slab",
+    "BO_Furniture",
+    "BO_Door"
+   ],
+   "mw": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "SIGN_M1_AguaGelada": {
+   "type": "MESH",
+   "mesh": "edd588a419e42ae3b5fcd17a218d4eab",
+   "data": "SIGN_M1_AguaGelada",
+   "mats": [
+    "BO_SignText"
+   ],
+   "mw": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "SIGN_M1_Mercadinho": {
+   "type": "MESH",
+   "mesh": "b007aed9c4ab77a472d3bf09a54f917d",
+   "data": "SIGN_M1_Mercadinho",
+   "mats": [
+    "BO_SignText"
+   ],
+   "mw": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "PROP_Plaza_TreeBench": {
+   "type": "MESH",
+   "mesh": "664e3e54b33cec0a56d958d693622371",
+   "data": "PROP_Plaza_TreeBench",
+   "mats": [
+    "BO_TreeTrunk",
+    "BO_TreeLeaf",
+    "BO_Wood",
+    "BO_Column"
+   ],
+   "mw": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  "UTIL_District_Poles": {
+   "type": "MESH",
+   "mesh": "7c5d13554b1057d575811f872ee87a03",
+   "data": "UTIL_District_Poles",
+   "mats": [
+    "BO_Pole"
+   ],
+   "mw": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  }
+ },
+ "density": {
+  "built_share_of_non_street_ground": 0.435,
+  "note": "test area x 13-53, y 0-37; v3 had ~29.8 % of the whole 60x60 incl. streets"
+ },
+ "passed": true,
+ "cameras": [
+  "CAM_01_Aerial_Overview",
+  "CAM_02_Street_Home_And_New",
+  "CAM_03_Street_Attached_Clusters",
+  "CAM_04_Rooftop_Level",
+  "CAM_05_From_Player_Front_Door",
+  "CAM_07_West_Strip_Rua_da_Volta",
+  "CAM_08_Beco_do_Mercado",
+  "CAM_09_Aerial_East_Pocket"
+ ]
+}

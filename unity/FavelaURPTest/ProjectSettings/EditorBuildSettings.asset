@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Favela/Scenes/FavelaURPTest.unity
+    guid: e5ea03dd7a02cde43bade69d3de4bef8
+  - enabled: 1
+    path: Assets/Favela/Scenes/FavelaHomeWalkTest.unity
+    guid: 77633e454d933164db771ab2eea94ee8
+  - enabled: 1
+    path: Assets/Favela/Scenes/FavelaHomePlayable.unity
+    guid: 03a0cca469e99ce419f2c91326801dd9
+  m_configObjects: {}
+  m_UseUCBPForAssetBundles: 0

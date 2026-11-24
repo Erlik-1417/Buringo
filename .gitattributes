@@ -1,0 +1,2 @@
+# Optional: if using Git LFS, run `git lfs install` and `git lfs track "*.blend" "*.fbx"`
+# Add rules with the commands above only after Git LFS has been installed.

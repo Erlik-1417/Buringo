@@ -1,0 +1,360 @@
+{
+    "passed": true,
+    "unityVersion": "6000.3.12f1",
+    "scene": "FavelaHomeV9Playable",
+    "hudDraws": 0,
+    "firstCameraViolation": "",
+    "notVerified": [
+        "physical keyboard and mouse reads (PlayableController.ReadDevices): not exercised, input is injected",
+        "on-screen HUD pixels: OnGUI is not executed in batch mode, so its rendering was not seen"
+    ],
+    "walkSpeed": 1.5999995470046998,
+    "runSpeed": 3.399998188018799,
+    "outdoorCameraAvg": 2.0131332874298097,
+    "indoorCameraAvg": 1.0014407634735108,
+    "indoorCameraMin": 0.14862097799777986,
+    "outdoorOpennessAvg": 0.43865227699279787,
+    "indoorOpennessAvg": 0.1946609914302826,
+    "maxCameraOutwardStepPerFrame": 0.20337319374084474,
+    "cameraFrames": 5004,
+    "cameraInsideGeometry": 0,
+    "cameraViewBlocked": 0,
+    "checks": [
+        {
+            "name": "scene_wiring",
+            "detail": "camera=True, hud=True, doors=3, camera target is the player=True",
+            "pass": true
+        },
+        {
+            "name": "placeholder_body_visible_outdoors",
+            "detail": "camera distance 3.33 m",
+            "pass": true
+        },
+        {
+            "name": "walk_speed",
+            "detail": "1.60 m/s (set 1.6)",
+            "pass": true
+        },
+        {
+            "name": "shift_runs",
+            "detail": "3.40 m/s (set 3.4)",
+            "pass": true
+        },
+        {
+            "name": "direction_W forward",
+            "detail": "moved 0.56 m, alignment 1.00",
+            "pass": true
+        },
+        {
+            "name": "direction_S back",
+            "detail": "moved 0.56 m, alignment 1.00",
+            "pass": true
+        },
+        {
+            "name": "direction_D right",
+            "detail": "moved 0.56 m, alignment 1.00",
+            "pass": true
+        },
+        {
+            "name": "direction_A left",
+            "detail": "moved 0.56 m, alignment 1.00",
+            "pass": true
+        },
+        {
+            "name": "diagonal_not_faster",
+            "detail": "1.13 m/s",
+            "pass": true
+        },
+        {
+            "name": "gravity_lands_on_floor",
+            "detail": "fell 2 m in 0.36 s, feet y 0.050",
+            "pass": true
+        },
+        {
+            "name": "closed_front_door_blocks",
+            "detail": "stopped at Blender y 3.37",
+            "pass": true
+        },
+        {
+            "name": "prompt_open_front",
+            "detail": "nearby=BLD_Residential_001_Door_Front, prompt '[E]  Open front door'",
+            "pass": true
+        },
+        {
+            "name": "E_opens_front_door_animated",
+            "detail": "IsOpen=True, swung 90.0 deg, from outside it swings inward",
+            "pass": true
+        },
+        {
+            "name": "prompt_close_front",
+            "detail": "prompt '[E]  Close front door'",
+            "pass": true
+        },
+        {
+            "name": "walk_through_open_front_door",
+            "detail": "Blender y 5.58",
+            "pass": true
+        },
+        {
+            "name": "no_prompt_while_facing_away_from_door",
+            "detail": "nearby=none (door is behind the player)",
+            "pass": true
+        },
+        {
+            "name": "prompt_after_turning_to_door",
+            "detail": "prompt '[E]  Close front door'",
+            "pass": true
+        },
+        {
+            "name": "E_closes_front_door",
+            "detail": "IsOpen=False",
+            "pass": true
+        },
+        {
+            "name": "closed_door_blocks_from_inside",
+            "detail": "Blender y 4.06",
+            "pass": true
+        },
+        {
+            "name": "door_swings_away_from_player_inside",
+            "detail": "openAngle 90",
+            "pass": true
+        },
+        {
+            "name": "reopened_door_lets_player_out",
+            "detail": "Blender y 1.94",
+            "pass": true
+        },
+        {
+            "name": "prompt_close_when_standing_in_swing",
+            "detail": "prompt '[E]  Close front door'",
+            "pass": true
+        },
+        {
+            "name": "closing_door_onto_player_bounces_back",
+            "detail": "IsOpen=True, player moved 0.00 m",
+            "pass": true
+        },
+        {
+            "name": "visit_open_room_sofa_zone",
+            "detail": "reached, feet y 0.04 (expected -0.05..0.12)",
+            "pass": true
+        },
+        {
+            "name": "visit_open_room_west_window",
+            "detail": "reached, feet y 0.04 (expected -0.05..0.12)",
+            "pass": true
+        },
+        {
+            "name": "visit_cross_open_room_west_to_kitchen",
+            "detail": "reached, feet y 0.04 (expected -0.05..0.12)",
+            "pass": true
+        },
+        {
+            "name": "visit_cross_open_room_kitchen_to_sofa",
+            "detail": "reached, feet y 0.04 (expected -0.05..0.12)",
+            "pass": true
+        },
+        {
+            "name": "visit_open_room_dining_zone",
+            "detail": "reached, feet y 0.04 (expected -0.05..0.12)",
+            "pass": true
+        },
+        {
+            "name": "visit_parents_bedroom",
+            "detail": "reached, feet y 0.04 (expected -0.05..0.12)",
+            "pass": true
+        },
+        {
+            "name": "visit_back_from_parents",
+            "detail": "reached, feet y 0.04 (expected -0.05..0.12)",
+            "pass": true
+        },
+        {
+            "name": "visit_bathroom",
+            "detail": "reached, feet y 0.04 (expected -0.05..0.12)",
+            "pass": true
+        },
+        {
+            "name": "visit_back_from_bathroom",
+            "detail": "reached, feet y 0.04 (expected -0.05..0.12)",
+            "pass": true
+        },
+        {
+            "name": "visit_pantry_door_front",
+            "detail": "reached, feet y 0.04 (expected -0.05..0.12)",
+            "pass": true
+        },
+        {
+            "name": "visit_stair_foot",
+            "detail": "reached, feet y 0.04 (expected -0.05..0.12)",
+            "pass": true
+        },
+        {
+            "name": "visit_up_the_stair_to_the_hall",
+            "detail": "reached, feet y 3.12 (expected 3.00..3.20)",
+            "pass": true
+        },
+        {
+            "name": "visit_corridor_east_end",
+            "detail": "reached, feet y 3.12 (expected 3.00..3.20)",
+            "pass": true
+        },
+        {
+            "name": "visit_protagonist_room",
+            "detail": "reached, feet y 3.12 (expected 3.00..3.20)",
+            "pass": true
+        },
+        {
+            "name": "visit_back_to_corridor_1",
+            "detail": "reached, feet y 3.12 (expected 3.00..3.20)",
+            "pass": true
+        },
+        {
+            "name": "visit_multiuse_room",
+            "detail": "reached, feet y 3.12 (expected 3.00..3.20)",
+            "pass": true
+        },
+        {
+            "name": "visit_back_to_corridor_2",
+            "detail": "reached, feet y 3.12 (expected 3.00..3.20)",
+            "pass": true
+        },
+        {
+            "name": "visit_corridor_west_end",
+            "detail": "reached, feet y 3.12 (expected 3.00..3.20)",
+            "pass": true
+        },
+        {
+            "name": "visit_siblings_room",
+            "detail": "reached, feet y 3.12 (expected 3.00..3.20)",
+            "pass": true
+        },
+        {
+            "name": "visit_back_to_hall_again",
+            "detail": "reached, feet y 3.12 (expected 3.00..3.20)",
+            "pass": true
+        },
+        {
+            "name": "all_rooms_reached",
+            "detail": "ground: sofa, west window, straight crossings of the open room (west <-> kitchen), dining, parents, bathroom, pantry door, stair foot; first: corridor, protagonist, multiuse, corridor west end, siblings, hall (each room through its own door)",
+            "pass": true
+        },
+        {
+            "name": "visit_down_the_stair",
+            "detail": "reached, feet y 0.04 (expected -0.05..0.12)",
+            "pass": true
+        },
+        {
+            "name": "visit_stair_foot_to_front_door",
+            "detail": "reached, feet y 0.04 (expected -0.05..0.12)",
+            "pass": true
+        },
+        {
+            "name": "stair_down_and_back_to_entrance",
+            "detail": "descended the internal stair and reached the entrance",
+            "pass": true
+        },
+        {
+            "name": "visit_up_again",
+            "detail": "reached, feet y 3.12 (expected 3.00..3.20)",
+            "pass": true
+        },
+        {
+            "name": "closed_east_door_blocks",
+            "detail": "stopped at Blender x 7.55",
+            "pass": true
+        },
+        {
+            "name": "prompt_open_east",
+            "detail": "nearby=BLD_Residential_001_Door_East",
+            "pass": true
+        },
+        {
+            "name": "E_opens_east_door_away_from_player",
+            "detail": "IsOpen=True, openAngle 90",
+            "pass": true
+        },
+        {
+            "name": "walk_out_east_door",
+            "detail": "Blender x 8.62, feet y 3.12",
+            "pass": true
+        },
+        {
+            "name": "no_prompt_for_door_behind_player",
+            "detail": "nearby=none, prompt ''",
+            "pass": true
+        },
+        {
+            "name": "prompt_names_east_door",
+            "detail": "prompt '[E]  Close east door'",
+            "pass": true
+        },
+        {
+            "name": "E_closes_east_door",
+            "detail": "IsOpen=False",
+            "pass": true
+        },
+        {
+            "name": "prompt_names_balcony_door",
+            "detail": "prompt '[E]  Open balcony door'",
+            "pass": true
+        },
+        {
+            "name": "closed_balcony_door_blocks",
+            "detail": "stopped at Blender y 4.05",
+            "pass": true
+        },
+        {
+            "name": "E_opens_balcony_door_away_from_player",
+            "detail": "IsOpen=True, swung 70.0 deg, openAngle 70",
+            "pass": true
+        },
+        {
+            "name": "walk_out_onto_balcony",
+            "detail": "Blender y 3.07, feet y 3.12",
+            "pass": true
+        },
+        {
+            "name": "E_closes_balcony_door",
+            "detail": "IsOpen=False",
+            "pass": true
+        },
+        {
+            "name": "camera_adapts_indoor_vs_outdoor",
+            "detail": "outdoor avg 2.01 m (openness 0.44), indoor avg 1.00 m (min 0.15, openness 0.19)",
+            "pass": true
+        },
+        {
+            "name": "camera_never_inside_geometry",
+            "detail": "5004 frames, inside geometry 0, view blocked 0",
+            "pass": true
+        },
+        {
+            "name": "camera_eases_outward",
+            "detail": "max outward step 0.203 m per 20 ms frame",
+            "pass": true
+        },
+        {
+            "name": "hud_text_defined",
+            "detail": "WASD   move | Mouse  look around | Shift  run | E      open / close door (when the prompt shows) | Esc    release mouse  -  click to capture it again",
+            "pass": true
+        }
+    ],
+    "screenshots": [
+        "C:\\Users\\erlik\\AppData\\Local\\Temp\\claude\\f4f1708e7c5e2fea\\cdb83ef6-2bd9-47f9-8640-d9fe8edf51a4\\scratchpad\\FavelaCopy\\Screenshots\\home9_outdoor.png",
+        "C:\\Users\\erlik\\AppData\\Local\\Temp\\claude\\f4f1708e7c5e2fea\\cdb83ef6-2bd9-47f9-8640-d9fe8edf51a4\\scratchpad\\FavelaCopy\\Screenshots\\home9_entrance_living_room.png",
+        "C:\\Users\\erlik\\AppData\\Local\\Temp\\claude\\f4f1708e7c5e2fea\\cdb83ef6-2bd9-47f9-8640-d9fe8edf51a4\\scratchpad\\FavelaCopy\\Screenshots\\home9_entrance_living_west.png",
+        "C:\\Users\\erlik\\AppData\\Local\\Temp\\claude\\f4f1708e7c5e2fea\\cdb83ef6-2bd9-47f9-8640-d9fe8edf51a4\\scratchpad\\FavelaCopy\\Screenshots\\home9_entrance_kitchen_east.png",
+        "C:\\Users\\erlik\\AppData\\Local\\Temp\\claude\\f4f1708e7c5e2fea\\cdb83ef6-2bd9-47f9-8640-d9fe8edf51a4\\scratchpad\\FavelaCopy\\Screenshots\\home9_kitchen_zone.png",
+        "C:\\Users\\erlik\\AppData\\Local\\Temp\\claude\\f4f1708e7c5e2fea\\cdb83ef6-2bd9-47f9-8640-d9fe8edf51a4\\scratchpad\\FavelaCopy\\Screenshots\\home9_parents_room.png",
+        "C:\\Users\\erlik\\AppData\\Local\\Temp\\claude\\f4f1708e7c5e2fea\\cdb83ef6-2bd9-47f9-8640-d9fe8edf51a4\\scratchpad\\FavelaCopy\\Screenshots\\home9_back_line_bath_pantry.png",
+        "C:\\Users\\erlik\\AppData\\Local\\Temp\\claude\\f4f1708e7c5e2fea\\cdb83ef6-2bd9-47f9-8640-d9fe8edf51a4\\scratchpad\\FavelaCopy\\Screenshots\\home9_bathroom.png",
+        "C:\\Users\\erlik\\AppData\\Local\\Temp\\claude\\f4f1708e7c5e2fea\\cdb83ef6-2bd9-47f9-8640-d9fe8edf51a4\\scratchpad\\FavelaCopy\\Screenshots\\home9_pantry.png",
+        "C:\\Users\\erlik\\AppData\\Local\\Temp\\claude\\f4f1708e7c5e2fea\\cdb83ef6-2bd9-47f9-8640-d9fe8edf51a4\\scratchpad\\FavelaCopy\\Screenshots\\home9_stair_foot.png",
+        "C:\\Users\\erlik\\AppData\\Local\\Temp\\claude\\f4f1708e7c5e2fea\\cdb83ef6-2bd9-47f9-8640-d9fe8edf51a4\\scratchpad\\FavelaCopy\\Screenshots\\home9_upstairs_corridor.png",
+        "C:\\Users\\erlik\\AppData\\Local\\Temp\\claude\\f4f1708e7c5e2fea\\cdb83ef6-2bd9-47f9-8640-d9fe8edf51a4\\scratchpad\\FavelaCopy\\Screenshots\\home9_protagonist_room.png",
+        "C:\\Users\\erlik\\AppData\\Local\\Temp\\claude\\f4f1708e7c5e2fea\\cdb83ef6-2bd9-47f9-8640-d9fe8edf51a4\\scratchpad\\FavelaCopy\\Screenshots\\home9_multiuse_room.png",
+        "C:\\Users\\erlik\\AppData\\Local\\Temp\\claude\\f4f1708e7c5e2fea\\cdb83ef6-2bd9-47f9-8640-d9fe8edf51a4\\scratchpad\\FavelaCopy\\Screenshots\\home9_siblings_room.png"
+    ]
+}

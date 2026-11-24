@@ -1,0 +1,141 @@
+{
+ "file": "C:\\Users\\erlik\\Desktop\\favela\\favela_stage1_v6_home.blend",
+ "passed": true,
+ "checks": [
+  {
+   "name": "room_PAIS",
+   "pass": true,
+   "detail": "measured x 2.72 (plan 2.72), y 3.0 (plan 3.0)"
+  },
+  {
+   "name": "room_BANHO",
+   "pass": true,
+   "detail": "measured x 1.6 (plan 1.6), y 2.08 (plan 2.08)"
+  },
+  {
+   "name": "room_COZINHA_x",
+   "pass": true,
+   "detail": "measured x 2.5 (plan 2.5), y 6.56 (plan None)"
+  },
+  {
+   "name": "room_SALA_x",
+   "pass": true,
+   "detail": "measured x 4.64 (plan 4.64), y None (plan None)"
+  },
+  {
+   "name": "room_SALA_y",
+   "pass": true,
+   "detail": "measured x 4.64 (plan None), y 3.44 (plan 3.44)"
+  },
+  {
+   "name": "room_IRMAOS",
+   "pass": true,
+   "detail": "measured x 3.78 (plan 3.78), y 3.8 (plan 3.8)"
+  },
+  {
+   "name": "room_JOGADOR",
+   "pass": true,
+   "detail": "measured x 2.61 (plan 2.61), y 2.64 (plan 2.64)"
+  },
+  {
+   "name": "room_DEPOSITO",
+   "pass": true,
+   "detail": "measured x 1.49 (plan 1.49), y 2.64 (plan 2.64)"
+  },
+  {
+   "name": "door_G_y7.32_3.7",
+   "pass": true,
+   "detail": "clear width 0.8 m (design 0.80), height 2.1 m (design 2.1)"
+  },
+  {
+   "name": "door_G_y5.96_6.95",
+   "pass": true,
+   "detail": "clear width 0.8 m (design 0.80), height 2.1 m (design 2.1)"
+  },
+  {
+   "name": "door_F_x5.26_4.8",
+   "pass": true,
+   "detail": "clear width 0.8 m (design 0.80), height 2.1 m (design 2.1)"
+  },
+  {
+   "name": "door_F_y7.68_2.35",
+   "pass": true,
+   "detail": "clear width 0.8 m (design 0.80), height 2.1 m (design 2.1)"
+  },
+  {
+   "name": "door_F_x5.7_8.4",
+   "pass": true,
+   "detail": "clear width 0.8 m (design 0.80), height 2.1 m (design 2.1)"
+  },
+  {
+   "name": "stair_tread_heights",
+   "pass": true,
+   "detail": "16 treads match their design heights (max error 0.0000 m)"
+  },
+  {
+   "name": "stair_risers",
+   "pass": true,
+   "detail": "17 risers, min 0.182 max 0.182 m (landing is two risers high steps incl.)"
+  },
+  {
+   "name": "stair_tread_depth",
+   "pass": true,
+   "detail": "2R+T = 0.615..0.615 (comfort 0.60-0.64)"
+  },
+  {
+   "name": "stair_arrives_on_first_floor",
+   "pass": true,
+   "detail": "first-floor slab top z 3.1"
+  },
+  {
+   "name": "stair_headroom",
+   "pass": true,
+   "detail": "minimum headroom 2.353 m over 16 treads (>= 2.00 required)"
+  },
+  {
+   "name": "stair_clear_width_upper",
+   "pass": true,
+   "detail": "upper flight clear width 0.9 m (design 0.9)"
+  },
+  {
+   "name": "stair_lower_flight_depth",
+   "pass": true,
+   "detail": "lower flight: back wall 0.9 m from the first-riser line (design 0.90)"
+  },
+  {
+   "name": "ground_ceiling",
+   "pass": true,
+   "detail": "ground-floor clear height 2.9 m"
+  },
+  {
+   "name": "first_ceiling",
+   "pass": true,
+   "detail": "first-floor clear height 2.8 m"
+  },
+  {
+   "name": "footprint_west_back",
+   "pass": true,
+   "detail": "outer west face x 1.2 (design 1.20), outer back face y 10.6 (design 10.60)"
+  },
+  {
+   "name": "back_passage_to_house3",
+   "pass": true,
+   "detail": "clear gap hero back wall -> house 3 (x 2.2..7.8, z 0.5..2.0): min 0.908 m (plan 1.0 m)"
+  },
+  {
+   "name": "eaves_of_house3_clear_of_hero",
+   "pass": true,
+   "detail": "eave distance at z 2.6: [0.95, 1.0, 1.0, 0.95]"
+  },
+  {
+   "name": "west_extension_free",
+   "pass": true,
+   "detail": "other objects overlapping the new west bay region: []"
+  },
+  {
+   "name": "no_intersection_with_other_objects",
+   "pass": true,
+   "detail": "objects whose surface crosses the new west/back volumes: []"
+  }
+ ]
+}

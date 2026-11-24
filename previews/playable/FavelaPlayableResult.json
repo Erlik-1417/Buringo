@@ -1,0 +1,233 @@
+{
+    "passed": true,
+    "unityVersion": "6000.3.12f1",
+    "scene": "FavelaHomePlayable",
+    "hudDraws": 0,
+    "firstCameraViolation": "",
+    "notVerified": [
+        "physical keyboard and mouse reads (PlayableController.ReadDevices): not exercised, input is injected",
+        "on-screen HUD pixels: OnGUI is not executed in batch mode, so its rendering was not seen"
+    ],
+    "walkSpeed": 1.5999995470046998,
+    "runSpeed": 3.399998188018799,
+    "outdoorCameraAvg": 2.8876709938049318,
+    "indoorCameraAvg": 1.254041075706482,
+    "indoorCameraMin": 0.30000001192092898,
+    "outdoorOpennessAvg": 0.4529622197151184,
+    "indoorOpennessAvg": 0.16156016290187837,
+    "maxCameraOutwardStepPerFrame": 0.2252671718597412,
+    "cameraFrames": 2182,
+    "cameraInsideGeometry": 0,
+    "cameraViewBlocked": 0,
+    "checks": [
+        {
+            "name": "scene_wiring",
+            "detail": "camera=True, hud=True, doors=3, camera target is the player=True",
+            "pass": true
+        },
+        {
+            "name": "placeholder_body_visible_outdoors",
+            "detail": "camera distance 3.32 m",
+            "pass": true
+        },
+        {
+            "name": "walk_speed",
+            "detail": "1.60 m/s (set 1.6)",
+            "pass": true
+        },
+        {
+            "name": "shift_runs",
+            "detail": "3.40 m/s (set 3.4)",
+            "pass": true
+        },
+        {
+            "name": "direction_W forward",
+            "detail": "moved 0.56 m, alignment 1.00",
+            "pass": true
+        },
+        {
+            "name": "direction_S back",
+            "detail": "moved 0.56 m, alignment 1.00",
+            "pass": true
+        },
+        {
+            "name": "direction_D right",
+            "detail": "moved 0.56 m, alignment 1.00",
+            "pass": true
+        },
+        {
+            "name": "direction_A left",
+            "detail": "moved 0.56 m, alignment 1.00",
+            "pass": true
+        },
+        {
+            "name": "diagonal_not_faster",
+            "detail": "1.13 m/s",
+            "pass": true
+        },
+        {
+            "name": "gravity_lands_on_floor",
+            "detail": "fell 2 m in 0.36 s, feet y 0.050",
+            "pass": true
+        },
+        {
+            "name": "closed_front_door_blocks",
+            "detail": "stopped at Blender y 3.37",
+            "pass": true
+        },
+        {
+            "name": "prompt_open_front",
+            "detail": "nearby=BLD_Residential_001_Door_Front, prompt '[E]  Open front door'",
+            "pass": true
+        },
+        {
+            "name": "E_opens_front_door_animated",
+            "detail": "IsOpen=True, swung 90.0 deg, from outside it swings inward",
+            "pass": true
+        },
+        {
+            "name": "prompt_close_front",
+            "detail": "prompt '[E]  Close front door'",
+            "pass": true
+        },
+        {
+            "name": "walk_through_open_front_door",
+            "detail": "Blender y 5.58",
+            "pass": true
+        },
+        {
+            "name": "no_prompt_while_facing_away_from_door",
+            "detail": "nearby=none (door is behind the player)",
+            "pass": true
+        },
+        {
+            "name": "prompt_after_turning_to_door",
+            "detail": "prompt '[E]  Close front door'",
+            "pass": true
+        },
+        {
+            "name": "E_closes_front_door",
+            "detail": "IsOpen=False",
+            "pass": true
+        },
+        {
+            "name": "closed_door_blocks_from_inside",
+            "detail": "Blender y 4.06",
+            "pass": true
+        },
+        {
+            "name": "door_swings_away_from_player_inside",
+            "detail": "openAngle 90",
+            "pass": true
+        },
+        {
+            "name": "reopened_door_lets_player_out",
+            "detail": "Blender y 1.94",
+            "pass": true
+        },
+        {
+            "name": "prompt_close_when_standing_in_swing",
+            "detail": "prompt '[E]  Close front door'",
+            "pass": true
+        },
+        {
+            "name": "closing_door_onto_player_bounces_back",
+            "detail": "IsOpen=True, player moved 0.00 m",
+            "pass": true
+        },
+        {
+            "name": "run_up_internal_stair_to_hall",
+            "detail": "first floor reached, feet y 3.12",
+            "pass": true
+        },
+        {
+            "name": "reaches_protagonist_room",
+            "detail": "feet y 3.12",
+            "pass": true
+        },
+        {
+            "name": "closed_east_door_blocks",
+            "detail": "stopped at Blender x 7.55",
+            "pass": true
+        },
+        {
+            "name": "prompt_open_east",
+            "detail": "nearby=BLD_Residential_001_Door_East",
+            "pass": true
+        },
+        {
+            "name": "E_opens_east_door_away_from_player",
+            "detail": "IsOpen=True, openAngle 90",
+            "pass": true
+        },
+        {
+            "name": "walk_out_east_door",
+            "detail": "Blender x 8.62, feet y 3.12",
+            "pass": true
+        },
+        {
+            "name": "no_prompt_for_door_behind_player",
+            "detail": "nearby=none, prompt ''",
+            "pass": true
+        },
+        {
+            "name": "prompt_names_east_door",
+            "detail": "prompt '[E]  Close east door'",
+            "pass": true
+        },
+        {
+            "name": "E_closes_east_door",
+            "detail": "IsOpen=False",
+            "pass": true
+        },
+        {
+            "name": "prompt_names_balcony_door",
+            "detail": "prompt '[E]  Open balcony door'",
+            "pass": true
+        },
+        {
+            "name": "closed_balcony_door_blocks",
+            "detail": "stopped at Blender y 4.05",
+            "pass": true
+        },
+        {
+            "name": "E_opens_balcony_door_away_from_player",
+            "detail": "IsOpen=True, swung 70.0 deg, openAngle 70",
+            "pass": true
+        },
+        {
+            "name": "walk_out_onto_balcony",
+            "detail": "Blender y 3.07, feet y 3.12",
+            "pass": true
+        },
+        {
+            "name": "E_closes_balcony_door",
+            "detail": "IsOpen=False",
+            "pass": true
+        },
+        {
+            "name": "camera_adapts_indoor_vs_outdoor",
+            "detail": "outdoor avg 2.89 m (openness 0.45), indoor avg 1.25 m (min 0.30, openness 0.16)",
+            "pass": true
+        },
+        {
+            "name": "camera_never_inside_geometry",
+            "detail": "2182 frames, inside geometry 0, view blocked 0",
+            "pass": true
+        },
+        {
+            "name": "camera_eases_outward",
+            "detail": "max outward step 0.225 m per 20 ms frame",
+            "pass": true
+        },
+        {
+            "name": "hud_text_defined",
+            "detail": "WASD   move | Mouse  look around | Shift  run | E      open / close door (when the prompt shows) | Esc    release mouse  -  click to capture it again",
+            "pass": true
+        }
+    ],
+    "screenshots": [
+        "C:\\Users\\erlik\\AppData\\Local\\Temp\\claude\\94f4d58125d54e88\\878c378e-818a-4dad-9b2a-59b69bfcc7f4\\scratchpad\\FavelaCopy\\Screenshots\\playable_outdoor.png",
+        "C:\\Users\\erlik\\AppData\\Local\\Temp\\claude\\94f4d58125d54e88\\878c378e-818a-4dad-9b2a-59b69bfcc7f4\\scratchpad\\FavelaCopy\\Screenshots\\playable_protagonist_room.png"
+    ]
+}

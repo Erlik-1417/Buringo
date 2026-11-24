@@ -1,0 +1,319 @@
+{
+    "timestamp": "2026-11-17T01:19:16",
+    "unityVersion": "6000.3.12f1",
+    "urpVersion": "17.3.0",
+    "graphicsDevice": "AMD Radeon RX 6600",
+    "graphicsApi": "Direct3D11",
+    "colorSpace": "Linear",
+    "renderPipeline": "UniversalRenderPipelineAsset",
+    "sourceBlend": "favela_stage1_v4_passB.blend",
+    "exportScope": "full",
+    "fbx": "Favela_Stage1_Block.fbx",
+    "axisMapping": "Blender +X -> Unity (-1, 0, 0), Blender +Y -> Unity (0, 0, -1), Blender +Z -> Unity (0, 1, 0), Blender origin -> Unity (0, 0, 0)",
+    "scenePath": "Assets/Favela/Scenes/FavelaURPTest.unity",
+    "keywordSyncViaURPEditor": true,
+    "texturesConfigured": 29,
+    "materialsCreated": 28,
+    "meshRenderers": 95,
+    "collidersAdded": 59,
+    "checks": [
+        {
+            "name": "urp_assigned",
+            "expected": "UniversalRenderPipelineAsset",
+            "actual": "UniversalRenderPipelineAsset",
+            "note": "",
+            "pass": true
+        },
+        {
+            "name": "color_space",
+            "expected": "Linear",
+            "actual": "Linear",
+            "note": "",
+            "pass": true
+        },
+        {
+            "name": "urp_lit_shader",
+            "expected": "found",
+            "actual": "found",
+            "note": "",
+            "pass": true
+        },
+        {
+            "name": "texture_import_settings",
+            "expected": "29 configured (normal=NormalMap, mask=linear, color=sRGB)",
+            "actual": "29 configured, 0 wrong",
+            "note": "",
+            "pass": true
+        },
+        {
+            "name": "materials_created",
+            "expected": "28 URP/Lit",
+            "actual": "28, base maps missing: 0",
+            "note": "",
+            "pass": true
+        },
+        {
+            "name": "fbx_import_settings",
+            "expected": "useFileScale=true, globalScale=1, bakeAxisConversion=false",
+            "actual": "useFileScale=True, globalScale=1, fileScale=1, bakeAxisConversion=False",
+            "note": "",
+            "pass": true
+        },
+        {
+            "name": "renderers_use_expected_blender_materials",
+            "expected": "95 renderers, same material names as Blender, URP/Lit assets",
+            "actual": "95 renderers, 0 problems",
+            "note": "",
+            "pass": true
+        },
+        {
+            "name": "axis_markers_1m_apart",
+            "expected": "1.000 m each, orthogonal",
+            "actual": "|X|=1.0000 |Y|=1.0000 |Z|=1.0000, orthogonal=True",
+            "note": "",
+            "pass": true
+        },
+        {
+            "name": "blender_up_is_unity_up",
+            "expected": "Blender +Z -> Unity +Y (0,1,0)",
+            "actual": "(0, 1, 0)",
+            "note": "",
+            "pass": true
+        },
+        {
+            "name": "blender_origin_at_unity_origin",
+            "expected": "(0,0,0)",
+            "actual": "(0, 0, 0)",
+            "note": "",
+            "pass": true
+        },
+        {
+            "name": "all_object_sizes_and_positions_match_blender",
+            "expected": "95 objects within 0.01 m",
+            "actual": "95 ok, worst error 0.00001 m",
+            "note": "",
+            "pass": true
+        },
+        {
+            "name": "reference_cube_1m",
+            "expected": "(1, 1, 1)",
+            "actual": "(1, 1, 1)",
+            "note": "",
+            "pass": true
+        },
+        {
+            "name": "player_capsule_height",
+            "expected": "1.800 m",
+            "actual": "1.8000 m",
+            "note": "",
+            "pass": true
+        },
+        {
+            "name": "mesh_colliders",
+            "expected": "59 static MeshColliders (decals, glass, sash, interior cards, fabric, signs, probes excluded)",
+            "actual": "59",
+            "note": "",
+            "pass": true
+        },
+        {
+            "name": "ground_raycast_alley",
+            "expected": "hits TERRAIN_Stage1_Pavement_Worn at height 0.03",
+            "actual": "TERRAIN_Stage1_Pavement_Worn at height 0.030",
+            "note": "",
+            "pass": true
+        },
+        {
+            "name": "alley_clear_width",
+            "expected": "2.00 m (retaining wall to hero facade)",
+            "actual": "2.000 m (BLD_Residential_001_Brick_Red / TERRAIN_Stage1_Concrete_Gray)",
+            "note": "",
+            "pass": true
+        },
+        {
+            "name": "player_capsule_fits_in_alley",
+            "expected": "no overlap",
+            "actual": "clear",
+            "note": "",
+            "pass": true
+        },
+        {
+            "name": "player_capsule_sweep_alley",
+            "expected": "clear for 11.2 m along the alley",
+            "actual": "clear",
+            "note": "Collider-only test with a 0.25 m step offset; no CharacterController or NavMesh used.",
+            "pass": true
+        },
+        {
+            "name": "sun_direction_from_blender",
+            "expected": "warm sun mapped through the measured axis matrix",
+            "actual": "forward (-0.742, -0.423, -0.52), 4300 K, intensity 1.6",
+            "note": "Intensity is an uncalibrated starting value; Blender uses 3.6 W/m2 + AgX.",
+            "pass": true
+        },
+        {
+            "name": "screenshot_CAM_Street_Facade",
+            "expected": "non-blank image",
+            "actual": "mean 131.9, stddev 18.9 (SubmitRenderRequest)",
+            "note": "",
+            "pass": true
+        },
+        {
+            "name": "screenshot_CAM_Eye_Alley_East",
+            "expected": "non-blank image",
+            "actual": "mean 118.5, stddev 33.7 (SubmitRenderRequest)",
+            "note": "",
+            "pass": true
+        },
+        {
+            "name": "screenshot_CAM_Hero_Detail",
+            "expected": "non-blank image",
+            "actual": "mean 120.8, stddev 25.2 (SubmitRenderRequest)",
+            "note": "",
+            "pass": true
+        },
+        {
+            "name": "screenshot_CAM_Eye_House2",
+            "expected": "non-blank image",
+            "actual": "mean 132.6, stddev 21.4 (SubmitRenderRequest)",
+            "note": "",
+            "pass": true
+        },
+        {
+            "name": "screenshot_CAM_Eye_Side_Passage",
+            "expected": "non-blank image",
+            "actual": "mean 114.1, stddev 29.9 (SubmitRenderRequest)",
+            "note": "",
+            "pass": true
+        },
+        {
+            "name": "screenshot_CAM_Block_Overview",
+            "expected": "non-blank image",
+            "actual": "mean 139.2, stddev 12.9 (SubmitRenderRequest)",
+            "note": "",
+            "pass": true
+        },
+        {
+            "name": "async_shader_compilation_off_for_capture",
+            "expected": "false during capture",
+            "actual": "false (restored afterwards)",
+            "note": "first-render placeholder shaders caused the run 1-4 artefacts",
+            "pass": true
+        },
+        {
+            "name": "scene_saved",
+            "expected": "Assets/Favela/Scenes/FavelaURPTest.unity",
+            "actual": "exists",
+            "note": "",
+            "pass": true
+        }
+    ],
+    "screenshots": [
+        "C:\\Users\\erlik\\Desktop\\favela\\unity\\FavelaURPTest\\Screenshots\\unity_street_facade.png",
+        "C:\\Users\\erlik\\Desktop\\favela\\unity\\FavelaURPTest\\Screenshots\\unity_eye_alley_east.png",
+        "C:\\Users\\erlik\\Desktop\\favela\\unity\\FavelaURPTest\\Screenshots\\unity_hero_detail.png",
+        "C:\\Users\\erlik\\Desktop\\favela\\unity\\FavelaURPTest\\Screenshots\\unity_eye_house2.png",
+        "C:\\Users\\erlik\\Desktop\\favela\\unity\\FavelaURPTest\\Screenshots\\unity_eye_side_passage.png",
+        "C:\\Users\\erlik\\Desktop\\favela\\unity\\FavelaURPTest\\Screenshots\\unity_block_overview.png",
+        "C:\\Users\\erlik\\Desktop\\favela\\unity\\FavelaURPTest\\Screenshots\\unity_street_facade_diag_nofog.png"
+    ],
+    "rendererMaterials": [
+        "ALLEY_Decals_001: M_Decal_Atlas",
+        "ALLEY_Decals_002: M_Decal_Atlas",
+        "BLD_Residential_001_Brick_Red: M_Brick_Ceramic",
+        "BLD_Residential_001_Concrete_Gray: M_Concrete_Cast",
+        "BLD_Residential_001_Corrugated_Metal: M_Metal_Galvanized",
+        "BLD_Residential_001_Decals: M_Decal_Atlas",
+        "BLD_Residential_001_Fabric_Blue: M_Fabric_Blue",
+        "BLD_Residential_001_Fabric_Red: M_Fabric_Red",
+        "BLD_Residential_001_Galvanized_Steel: M_Metal_Galvanized",
+        "BLD_Residential_001_Glass_Dark: M_Glass_Window",
+        "BLD_Residential_001_Interior_Cards: M_Interior_Atlas",
+        "BLD_Residential_001_Paint_Turquoise: M_Paint_Turquoise",
+        "BLD_Residential_001_Plaster_Old_White: M_Paint_OffWhite",
+        "BLD_Residential_001_Plastic_White: M_Plastic_OffWhite",
+        "BLD_Residential_001_Rust_Metal: M_Metal_Rust",
+        "BLD_Residential_001_Sign_Board_Blue: M_Metal_Painted_Blue",
+        "BLD_Residential_001_Steel_Door_Blue: M_Metal_Painted_Blue",
+        "BLD_Residential_001_Window_Sash: M_Metal_Painted_Frame",
+        "BLD_Residential_001_Wood_Weathered: M_Metal_Painted_Frame",
+        "BLD_Residential_002_Brick_Red: M_Brick_Ceramic",
+        "BLD_Residential_002_Concrete_Gray: M_Concrete_Cast",
+        "BLD_Residential_002_Corrugated_Metal: M_Metal_Galvanized",
+        "BLD_Residential_002_Decals: M_Decal_Atlas",
+        "BLD_Residential_002_Galvanized_Steel: M_Metal_Galvanized",
+        "BLD_Residential_002_Glass_Dark: M_Glass_Window",
+        "BLD_Residential_002_Interior_Cards: M_Interior_Atlas",
+        "BLD_Residential_002_Paint_Yellow_Dirty: M_Paint_Ochre",
+        "BLD_Residential_002_Plastic_Blue: M_Plastic_Blue",
+        "BLD_Residential_002_Plastic_White: M_Plastic_OffWhite",
+        "BLD_Residential_002_Rust_Metal: M_Metal_Rust",
+        "BLD_Residential_002_Sign_Board_Red: M_Metal_Painted_Red",
+        "BLD_Residential_002_Window_Sash: M_Metal_Painted_Frame",
+        "BLD_Residential_002_Wood_Weathered: M_Wood_Weathered",
+        "BLD_Residential_003_Brick_Red: M_Brick_Ceramic",
+        "BLD_Residential_003_Concrete_Gray: M_Concrete_Cast",
+        "BLD_Residential_003_Corrugated_Metal: M_Metal_Galvanized",
+        "BLD_Residential_003_Decals: M_Decal_Atlas",
+        "BLD_Residential_003_Galvanized_Steel: M_Metal_Galvanized",
+        "BLD_Residential_003_Glass_Dark: M_Glass_Window",
+        "BLD_Residential_003_Interior_Cards: M_Interior_Atlas",
+        "BLD_Residential_003_Paint_Pink_Weathered: M_Paint_Coral",
+        "BLD_Residential_003_Plaster_Old_White: M_Paint_OffWhite",
+        "BLD_Residential_003_Plastic_White: M_Plastic_OffWhite",
+        "BLD_Residential_003_Rust_Metal: M_Metal_Rust",
+        "BLD_Residential_003_Sign_Board_Blue: M_Metal_Painted_Blue",
+        "BLD_Residential_003_Tire_Rubber: M_Rubber_Black",
+        "BLD_Residential_003_Window_Sash: M_Metal_Painted_Frame",
+        "BLD_Residential_003_Wood_Weathered: M_Wood_Weathered",
+        "BLD_Residential_004_Brick_Red: M_Brick_Ceramic",
+        "BLD_Residential_004_Concrete_Gray: M_Concrete_Cast",
+        "BLD_Residential_004_Corrugated_Metal: M_Metal_Galvanized",
+        "BLD_Residential_004_Decals: M_Decal_Atlas",
+        "BLD_Residential_004_Fabric_Blue: M_Fabric_Blue",
+        "BLD_Residential_004_Fabric_Yellow: M_Fabric_Yellow",
+        "BLD_Residential_004_Galvanized_Steel: M_Metal_Galvanized",
+        "BLD_Residential_004_Glass_Dark: M_Glass_Window",
+        "BLD_Residential_004_Interior_Cards: M_Interior_Atlas",
+        "BLD_Residential_004_Paint_Blue_Faded: M_Paint_BlueFaded",
+        "BLD_Residential_004_Plaster_Old_White: M_Paint_OffWhite",
+        "BLD_Residential_004_Plastic_White: M_Plastic_OffWhite",
+        "BLD_Residential_004_Rust_Metal: M_Metal_Rust",
+        "BLD_Residential_004_Steel_Door_Blue: M_Metal_Painted_Blue",
+        "BLD_Residential_004_Window_Sash: M_Metal_Painted_Frame",
+        "BLD_Residential_004_Wood_Weathered: M_Wood_Weathered",
+        "PROP_Electrical_Cable_Black: M_Cable_Black",
+        "PROP_Passage_Cable_Black: M_Cable_Black",
+        "PROP_Passage_Concrete_Gray: M_Concrete_Cast",
+        "PROP_Passage_Fabric_Blue: M_Fabric_Blue",
+        "PROP_Passage_Fabric_Red: M_Fabric_Red",
+        "PROP_Passage_Galvanized_Steel: M_Metal_Galvanized",
+        "PROP_Passage_Plastic_Blue: M_Plastic_Blue",
+        "PROP_Passage_Plastic_White: M_Plastic_OffWhite",
+        "PROP_Passage_Rust_Metal: M_Metal_Rust",
+        "PROP_Passage_Wood_Weathered: M_Wood_Weathered",
+        "PROP_Street_Brick_Red: M_Brick_Ceramic",
+        "PROP_Street_Chair_Plastic_Red: M_Plastic_Red",
+        "PROP_Street_Concrete_Gray: M_Concrete_Cast",
+        "PROP_Street_Plastic_White: M_Plastic_OffWhite",
+        "PROP_Street_Rust_Metal: M_Metal_Rust",
+        "PROP_Street_Tire_Rubber: M_Rubber_Black",
+        "PROP_Street_Wood_Weathered: M_Wood_Weathered",
+        "SIGN_PTBR_Aluga_se_quarto: M_Sign_Text_Cream",
+        "SIGN_PTBR_Armarinho: M_Sign_Text_Cream",
+        "SIGN_PTBR_Entrada: M_Sign_Text_Cream",
+        "SIGN_PTBR_Fechado: M_Sign_Text_Dark",
+        "SIGN_PTBR_Vende_se_gelo: M_Sign_Text_Cream",
+        "TERRAIN_Stage1_Concrete_Gray: M_Concrete_Cast",
+        "TERRAIN_Stage1_Dirt_Ground: M_Dirt_Ground",
+        "TERRAIN_Stage1_Pavement_Worn: M_Concrete_Ground",
+        "TEST_Axis_X: M_Plastic_OffWhite",
+        "TEST_Axis_Y: M_Plastic_OffWhite",
+        "TEST_Axis_Z: M_Plastic_OffWhite",
+        "TEST_Origin: M_Plastic_OffWhite",
+        "TEST_PlayerCapsule_1_8m: M_Plastic_OffWhite",
+        "TEST_RefCube_1m: M_Plastic_OffWhite"
+    ],
+    "errors": [],
+    "warnings": [],
+    "passed": true
+}

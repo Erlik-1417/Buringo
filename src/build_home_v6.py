@@ -1,0 +1,349 @@
+"""Player home v6: enlarges the approved player home to 6.80 x 7.00 m (plan v3.1) and rebuilds its interior shell.
+
+Non-destructive: opens the approved v5 file and saves a NEW versioned file.
+
+    blender --background --python-exit-code 1 --python src/build_home_v6.py -- \
+        --base favela_stage1_v5_home.blend --out favela_stage1_v6_home.blend [--render previews/home_v6] [--force]
+
+Geometry data: src/home_v31_layout.py (shared with the plan checker). Same box/bevel/UV functions as build_stage1.py (no booleans).
+Extension: +0.80 m west, +0.60 m north. The front facade, front door, balcony, east door and exterior stair keep their positions.
+"""
+import json
+import sys
+from pathlib import Path
+
+import bmesh
+import bpy
+from mathutils import Euler, Vector
+
+SRC = Path(__file__).resolve().parent
+sys.path.insert(0, str(SRC))
+import build_home_interior as bhi  # noqa: E402  (mesh helpers; its main() is not run)
+import build_stage1 as bs  # noqa: E402
+import home_v31_layout as L  # noqa: E402
+import lookdev_pass_a as la  # noqa: E402
+import lookdev_pass_b as lb  # noqa: E402
+
+HERO = "BLD_Residential_001"
+W = L.WALL_T
+PT = L.PART_T
+X0N, Y0N, X1N, Y1N = L.OUTER   # new outer rectangle
+OLD_X0, OLD_Y1 = 2.0, 10.0
+TOL = 2e-3
+
+
+def log(msg):
+    print(f"[v6] {msg}")
+
+
+# ----------------------------------------------------------------------------- island helpers (bbox based, same idea as v5)
+def _islands(obj):
+    bm = bmesh.new()
+    bm.from_mesh(obj.data)
+    bm.verts.index_update()
+    return bm, bhi.islands(bm)
+
+
+def _bbox(comp):
+    return [min(v.co[i] for v in comp) for i in range(3)], [max(v.co[i] for v in comp) for i in range(3)]
+
+
+def _inside(lo, hi, box):
+    return all(lo[i] >= box[i] - TOL and hi[i] <= box[i + 3] + TOL for i in range(3))
+
+
+def remove_islands(name, box, min_dz=0.0, expect_min=0):
+    """Delete the islands of `name` whose bounding box lies inside box = (x0, y0, z0, x1, y1, z1) (and is at least min_dz tall)."""
+    obj = bpy.data.objects[name]
+    bm, comps = _islands(obj)
+    doomed, n = [], 0
+    for comp in comps:
+        lo, hi = _bbox(comp)
+        if _inside(lo, hi, box) and hi[2] - lo[2] >= min_dz:
+            doomed += comp
+            n += 1
+    assert n >= expect_min, f"{name}: expected >= {expect_min} islands in {box}, found {n}"
+    if doomed:
+        bmesh.ops.delete(bm, geom=doomed, context="VERTS")
+        bm.to_mesh(obj.data)
+        obj.data.update()
+    bm.free()
+    return n
+
+
+def move_islands(name, box, delta, expect_min=0):
+    obj = bpy.data.objects[name]
+    bm, comps = _islands(obj)
+    n = 0
+    for comp in comps:
+        lo, hi = _bbox(comp)
+        if _inside(lo, hi, box):
+            for v in comp:
+                v.co += Vector(delta)
+            n += 1
+    assert n >= expect_min, f"{name}: expected >= {expect_min} islands to move in {box}, found {n}"
+    if n:
+        bm.to_mesh(obj.data)
+        obj.data.update()
+    bm.free()
+    return n
+
+
+class Parts:
+    """Collects wall / dressing primitives per material key, then appends them to the existing hero objects."""
+
+    def __init__(self):
+        self.items = {}
+
+    def add(self, key, item):
+        self.items.setdefault(key, []).append(item)
+
+    def wall(self, key, axis, c, o, u0, u1, z0, z1, openings=()):
+        holes = [(ua, ub, za, zb) for _, ua, ub, za, zb in openings]
+        mid = c - o * W / 2
+        for ua, ub, za, zb in bs.split_rects(u0, u1, z0, z1, holes):
+            self.add(key, ("box", bs.ax(axis, 0.5 * (ua + ub), mid, 0.5 * (za + zb)), bs.ax_size(axis, ub - ua, W, zb - za), (0, 0, 0)))
+        for kind, ua, ub, za, zb in openings:
+            tmp = bs.Bundle.__new__(bs.Bundle)
+            tmp.items = {}
+            tmp.add = lambda k, it, d=tmp.items: d.setdefault(k, []).append(it)
+            bs.dress_opening(tmp, kind, axis, c, o, ua, ub, za, zb)
+            for k, its in tmp.items.items():
+                if k == "Interior_Dark":
+                    continue   # real interior behind the windows now
+                for it in its:
+                    self.add(k, it)
+            if kind == "win":
+                self.sash(axis, c, o, ua, ub, za, zb)
+
+    def sash(self, axis, c, o, ua, ub, za, zb):
+        d = (c - o * W / 2) + o * 0.012
+        uc, zc, w, h = 0.5 * (ua + ub), 0.5 * (za + zb), ub - ua, zb - za
+        sz = lambda uw, hz: bs.ax_size(axis, uw, 0.035, hz)  # noqa: E731
+        for it in (("box", bs.ax(axis, ua + 0.085, d, zc), sz(0.03, h - 0.14), (0, 0, 0)), ("box", bs.ax(axis, ub - 0.085, d, zc), sz(0.03, h - 0.14), (0, 0, 0)),
+                   ("box", bs.ax(axis, uc, d, zb - 0.085), sz(w - 0.14, 0.03), (0, 0, 0)), ("box", bs.ax(axis, uc, d, za + 0.085), sz(w - 0.14, 0.03), (0, 0, 0)),
+                   ("box", bs.ax(axis, uc, d, zc), sz(0.045, h - 0.14), (0, 0, 0))):
+            self.add("Window_Sash", it)
+
+    def flush(self):
+        for key, items in self.items.items():
+            bhi.append_boxes(f"{HERO}_{key}", items)
+        return {k: len(v) for k, v in self.items.items()}
+
+
+def openings_for(floor, axis, c):
+    return [(kind, ua, ub, za, zb) for fl, ax_, cc, o, ua, ub, za, zb, kind, _ in L.OPENINGS if fl == floor and ax_ == axis and abs(cc - c) < 1e-6]
+
+
+# ----------------------------------------------------------------------------- shell
+def rebuild_shell(coll, mats):
+    done = {}
+    C = f"{HERO}_Concrete_Gray"
+    # 1. remove everything that belongs to the old west wall and old back wall (walls, window dressing, columns, decals, rebar stubs)
+    west_zone = (1.9, 3.55, -0.1, 2.3, 10.1, 8.7)
+    north_zone = (1.9, 9.7, -0.1, 8.1, 10.12, 8.7)
+    removed = {}
+    for key in ("Brick_Red", "Concrete_Gray", "Plaster_Old_White", "Paint_Turquoise", "Glass_Dark", "Wood_Weathered", "Rust_Metal", "Window_Sash",
+                "Decals", "Plastic_White", "Galvanized_Steel", "Steel_Door_Blue"):
+        name = f"{HERO}_{key}"
+        if name not in bpy.data.objects:
+            continue
+        removed[key] = remove_islands(name, west_zone) + remove_islands(name, north_zone)
+    done["removed_islands"] = removed
+    # 2. slabs and the roof sheet are rebuilt for the new footprint
+    n_floor = remove_islands(C, (1.9, 3.5, 2.85, 8.001, 10.1, 3.15), min_dz=0.15, expect_min=1)
+    n_roof = remove_islands(C, (1.9, 3.5, 5.85, 8.001, 10.1, 6.15), min_dz=0.15, expect_min=1)
+    n_roof2 = remove_islands(C, (4.9, 3.5, 8.55, 8.001, 10.1, 8.85), min_dz=0.15, expect_min=1)
+    n_sheet = remove_islands(f"{HERO}_Corrugated_Metal", (4.8, 3.2, 8.9, 8.2, 10.4, 9.7), expect_min=10)
+    done["slabs"] = (n_floor, n_roof, n_roof2, n_sheet)
+    # drain pipe at the old front-left corner, roof posts and rebar are re-placed
+    done["drainpipe"] = move_islands(f"{HERO}_Galvanized_Steel", (1.99, 3.4, -0.1, 2.15, 3.62, 6.3), (X0N - OLD_X0 + 0.0, 0, 0), expect_min=1)
+    done["posts"] = move_islands(f"{HERO}_Galvanized_Steel", (4.9, 9.4, 8.7, 8.0, 9.8, 9.1), (0, 0.6, 0), expect_min=2)
+
+    # 3. new walls
+    P = Parts()
+    ground, first, second = (0.0, 2.9), (3.1, 5.9), (6.1, 8.6)
+    # front strips west of the old front wall (same materials as the front facade)
+    P.wall("Brick_Red", "y", 3.6, -1, X0N, OLD_X0, *ground)
+    P.wall("Paint_Turquoise", "y", 3.6, -1, X0N, OLD_X0, *first)
+    # west wall
+    P.wall("Brick_Red", "x", X0N, -1, 3.6, Y1N, *ground, openings_for("G", "x", X0N))
+    P.wall("Plaster_Old_White", "x", X0N, -1, 3.6, Y1N, *first, openings_for("F", "x", X0N))
+    # back wall (+ unfinished second storey, east half)
+    P.wall("Concrete_Gray", "y", Y1N, +1, X0N, 8.0, *ground, openings_for("G", "y", Y1N))
+    P.wall("Plaster_Old_White", "y", Y1N, +1, X0N, 8.0, *first, openings_for("F", "y", Y1N))
+    P.wall("Brick_Red", "y", Y1N, +1, 5.0, 8.0, *second, [("win", 6.6, 7.4, 6.7, 7.7)])
+    # extensions of the east wall and of the second-storey west wall toward the new back wall
+    P.wall("Brick_Red", "x", 8.0, +1, OLD_Y1, Y1N, *ground)
+    P.wall("Paint_Turquoise", "x", 8.0, +1, OLD_Y1, Y1N, *first)
+    P.wall("Brick_Red", "x", 8.0, +1, OLD_Y1, Y1N, *second)
+    P.wall("Brick_Red", "x", 5.0, -1, OLD_Y1, Y1N, *second)
+    # slabs
+    vx0, vy0, vx1, vy1 = L.VOID_F
+    cx, cy = 0.5 * (X0N + 8.0), 0.5 * (Y0N + Y1N)
+    P.add("Concrete_Gray", ("box", (0.5 * (X0N + vx0), cy, 3.0), (vx0 - X0N, Y1N - Y0N, 0.2), (0, 0, 0)))                      # west of the opening
+    P.add("Concrete_Gray", ("box", (0.5 * (vx0 + 8.0), 0.5 * (Y0N + vy0), 3.0), (8.0 - vx0, vy0 - Y0N, 0.2), (0, 0, 0)))        # south of it
+    P.add("Concrete_Gray", ("box", (0.5 * (vx1 + 8.0), 0.5 * (vy0 + Y1N), 3.0), (8.0 - vx1, Y1N - vy0, 0.2), (0, 0, 0)))        # east strip (wall line)
+    P.add("Concrete_Gray", ("box", (0.5 * (vx0 + vx1), 0.5 * (vy1 + Y1N), 3.0), (vx1 - vx0, Y1N - vy1, 0.2), (0, 0, 0)))        # north of it
+    P.add("Concrete_Gray", ("box", (cx, cy, 6.0), (8.0 - X0N, Y1N - Y0N, 0.2), (0, 0, 0)))                                     # roof over the first storey
+    P.add("Concrete_Gray", ("box", (6.5, cy, 8.7), (3.0, Y1N - Y0N, 0.2), (0, 0, 0)))                                          # second roof slab
+    # exposed frame columns of the painted storey (the old front-left column stays as the visible seam of the extension)
+    s, off = 0.25, 0.115
+    for px, py in ((X0N + off, Y0N + off), (8.0 - off, Y1N - off), (X0N + off, Y1N - off), (OLD_X0 + off, Y0N + off)):
+        P.add("Concrete_Gray", ("box", (px, py, 4.5), (s, s, 2.8), (0, 0, 0)))
+    # rebar stubs for a future floor on the terrace (re-placed at the new corners)
+    for px, py in ((X0N + 0.2, Y0N + 0.2), (X0N + 0.2, Y1N - 0.2), (4.9, Y1N - 0.2)):
+        P.add("Rust_Metal", ("box", (px, py, 6.55), (0.03, 0.03, 0.9), (0, 0, 0)))
+    # corrugated shed roof over the unfinished storey, lengthened to the new back wall
+    import math
+    tilt = 0.08
+    rmat = Euler((tilt, 0.0, 0.0)).to_matrix()
+    sheet_c = Vector((6.5, cy, 9.25))
+    P.add("Corrugated_Metal", ("box", tuple(sheet_c), (3.3, 7.6, 0.04), (tilt, 0, 0)))
+    for k in range(13):
+        rc = sheet_c + rmat @ Vector((-1.5 + k * 0.25, 0.0, 0.045))
+        P.add("Corrugated_Metal", ("box", tuple(rc), (0.06, 7.6, 0.05), (tilt, 0, 0)))
+    done["added"] = P.flush()
+    # concrete blocks stacked against the old back wall follow it north
+    done["blocks"] = move_islands("PROP_Passage_Concrete_Gray", (3.0, 10.0, 0.0, 3.9, 10.3, 0.5), (0, 0.6, 0), expect_min=1)
+    # ground decals against the old back wall follow it north
+    done["ground_decals"] = move_islands("ALLEY_Decals_002", (1.9, 9.95, 0.0, 8.1, 10.35, 0.1), (0, 0.6, 0), expect_min=3)
+    # the electrical drop from the house's north-east corner to house 3 started inside the new wall: re-anchor it on the new corner
+    cab = "PROP_Electrical_Cable_Black"
+    n = remove_islands(cab, (7.7, 9.7, 2.5, 8.1, 11.62, 5.7), expect_min=6)
+    pts = bs.sag_points((8.02, Y1N + 0.02, 5.6), (7.8, 11.55, 2.62), 0.25, 8)
+    bhi.append_boxes(cab, [("seg", tuple(a), tuple(c), 0.012) for a, c in zip(pts[:-1], pts[1:])])
+    done["cable_reanchored"] = n
+    return done
+
+
+# ----------------------------------------------------------------------------- interior
+def build_interior(mats, coll):
+    for n in ("Int_Walls", "Int_Liner", "Int_Floor", "Int_Stair"):
+        bpy.data.objects.remove(bpy.data.objects[f"{HERO}_{n}"])
+    paint = mats["M_Paint_Interior"]
+    items = []
+    for fl, axis, pc, u0, u1, holes in L.PARTITIONS:
+        z0, z1 = L.FLOORS[fl]
+        hs = [(ua, ub, z0, z0 + L.DOOR_H) for ua, ub in holes]
+        for ua, ub, za, zb in bs.split_rects(u0, u1, z0, z1, hs):
+            items.append(("box", bs.ax(axis, 0.5 * (ua + ub), pc, 0.5 * (za + zb)), bs.ax_size(axis, ub - ua, PT, zb - za), (0, 0, 0)))
+    nf, na, nc, nu0, nu1, ntop = L.NICHE_WALL   # low wall closing the space under the stair (its top stays under the soffit, no contact with the treads)
+    items.append(("box", bs.ax(na, 0.5 * (nu0 + nu1), nc, ntop / 2), bs.ax_size(na, nu1 - nu0, PT, ntop), (0, 0, 0)))
+    bhi.new_object(f"{HERO}_Int_Walls", items, paint, coll, bevel=False)
+
+    # liner: thin painted skin on the inside of the exterior walls with the openings left out
+    qm = la.QuadMesh()
+    inner = {("y", L.INNER[1]): (-1, L.INNER[0], L.INNER[2]), ("y", L.INNER[3]): (+1, L.INNER[0], L.INNER[2]),
+             ("x", L.INNER[0]): (-1, L.INNER[1], L.INNER[3]), ("x", L.INNER[2]): (+1, L.INNER[1], L.INNER[3])}
+    outer_c = {("y", L.INNER[1]): L.OUTER[1], ("y", L.INNER[3]): L.OUTER[3], ("x", L.INNER[0]): L.OUTER[0], ("x", L.INNER[2]): L.OUTER[2]}
+    for (axis, cin), (o, u0, u1) in inner.items():
+        cout = outer_c[(axis, cin)]
+        for fl in ("G", "F"):
+            z0, z1 = L.FLOORS[fl]
+            holes = [(ua, ub, max(za, z0), zb) for f2, a2, cc, _o, ua, ub, za, zb, _k, _s in L.OPENINGS if f2 == fl and a2 == axis and abs(cc - cout) < 1e-6]
+            d = cin - o * 0.004
+            facing = la.out_vec(axis, -o)
+            for ua, ub, za, zb in bs.split_rects(u0, u1, z0, z1, holes):
+                qm.quad([la.P(axis, ua, d, za), la.P(axis, ub, d, za), la.P(axis, ub, d, zb), la.P(axis, ua, d, zb)],
+                        [(ua, za), (ub, za), (ub, zb), (ua, zb)], facing)
+    qm.build(f"{HERO}_Int_Liner", coll, paint, cast_shadow=False)
+
+    bhi.new_object(f"{HERO}_Int_Floor", [("box", (0.5 * (L.INNER[0] + L.INNER[2]), 0.5 * (L.INNER[1] + L.INNER[3]), 0.01),
+                                          (L.INNER[2] - L.INNER[0], L.INNER[3] - L.INNER[1], 0.02), (0, 0, 0))], mats["M_Concrete_Cast"], coll)
+
+    steps = []
+    for (x0, y0, x1, y1), h in L.LOWER + [L.LANDING]:
+        steps.append(("box", (0.5 * (x0 + x1), 0.5 * (y0 + y1), h / 2), (x1 - x0, y1 - y0, h), (0, 0, 0)))
+    waist = L.RISER + 0.15
+    for (x0, y0, x1, y1), h in L.UPPER:
+        steps.append(("box", (0.5 * (x0 + x1), 0.5 * (y0 + y1), h - waist / 2), (x1 - x0, y1 - y0, waist), (0, 0, 0)))
+    bhi.new_object(f"{HERO}_Int_Stair", steps, mats["M_Concrete_Cast"], coll)
+    return {"partition_boxes": len(items), "stair_steps": len(steps)}
+
+
+def swap_preview_helpers(lighting):
+    for ob in [o for o in bpy.data.objects if o.name.startswith(("FX_HomeBulb_", "CAM_Home_"))]:
+        data = ob.data
+        bpy.data.objects.remove(ob)
+        if data.users == 0:
+            (bpy.data.lights if isinstance(data, bpy.types.Light) else bpy.data.cameras).remove(data)
+    for name, loc in L.BULBS:
+        ld = bpy.data.lights.new(f"FX_HomeBulb_{name}", "POINT")
+        ld.energy, ld.shadow_soft_size = 45.0, 0.06
+        ld.shadow_maximum_resolution = 0.02
+        ld.use_temperature, ld.temperature = True, 3200.0
+        ob = bpy.data.objects.new(f"FX_HomeBulb_{name}", ld)
+        ob.location = loc
+        lighting.objects.link(ob)
+    for name, loc, target, lens in L.CAMERAS:
+        cd = bpy.data.cameras.new(name)
+        cd.lens, cd.clip_start = lens, 0.05
+        ob = bpy.data.objects.new(name, cd)
+        ob.location = loc
+        ob.rotation_euler = bs.look_rotation(loc, target)
+        lighting.objects.link(ob)
+    for name, cut_z in L.CUT_CAMERAS:
+        cd = bpy.data.cameras.new(name)
+        cd.type, cd.ortho_scale = "ORTHO", 8.6
+        cd.clip_start, cd.clip_end = 14.0 - cut_z, 30.0
+        ob = bpy.data.objects.new(name, cd)
+        ob.location = (L.CUT_CENTER[0], L.CUT_CENTER[1], 14.0)
+        lighting.objects.link(ob)
+
+
+def render(out_dir, rigs, shots):
+    scene = bpy.context.scene
+    out_dir.mkdir(parents=True, exist_ok=True)
+    la.apply_rig(rigs, "warm")
+    scene.eevee.shadow_pool_size = "1024"
+    for cam in shots:
+        ob = bpy.data.objects[cam]
+        scene.camera = ob
+        square = ob.data.type == "ORTHO"
+        scene.render.resolution_x, scene.render.resolution_y = (1200, 1200) if square else (1600, 900)
+        scene.render.filepath = str((out_dir / f"home_v6_{cam.replace('CAM_Home_', '').replace('CAM_', '').lower()}.png").resolve())
+        bpy.ops.render.render(write_still=True)
+        log(f"rendered {scene.render.filepath}")
+
+
+def main():
+    argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
+
+    def arg(flag, default=None):
+        return argv[argv.index(flag) + 1] if flag in argv else default
+
+    base = Path(arg("--base", "favela_stage1_v5_home.blend")).resolve()
+    out = Path(arg("--out", "favela_stage1_v6_home.blend")).resolve()
+    tex_dir = Path(arg("--textures", "textures")).resolve()
+    assert base.is_file(), f"base not found: {base}"
+    assert out != base, "refusing to overwrite the base file"
+    assert "--force" in argv or not out.exists(), f"{out} exists; pass --force to replace this output"
+
+    bpy.ops.wm.open_mainfile(filepath=str(base))
+    log(f"opened {base}")
+    mats = {m.name: m for m in bpy.data.materials if m.name.startswith("M_")}
+    assert "M_Paint_Interior" in mats and "M_Concrete_Cast" in mats, "v5 interior materials missing"
+    coll = bpy.data.collections["03_Residential_Buildings"]
+
+    shell = rebuild_shell(coll, mats)
+    log(f"shell: {json.dumps(shell)}")
+    interior = build_interior(mats, coll)
+    log(f"interior: {interior}")
+    swap_preview_helpers(bpy.data.collections["22_Lighting"])
+
+    rigs = lb.rigs_from_file()
+    la.apply_rig(rigs, "warm")
+    bpy.context.scene.camera = bpy.data.objects["CAM_Street_Facade"]
+    bpy.ops.wm.save_as_mainfile(filepath=str(out))
+    bpy.ops.file.make_paths_relative()
+    bpy.ops.wm.save_mainfile()
+    log(f"saved {out}")
+    if arg("--render"):
+        shots = [c[0] for c in L.CAMERAS] + [c[0] for c in L.CUT_CAMERAS] + ["CAM_Street_Facade", "CAM_Elevated_3Q"]
+        render(Path(arg("--render")).resolve(), rigs, shots)
+    print("HOME_V6_DONE", json.dumps({"out": str(out), "shell": shell, "interior": interior}))
+
+
+if __name__ == "__main__":
+    main()

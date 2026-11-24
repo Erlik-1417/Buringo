@@ -1,0 +1,46 @@
+{
+ "areas": {
+  "G": {
+   "SALA_JANTAR": 18.09,
+   "COZINHA": 7.65,
+   "PAIS": 8.16,
+   "BANHO": 3.33,
+   "ESCADA": 4.19
+  },
+  "F": {
+   "HALL": 10.97,
+   "IRMAOS": 14.36,
+   "DEPOSITO": 3.93,
+   "JOGADOR": 6.89,
+   "ESCADA": 3.51
+  }
+ },
+ "routes_clear_width_m": {
+  "G": {
+   "entrada -> sala (sofa)": 0.9,
+   "entrada -> porta dos pais": 0.9,
+   "entrada -> pais (dentro)": 0.78,
+   "entrada -> cozinha": 0.9,
+   "entrada -> pe da escada": 0.8,
+   "entrada -> banheiro": 0.78,
+   "entrada -> nicho sob escada": 0.9,
+   "cozinha -> pe da escada": 0.8
+  },
+  "F": {
+   "patamar -> irmaos": 0.78,
+   "patamar -> deposito": 0.75,
+   "patamar -> protagonista": 0.78,
+   "patamar -> balcao": 1.0,
+   "patamar -> janela corredor": 0.9,
+   "irmaos -> deposito": 0.78
+  }
+ },
+ "routes_all_ge_0_75": true,
+ "camera_free_fraction": {
+  "G_1.3m": 0.559,
+  "G_2.0m": 0.37,
+  "F_1.3m": 0.414,
+  "F_2.0m": 0.231
+ },
+ "furniture_problems": []
+}

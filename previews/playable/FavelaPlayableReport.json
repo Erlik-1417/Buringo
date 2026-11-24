@@ -1,0 +1,39 @@
+{
+    "timestamp": "2026-11-17T16:09:34",
+    "unityVersion": "6000.3.12f1",
+    "scene": "Assets/Favela/Scenes/FavelaHomePlayable.unity",
+    "checks": [
+        {
+            "name": "balcony_gate_is_a_door",
+            "detail": "pivot error 0.0000 m, openAngle -70, convex collider + kinematic rigidbody",
+            "pass": true
+        },
+        {
+            "name": "source_scene_untouched",
+            "detail": "FavelaHomeWalkTest.unity byte-identical after the build",
+            "pass": true
+        },
+        {
+            "name": "playable_components",
+            "detail": "PlayableController 1, HybridCamera 1, ControlsHud 1, DoorLeaf 3, CharacterController 1",
+            "pass": true
+        },
+        {
+            "name": "old_test_components_removed",
+            "detail": "no HomeWalkSelfTest / HomeWalkController in the playable scene",
+            "pass": true
+        },
+        {
+            "name": "references_wired",
+            "detail": "camera <-> controller <-> HUD <-> doors",
+            "pass": true
+        },
+        {
+            "name": "colliders_preserved",
+            "detail": "19 MeshColliders (16 static + 3 door leaves)",
+            "pass": true
+        }
+    ],
+    "errors": [],
+    "passed": true
+}
